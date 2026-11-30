@@ -12,8 +12,8 @@
       "en": "Grade 9 Mathematics — Term 1"
     },
     "subtitle": {
-      "ar": "ثلاثون سؤالًا أصليًا وفق خريطة منهج ١٤٤٨",
-      "en": "Thirty original questions mapped to the 1448 curriculum"
+      "ar": "١٠٠ سؤال تدريبي أصلي وفق خريطة منهج ١٤٤٨",
+      "en": "100 original practice questions mapped to the 1448 curriculum"
     },
     "grade": 9,
     "gradeLabel": {
@@ -35,7 +35,8 @@
   },
   "settings": {
     "timedDefaultSeconds": 2700,
-    "pointsDefault": 1
+    "pointsDefault": 1,
+    "timedSampleSize": 30
   },
   "outcomes": [
     {
@@ -2716,6 +2717,6096 @@
         "en": "\\( y=17-x \\), so \\( 3x+2(17-x)=46 \\Rightarrow 3x+34-2x=46 \\Rightarrow x=12 \\). And \\( y=5 \\). Check: \\( 3(12)+2(5)=46 \\)."
       },
       "points": 1
+    },
+    {
+      "id": "G9M-Q31",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-ONE-STEP"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( x - 11 = -3 \\).",
+        "en": "Solve the equation \\( x - 11 = -3 \\)."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( -14 \\)",
+            "en": "\\( -14 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرح ١١ مرة أخرى.",
+            "en": "11 was subtracted again."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 14 \\)",
+            "en": "\\( 14 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 11+3 \\) مع تجاهل الإشارة السالبة في \\(-3\\).",
+            "en": "11 + 3, ignoring the sign of −3."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( -8 \\)",
+            "en": "\\( -8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( -3-11 \\) أو \\( -3+(-11) \\).",
+            "en": "This is −3 − 11."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أضف ١١ إلى الطرفين.",
+            "en": "Add 11 to both sides."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x=-3+11 \\).",
+            "en": "x = −3 + 11."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x-11+11=-3+11 \\)، إذن \\( x=8 \\).",
+        "en": "\\( x-11+11=-3+11 \\), so \\( x=8 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حل المعادلة \\( x - 11 = -3 \\).",
+        "en": "Solve the equation \\( x - 11 = -3 \\)."
+      }
+    },
+    {
+      "id": "G9M-Q32",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-ONE-STEP"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( \\dfrac{x}{4} = -6 \\).",
+        "en": "Solve the equation \\( \\dfrac{x}{4} = -6 \\)."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( -24 \\)",
+            "en": "\\( -24 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( -2 \\)",
+            "en": "\\( -2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم على ٤ بدل الضرب.",
+            "en": "The side was divided by 4 instead of multiplied."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 24 \\)",
+            "en": "\\( 24 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُسقطت الإشارة السالبة.",
+            "en": "The negative sign was dropped."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 10 \\)",
+            "en": "\\( 10 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 4+6 \\).",
+            "en": "This is 4 + 6."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اضرب الطرفين في ٤.",
+            "en": "Multiply both sides by 4."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x=-6\\times 4 \\).",
+            "en": "x = −6 × 4."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=-24 \\).",
+        "en": "\\( x=-24 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حل المعادلة \\( \\dfrac{x}{4} = -6 \\).",
+        "en": "Solve the equation \\( \\dfrac{x}{4} = -6 \\)."
+      }
+    },
+    {
+      "id": "G9M-Q33",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-ONE-STEP"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( -8x = 56 \\).",
+        "en": "Solve the equation \\( -8x = 56 \\)."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 7 \\)",
+            "en": "\\( 7 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُسقطت الإشارة عند القسمة على \\(-8\\).",
+            "en": "The sign was dropped when dividing by −8."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 48 \\)",
+            "en": "\\( 48 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرح ٨ من ٥٦.",
+            "en": "This is 56 − 8."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( -7 \\)",
+            "en": "\\( -7 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( -64 \\)",
+            "en": "\\( -64 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "جُمع أو ضُرب: \\( -8+56 \\) مع إشارة.",
+            "en": "A slip such as −8 × 8."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اقسم الطرفين على \\(-8\\).",
+            "en": "Divide both sides by −8."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x=56\\div(-8) \\).",
+            "en": "x = 56 ÷ (−8)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=-7 \\).",
+        "en": "\\( x=-7 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حل المعادلة \\( -8x = 56 \\).",
+        "en": "Solve the equation \\( -8x = 56 \\)."
+      }
+    },
+    {
+      "id": "G9M-Q34",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-ONE-STEP"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( \\dfrac{2}{5}x = -8 \\).",
+        "en": "Solve the equation \\( \\dfrac{2}{5}x = -8 \\)."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( -20 \\)",
+            "en": "\\( -20 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ضُرب في ٥ فقط ونُسي القسمة على ٢: \\( -8\\times 5 \\).",
+            "en": "Multiplied by 5 only, forgetting to divide by 2."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( -4 \\)",
+            "en": "\\( -4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ضُرب في \\( 2/5 \\) بدل العكس.",
+            "en": "Multiplied by 2/5 instead of by the reciprocal."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 20 \\)",
+            "en": "\\( 20 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الإشارة أُسقطت.",
+            "en": "The sign was dropped."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( -20 \\)",
+            "en": "\\( -20 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اضرب في مقلوب \\( \\dfrac{2}{5} \\) وهو \\( \\dfrac{5}{2} \\).",
+            "en": "Multiply by the reciprocal of 2/5, which is 5/2."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x=-8\\times\\dfrac{5}{2} \\).",
+            "en": "x = −8 × 5/2."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=-8\\times 5\\div 2=-20 \\).",
+        "en": "\\( x=-8\\times 5\\div 2=-20 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حل المعادلة \\( \\dfrac{2}{5}x = -8 \\).",
+        "en": "Solve the equation \\( \\dfrac{2}{5}x = -8 \\)."
+      }
+    },
+    {
+      "id": "G9M-Q35",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-MULTI-STEP"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 4(x-3)=20 \\).",
+        "en": "Solve \\( 4(x-3)=20 \\)."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم ٢٠ على ٤ ونُسي جمع ٣.",
+            "en": "20÷4, forgetting to add 3."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 5 \\)",
+            "en": "\\( 5 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 20-3=17 \\) ثم خطأ، أو \\( 4+x=9 \\).",
+            "en": "A slip after dividing."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 23 \\)",
+            "en": "\\( 23 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "جُمع ٢٠ و٣.",
+            "en": "20 and 3 were added."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اقسم الطرفين على ٤ ثم أضف ٣.",
+            "en": "Divide both sides by 4, then add 3."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x-3=5 \\).",
+            "en": "x − 3 = 5."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=8 \\).",
+        "en": "\\( x=8 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حل المعادلة \\( 4(x-3)=20 \\).",
+        "en": "Solve \\( 4(x-3)=20 \\)."
+      }
+    },
+    {
+      "id": "G9M-Q36",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-MULTI-STEP"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 4x-7=21 \\).",
+        "en": "Solve \\( 4x-7=21 \\)."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 3.5 \\)",
+            "en": "\\( 3.5 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم ٢١ على ٤ ثم نُسي ٧.",
+            "en": "21 was divided by 4."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 14 \\)",
+            "en": "\\( 14 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرح ٧ من ٢١ ثم لم يُقسم.",
+            "en": "21 − 7 was left undivided."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 7 \\)",
+            "en": "\\( 7 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 28 \\)",
+            "en": "\\( 28 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "جُمع ٢١ و٧.",
+            "en": "21 and 7 were added."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أضف ٧ ثم اقسم على ٤.",
+            "en": "Add 7, then divide by 4."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 4x=28 \\).",
+            "en": "4x = 28."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=7 \\).",
+        "en": "\\( x=7 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حل المعادلة \\( 4x-7=21 \\).",
+        "en": "Solve \\( 4x-7=21 \\)."
+      }
+    },
+    {
+      "id": "G9M-Q37",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-MULTI-STEP"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 2(3x+1)=14 \\).",
+        "en": "Solve \\( 2(3x+1)=14 \\)."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 4 \\)",
+            "en": "\\( 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم ١٤ على ٢ ثم نُسي طرح ١ وقسمة ٣.",
+            "en": "14÷2, skipping later steps."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 6 \\)",
+            "en": "\\( 6 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 3x=6 \\) دون خطوات صحيحة كاملة.",
+            "en": "A slip to 3x = 6."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 1 \\)",
+            "en": "\\( 1 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 3x+1=2 \\) ثم خطأ.",
+            "en": "A slip after 3x + 1 = 7 became 2."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اقسم على ٢ ثم اعزل x.",
+            "en": "Divide by 2, then isolate x."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 3x+1=7 \\).",
+            "en": "3x + 1 = 7."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 3x=6 \\)، \\( x=2 \\).",
+        "en": "\\( 3x=6 \\), so \\( x=2 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حل المعادلة \\( 2(3x+1)=14 \\).",
+        "en": "Solve \\( 2(3x+1)=14 \\)."
+      }
+    },
+    {
+      "id": "G9M-Q38",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-MULTI-STEP"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 3(2x-4)+5=17 \\).",
+        "en": "Solve \\( 3(2x-4)+5=17 \\)."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد \\( 6x-12+5=17 \\) حُسب \\( 6x=12 \\).",
+            "en": "After expanding, 6x was set equal to 12."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم ٢٤ على ٣ بدل ٦.",
+            "en": "24 was divided by 3 instead of 6."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 3 \\)",
+            "en": "\\( 3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "خطأ في التجميع.",
+            "en": "A combining error."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 4 \\)",
+            "en": "\\( 4 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وزّع ٣ ثم اجمع الثوابت.",
+            "en": "Distribute the 3, then combine constants."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 6x-12+5=17 \\).",
+            "en": "6x − 12 + 5 = 17."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 6x-7=17 \\)، \\( 6x=24 \\)، \\( x=4 \\).",
+        "en": "\\( 6x-7=17 \\), \\( 6x=24 \\), \\( x=4 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حل المعادلة \\( 3(2x-4)+5=17 \\).",
+        "en": "Solve \\( 3(2x-4)+5=17 \\)."
+      }
+    },
+    {
+      "id": "G9M-Q39",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-BOTH-SIDES"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 6x=2x+20 \\).",
+        "en": "Solve \\( 6x=2x+20 \\)."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 5 \\)",
+            "en": "\\( 5 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 10 \\)",
+            "en": "\\( 10 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم ٢٠ على ٢.",
+            "en": "20 was divided by 2."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 4 \\)",
+            "en": "\\( 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 20/ (6) \\) أو \\( 6-2=4 \\).",
+            "en": "A slip such as 6 − 2."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 20 \\)",
+            "en": "\\( 20 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "نُقل ٢٠ دون قسمة.",
+            "en": "20 was left undivided."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اطرح 2x من الطرفين.",
+            "en": "Subtract 2x from both sides."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 4x=20 \\).",
+            "en": "4x = 20."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=5 \\).",
+        "en": "\\( x=5 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حل المعادلة \\( 6x=2x+20 \\).",
+        "en": "Solve \\( 6x=2x+20 \\)."
+      }
+    },
+    {
+      "id": "G9M-Q40",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-BOTH-SIDES"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 7x-4=3x+16 \\).",
+        "en": "Solve \\( 7x-4=3x+16 \\)."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 3 \\)",
+            "en": "\\( 3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم ١٢ على ٤.",
+            "en": "12 was divided by 4."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 5 \\)",
+            "en": "\\( 5 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 6 \\)",
+            "en": "\\( 6 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 16+4=20 \\) ثم \\( 20/ (7-4) \\).",
+            "en": "20 was divided by 7 − 3? or 7−4."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم ١٦−٤ على شيء خاطئ.",
+            "en": "A slip with 16 − 4."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اجمع حدود x في طرف والثوابت في طرف.",
+            "en": "Collect x-terms on one side and constants on the other."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 7x-3x=16+4 \\).",
+            "en": "7x − 3x = 16 + 4."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 4x=20 \\)، \\( x=5 \\).",
+        "en": "\\( 4x=20 \\), so \\( x=5 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حل المعادلة \\( 7x-4=3x+16 \\).",
+        "en": "Solve \\( 7x-4=3x+16 \\)."
+      }
+    },
+    {
+      "id": "G9M-Q41",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-BOTH-SIDES"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 2x+9=5x-3 \\).",
+        "en": "Solve \\( 2x+9=5x-3 \\)."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم ٦ على ٣ فصار الجواب بالسالب أو نُقلت الحدود عكسًا.",
+            "en": "A sign/collection slip."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 6 \\)",
+            "en": "\\( 6 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم ١٢ على ٢.",
+            "en": "12 was divided by 2."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 4 \\)",
+            "en": "\\( 4 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 3 \\)",
+            "en": "\\( 3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم ١٢ على ٤ خطأ في المعاملات.",
+            "en": "12 was divided by 4."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انقل حدود x إلى اليمين والثوابت إلى اليسار (أو العكس).",
+            "en": "Move x-terms to one side and constants to the other."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 9+3=5x-2x \\).",
+            "en": "9 + 3 = 5x − 2x."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 12=3x \\)، \\( x=4 \\).",
+        "en": "\\( 12=3x \\), so \\( x=4 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حل المعادلة \\( 2x+9=5x-3 \\).",
+        "en": "Solve \\( 2x+9=5x-3 \\)."
+      }
+    },
+    {
+      "id": "G9M-Q42",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-BOTH-SIDES"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 4(x+1)=2x+18 \\).",
+        "en": "Solve \\( 4(x+1)=2x+18 \\)."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 3 \\)",
+            "en": "\\( 3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد التوزيع حُسب \\( 4x=12 \\).",
+            "en": "After expanding, 4x was set equal to 12."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 4.5 \\)",
+            "en": "\\( 4.5 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم ١٨ على ٤.",
+            "en": "18 was divided by 4."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 14 \\)",
+            "en": "\\( 14 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 18-4 \\).",
+            "en": "This is 18 − 4."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 7 \\)",
+            "en": "\\( 7 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وزّع ٤ ثم اجمع حدود x.",
+            "en": "Distribute the 4, then collect x-terms."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 4x+4=2x+18 \\).",
+            "en": "4x + 4 = 2x + 18."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 2x=14 \\)، \\( x=7 \\).",
+        "en": "\\( 2x=14 \\), so \\( x=7 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حل المعادلة \\( 4(x+1)=2x+18 \\).",
+        "en": "Solve \\( 4(x+1)=2x+18 \\)."
+      }
+    },
+    {
+      "id": "G9M-Q43",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-ABS-EQ"
+      ],
+      "stem": {
+        "ar": "مجموعة حل \\( |x|=5 \\) هي:",
+        "en": "The solution set of \\( |x|=5 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\{5\\} \\)",
+            "en": "\\( \\{5\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُهمل الجذر السالب.",
+            "en": "The negative root was omitted."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\{-5,\\ 5\\} \\)",
+            "en": "\\( \\{-5,\\ 5\\} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( \\{-5\\} \\)",
+            "en": "\\( \\{-5\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُهمل الجذر الموجب.",
+            "en": "The positive root was omitted."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( \\{0,\\ 5\\} \\)",
+            "en": "\\( \\{0,\\ 5\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الصفر ليس حلًا لأن |0|≠5.",
+            "en": "0 is not a solution because |0| ≠ 5."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( |x|=a \\) (و \\( a>0 \\)) تعني \\( x=a \\) أو \\( x=-a \\).",
+            "en": "|x| = a (with a > 0) means x = a or x = −a."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "القيمة المطلقة للموجب والسالب المتساويين في المقدار واحدة.",
+            "en": "A number and its opposite have the same absolute value."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=5 \\) أو \\( x=-5 \\).",
+        "en": "\\( x=5 \\) or \\( x=-5 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "مجموعة حل \\( |x|=5 \\) هي:",
+        "en": "The solution set of \\( |x|=5 \\) is:"
+      }
+    },
+    {
+      "id": "G9M-Q44",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-ABS-EQ"
+      ],
+      "stem": {
+        "ar": "مجموعة حل \\( |x+2|=7 \\) هي:",
+        "en": "The solution set of \\( |x+2|=7 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\{-9,\\ 5\\} \\)",
+            "en": "\\( \\{-9,\\ 5\\} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\{-5,\\ 9\\} \\)",
+            "en": "\\( \\{-5,\\ 9\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست الإشارات: \\( x+2=-7 \\) حُلت خطأ.",
+            "en": "The signs were handled incorrectly."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( \\{5\\} \\)",
+            "en": "\\( \\{5\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُهمل الفرع السالب.",
+            "en": "The negative case was omitted."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( \\{7,-2\\} \\)",
+            "en": "\\( \\{7,-2\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كُتبت ثوابت المعادلة كحلول.",
+            "en": "The constants were taken as the solutions."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( x+2=7 \\) أو \\( x+2=-7 \\).",
+            "en": "x + 2 = 7 or x + 2 = −7."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x=5 \\) أو \\( x=-9 \\).",
+            "en": "x = 5 or x = −9."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الحلان \\( 5 \\) و\\( -9 \\)، والتحقق: \\( |5+2|=7 \\) و\\( |-9+2|=7 \\).",
+        "en": "The solutions are 5 and −9. Check: |5+2|=7 and |−9+2|=7."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "مجموعة حل \\( |x+2|=7 \\) هي:",
+        "en": "The solution set of \\( |x+2|=7 \\) is:"
+      }
+    },
+    {
+      "id": "G9M-Q45",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-ABS-EQ"
+      ],
+      "stem": {
+        "ar": "مجموعة حل \\( |2x|=10 \\) هي:",
+        "en": "The solution set of \\( |2x|=10 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\{10,-10\\} \\)",
+            "en": "\\( \\{10,-10\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "نُسي القسمة على ٢.",
+            "en": "The division by 2 was forgotten."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\{5\\} \\)",
+            "en": "\\( \\{5\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُهمل السالب.",
+            "en": "The negative root was omitted."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( \\{-5,\\ 5\\} \\)",
+            "en": "\\( \\{-5,\\ 5\\} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( \\{2,10\\} \\)",
+            "en": "\\( \\{2,10\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كُتبت أعداد من المعادلة.",
+            "en": "Numbers from the equation were listed as answers."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( 2x=10 \\) أو \\( 2x=-10 \\).",
+            "en": "2x = 10 or 2x = −10."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اقسم على ٢ في الفرعين.",
+            "en": "Divide by 2 in both cases."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=5 \\) أو \\( x=-5 \\).",
+        "en": "\\( x=5 \\) or \\( x=-5 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "مجموعة حل \\( |2x|=10 \\) هي:",
+        "en": "The solution set of \\( |2x|=10 \\) is:"
+      }
+    },
+    {
+      "id": "G9M-Q46",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-ABS-EQ"
+      ],
+      "stem": {
+        "ar": "مجموعة حل \\( |3x-6|=9 \\) هي:",
+        "en": "The solution set of \\( |3x-6|=9 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\{5,1\\} \\)",
+            "en": "\\( \\{5,1\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "في الفرع السالب حُسب \\( 3x-6=9 \\) مكررًا أو \\( 3x=7 \\).",
+            "en": "The negative case was solved incorrectly."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\{3,-3\\} \\)",
+            "en": "\\( \\{3,-3\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( |x|=3 \\).",
+            "en": "This solves |x| = 3."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( \\{5\\} \\)",
+            "en": "\\( \\{5\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُهمل فرع \\( 3x-6=-9 \\).",
+            "en": "The case 3x − 6 = −9 was omitted."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( \\{-1,\\ 5\\} \\)",
+            "en": "\\( \\{-1,\\ 5\\} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( 3x-6=9 \\) أو \\( 3x-6=-9 \\).",
+            "en": "3x − 6 = 9 or 3x − 6 = −9."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 3x=15 \\) أو \\( 3x=-3 \\).",
+            "en": "3x = 15 or 3x = −3."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=5 \\) أو \\( x=-1 \\).",
+        "en": "\\( x=5 \\) or \\( x=-1 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "مجموعة حل \\( |3x-6|=9 \\) هي:",
+        "en": "The solution set of \\( |3x-6|=9 \\) is:"
+      }
+    },
+    {
+      "id": "G9M-Q47",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-ABS-EQ"
+      ],
+      "stem": {
+        "ar": "مجموعة حل \\( |x-1|=0 \\) هي:",
+        "en": "The solution set of \\( |x-1|=0 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\{1\\} \\)",
+            "en": "\\( \\{1\\} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\{-1,1\\} \\)",
+            "en": "\\( \\{-1,1\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُوملت كـ \\( |x|=1 \\).",
+            "en": "This was treated as |x| = 1."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( \\{0\\} \\)",
+            "en": "\\( \\{0\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذ صفر القيمة المطلقة كحل لـ x.",
+            "en": "The 0 on the right was taken as the value of x."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مجموعة خالية",
+            "en": "the empty set"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( |A|=0 \\) تعني \\( A=0 \\)، فهناك حل واحد.",
+            "en": "|A| = 0 means A = 0, so there is one solution."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "القيمة المطلقة تساوي صفرًا فقط إذا كان داخلها صفرًا.",
+            "en": "An absolute value is 0 only when the inside is 0."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x-1=0 \\).",
+            "en": "x − 1 = 0."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=1 \\) فقط.",
+        "en": "Only \\( x=1 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "مجموعة حل \\( |x-1|=0 \\) هي:",
+        "en": "The solution set of \\( |x-1|=0 \\) is:"
+      }
+    },
+    {
+      "id": "G9M-Q48",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-RELATIONS"
+      ],
+      "stem": {
+        "ar": "أي المجموعات تمثل دالة؟",
+        "en": "Which set represents a function?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\{(1,2),\\ (1,5),\\ (3,4)\\} \\)",
+            "en": "\\( \\{(1,2),\\ (1,5),\\ (3,4)\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المدخل ١ له مخرجان.",
+            "en": "The input 1 has two outputs."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\{(1,2),\\ (2,3),\\ (3,3)\\} \\)",
+            "en": "\\( \\{(1,2),\\ (2,3),\\ (3,3)\\} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( \\{(0,1),\\ (0,-1),\\ (2,2)\\} \\)",
+            "en": "\\( \\{(0,1),\\ (0,-1),\\ (2,2)\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المدخل ٠ له مخرجان.",
+            "en": "The input 0 has two outputs."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( \\{(4,1),\\ (4,2),\\ (4,3)\\} \\)",
+            "en": "\\( \\{(4,1),\\ (4,2),\\ (4,3)\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المدخل ٤ تكرر بثلاثة مخارج.",
+            "en": "The input 4 is paired with three outputs."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الدالة: كل مدخل مرة واحدة بمخرج واحد.",
+            "en": "In a function, each input appears with exactly one output."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تكرار المدخل بمخرجين مختلفين يلغي الدالة.",
+            "en": "A repeated input with two outputs is not a function."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في ب المدخلات ١ و٢ و٣ مختلفة. في أ وج ود يتكرر مدخل.",
+        "en": "In B the inputs 1, 2, and 3 are unique. In A, C, and D an input repeats."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي المجموعات تمثل دالة؟",
+        "en": "Which set represents a function?"
+      }
+    },
+    {
+      "id": "G9M-Q49",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-RELATIONS"
+      ],
+      "stem": {
+        "ar": "اختبار الخط الرأسي يُستخدم لمعرفة أن التمثيل البياني:",
+        "en": "The vertical-line test is used to decide whether a graph:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "يمثل دالة، إذا كان كل خط رأسي يقطع المنحنى في نقطة واحدة على الأكثر.",
+            "en": "represents a function, if every vertical line meets the curve in at most one point."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "يمثل دالة، إذا قطعه خط أفقي في أكثر من نقطة.",
+            "en": "represents a function, if a horizontal line meets it more than once."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الخط الأفقي يختبر العكس (هل الدالة متباينة) لا تعريف الدالة.",
+            "en": "A horizontal line tests one-to-one behaviour, not whether it is a function."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "دائمًا مستقيم.",
+            "en": "is always a straight line."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الدالة قد تكون منحنية.",
+            "en": "A function need not be linear."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "يمر بنقطة الأصل فقط.",
+            "en": "passes only through the origin."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليس من شروط الدالة المرور بالأصل.",
+            "en": "A function need not pass through the origin."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الخط الرأسي يثبّت المدخل x.",
+            "en": "A vertical line fixes the input x."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إن قطع المنحنى مرتين فللمدخل مخرجان.",
+            "en": "If it meets the curve twice, that input has two outputs."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "إذا قطع خط رأسي المنحنى في أكثر من نقطة، فالمدخل الواحد له مخرجان، والعلاقة ليست دالة.",
+        "en": "If a vertical line meets the curve more than once, one input has two outputs, so the relation is not a function."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "لماذا يُستخدم اختبار الخط الرأسي؟",
+        "en": "What is the vertical-line test used for?"
+      }
+    },
+    {
+      "id": "G9M-Q50",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-RELATIONS"
+      ],
+      "stem": {
+        "ar": "للعلاقة \\( \\{(2,5),\\ (4,5),\\ (6,7)\\} \\) ما المجال؟",
+        "en": "For the relation \\( \\{(2,5),\\ (4,5),\\ (6,7)\\} \\), what is the domain?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\{5,7\\} \\)",
+            "en": "\\( \\{5,7\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو المدى (قيم المخرج).",
+            "en": "This is the range (the outputs)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\{2,4,5,6,7\\} \\)",
+            "en": "\\( \\{2,4,5,6,7\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "خُلط المجال والمدى.",
+            "en": "The domain and range were mixed."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( \\{2,4,6\\} \\)",
+            "en": "\\( \\{2,4,6\\} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( \\{2,5\\} \\)",
+            "en": "\\( \\{2,5\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذت أول زوجة فقط.",
+            "en": "Only the first ordered pair was used."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المجال هو مجموعة المدخلات (الإحداثي الأول).",
+            "en": "The domain is the set of inputs (first coordinates)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لا تكرر القيمة إن تكررت، لكن هنا المدخلات مختلفة.",
+            "en": "Do not repeat a value; here the inputs are all different."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المدخلات هي ٢ و٤ و٦، فالمجال \\( \\{2,4,6\\} \\).",
+        "en": "The inputs are 2, 4, and 6, so the domain is \\{2, 4, 6\\}."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما مجال العلاقة المعطاة؟",
+        "en": "What is the domain of the given relation?"
+      }
+    },
+    {
+      "id": "G9M-Q51",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-RELATIONS"
+      ],
+      "stem": {
+        "ar": "العلاقة المعرفة بـ \\( y^2 = x \\) (على مجموعة الأعداد الحقيقية):",
+        "en": "The relation defined by \\( y^2 = x \\) (over the real numbers):"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "دالة، لأن لكل x مخرج واحد.",
+            "en": "is a function, because each x has one output."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إذا \\( x=4 \\) فإن \\( y=2 \\) أو \\( y=-2 \\).",
+            "en": "If x = 4, then y = 2 or y = −2."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ليست دالة، لأن بعض القيم لـ x تعطي قيمتين لـ y.",
+            "en": "is not a function, because some x-values give two y-values."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "دالة ثابتة.",
+            "en": "is a constant function."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "y تتغير مع x.",
+            "en": "y changes with x."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ليست علاقة أصلًا.",
+            "en": "is not a relation at all."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هي علاقة (مجموعة أزواج) لكنها ليست دالة.",
+            "en": "It is a relation (a set of pairs), but not a function."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "لكل x موجب يوجد جذران لـ y.",
+            "en": "For each positive x there are two real y-values."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اختبار الخط الرأسي يفشل عند x=4 مثلًا.",
+            "en": "The vertical-line test fails at x = 4, for example."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "من \\( y^2=x \\) إذا كان \\( x>0 \\) فإن \\( y=\\sqrt{x} \\) أو \\( y=-\\sqrt{x} \\)، فليست دالة.",
+        "en": "From y^2 = x, if x > 0 then y = √x or y = −√x, so it is not a function."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "هل واي تربيع يساوي سين دالة؟",
+        "en": "Is y squared equals x a function?"
+      }
+    },
+    {
+      "id": "G9M-Q52",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-SLOPE"
+      ],
+      "stem": {
+        "ar": "ميل المستقيم المار بالنقطتين \\( (0,0) \\) و\\( (4,8) \\) هو:",
+        "en": "The slope of the line through \\( (0,0) \\) and \\( (4,8) \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\dfrac{1}{2} \\)",
+            "en": "\\( \\dfrac{1}{2} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكس التغيران.",
+            "en": "The rises and runs were swapped."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 4 \\)",
+            "en": "\\( 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذ فرق السينات فقط.",
+            "en": "Only the change in x was used."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذ فرق الصادات فقط.",
+            "en": "Only the change in y was used."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الميل \\( m=\\dfrac{y_2-y_1}{x_2-x_1} \\).",
+            "en": "Slope m = (y2 − y1)/(x2 − x1)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( (8-0)/(4-0) \\).",
+            "en": "(8 − 0)/(4 − 0)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( m=8/4=2 \\).",
+        "en": "\\( m=8/4=2 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ميل المستقيم المار بالنقطتين \\( (0,0) \\) و\\( (4,8) \\) هو:",
+        "en": "The slope of the line through \\( (0,0) \\) and \\( (4,8) \\) is:"
+      }
+    },
+    {
+      "id": "G9M-Q53",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SLOPE"
+      ],
+      "stem": {
+        "ar": "ميل المستقيم المار بـ \\( (3,7) \\) و\\( (9,1) \\) هو:",
+        "en": "The slope of the line through \\( (3,7) \\) and \\( (9,1) \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( -1 \\)",
+            "en": "\\( -1 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 1 \\)",
+            "en": "\\( 1 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُسقطت الإشارة: الفرق في y سالب.",
+            "en": "The sign was dropped; the change in y is negative."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( -\\dfrac{1}{2} \\)",
+            "en": "\\( -\\dfrac{1}{2} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( -3/6 \\) خطأ في الفرق.",
+            "en": "A slip in the differences, giving −3/6."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكس وبُدلت الإشارة: \\( 6/(-3) \\) حُسبت عكسًا.",
+            "en": "The ratio was inverted."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( m=(1-7)/(9-3) \\).",
+            "en": "m = (1 − 7)/(9 − 3)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( -6/6 \\).",
+            "en": "−6/6."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( m=-1 \\).",
+        "en": "\\( m=-1 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ميل المستقيم المار بـ \\( (3,7) \\) و\\( (9,1) \\) هو:",
+        "en": "The slope of the line through \\( (3,7) \\) and \\( (9,1) \\) is:"
+      }
+    },
+    {
+      "id": "G9M-Q54",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SLOPE"
+      ],
+      "stem": {
+        "ar": "المستقيم المار بالنقطتين \\( (4,0) \\) و\\( (4,9) \\):",
+        "en": "The line through \\( (4,0) \\) and \\( (4,9) \\):"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ميله صفر، وهو أفقي.",
+            "en": "has slope 0 and is horizontal."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السينات متساوية لا الصادات؛ المستقيم رأسي.",
+            "en": "The x-coordinates are equal, not the y-coordinates; the line is vertical."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ميله \\( 9/4 \\).",
+            "en": "has slope 9/4."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المقام \\( 4-4=0 \\) والقسمة على صفر غير معرّفة.",
+            "en": "The denominator is 4 − 4 = 0, so the slope is undefined."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ميله غير معرّف، وهو رأسي.",
+            "en": "has undefined slope and is vertical."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ميله \\( 9 \\).",
+            "en": "has slope 9."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المقام صفر فلا يُحسب الميل رقمًا.",
+            "en": "The denominator is zero, so the slope is not a number."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إذا تساوت السينات فالمستقيم رأسي.",
+            "en": "If the x-coordinates are equal, the line is vertical."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "القسمة على صفر تجعل الميل غير معرّف.",
+            "en": "Division by zero makes the slope undefined."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=4 \\) في النقطتين، فالمستقيم رأسي وميله غير معرّف.",
+        "en": "Both points have x = 4, so the line is vertical and its slope is undefined."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما ميل المستقيم المار بأربعة صفر وأربعة تسعة؟",
+        "en": "What is the slope of the line through (4,0) and (4,9)?"
+      }
+    },
+    {
+      "id": "G9M-Q55",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-SLOPE"
+      ],
+      "stem": {
+        "ar": "ميل المستقيم المار بـ \\( (2,-3) \\) و\\( (-4,5) \\) هو:",
+        "en": "The slope of the line through \\( (2,-3) \\) and \\( (-4,5) \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( -\\dfrac{1}{3} \\)",
+            "en": "\\( -\\dfrac{1}{3} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( (5-3)/(-4-2)=-2/(-6) \\) بإسقاط إشارة أو \\( 8/-24 \\).",
+            "en": "A slip in the differences, such as dropping a sign on −3 incorrectly."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\dfrac{4}{3} \\)",
+            "en": "\\( \\dfrac{4}{3} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست الإشارة مرتين أو قُلب الكسر مع إسقاط إشارة.",
+            "en": "A sign error, or the fraction was inverted."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( -\\dfrac{3}{4} \\)",
+            "en": "\\( -\\dfrac{3}{4} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكس الكسر بعد الحصول على -4/3.",
+            "en": "The fraction −4/3 was inverted."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( -\\dfrac{4}{3} \\)",
+            "en": "\\( -\\dfrac{4}{3} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( m=(5-(-3))/(-4-2) \\).",
+            "en": "m = (5 − (−3))/(−4 − 2)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 8/(-6) \\).",
+            "en": "8 / (−6)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( m=-4/3 \\) بعد التبسيط.",
+        "en": "\\( m=-4/3 \\) in simplest form."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ميل المستقيم المار بـ \\( (2,-3) \\) و\\( (-4,5) \\) هو:",
+        "en": "The slope of the line through \\( (2,-3) \\) and \\( (-4,5) \\) is:"
+      }
+    },
+    {
+      "id": "G9M-Q56",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-ARITH-SEQ"
+      ],
+      "stem": {
+        "ar": "في المتتابعة الحسابية \\( 5,9,13,17,\\ldots \\) الأساس (الفرق المشترك) يساوي:",
+        "en": "In the arithmetic sequence \\( 5, 9, 13, 17, \\ldots \\) the common difference equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 4 \\)",
+            "en": "\\( 4 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 5 \\)",
+            "en": "\\( 5 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذ الحد الأول.",
+            "en": "The first term was taken."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 14 \\)",
+            "en": "\\( 14 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "جُمع حدّان.",
+            "en": "Two terms were added."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 3 \\)",
+            "en": "\\( 3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 17-14 \\) بتخمين حد.",
+            "en": "A slip in subtraction."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الفرق المشترك = حد − الحد السابق.",
+            "en": "The common difference is a term minus the previous term."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 9-5=4 \\).",
+            "en": "9 − 5 = 4."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "وكذلك \\( 13-9=4 \\).",
+        "en": "Likewise 13 − 9 = 4."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في المتتابعة الحسابية \\( 5,9,13,17,\\ldots \\) الأساس (الفرق المشترك) يساوي:",
+        "en": "In the arithmetic sequence \\( 5, 9, 13, 17, \\ldots \\) the common difference equals:"
+      }
+    },
+    {
+      "id": "G9M-Q57",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-ARITH-SEQ"
+      ],
+      "stem": {
+        "ar": "إذا كان الحد النوني \\( a_n=4n-1 \\)، فإن \\( a_8 \\) يساوي:",
+        "en": "If the nth term is \\( a_n=4n-1 \\), then \\( a_8 \\) equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 32 \\)",
+            "en": "\\( 32 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 4\\times 8 \\).",
+            "en": "This is 4 × 8."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 33 \\)",
+            "en": "\\( 33 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 4\\times 8+1 \\).",
+            "en": "This is 4 × 8 + 1."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 31 \\)",
+            "en": "\\( 31 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 7 \\)",
+            "en": "\\( 7 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 8-1 \\).",
+            "en": "This is 8 − 1."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عوّض \\( n=8 \\).",
+            "en": "Substitute n = 8."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 4\\times 8=32 \\).",
+            "en": "4 × 8 = 32."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( a_8=32-1=31 \\).",
+        "en": "\\( a_8=32-1=31 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "إذا كان الحد النوني \\( a_n=4n-1 \\)، فإن \\( a_8 \\) يساوي:",
+        "en": "If the nth term is \\( a_n=4n-1 \\), then \\( a_8 \\) equals:"
+      }
+    },
+    {
+      "id": "G9M-Q58",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-ARITH-SEQ"
+      ],
+      "stem": {
+        "ar": "في المتتابعة \\( 10,7,4,\\ldots \\) ما قيمة \\( a_{10} \\)؟",
+        "en": "In the sequence \\( 10, 7, 4, \\ldots \\), what is \\( a_{10} \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( -20 \\)",
+            "en": "\\( -20 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 10+10\\times(-3) \\).",
+            "en": "This used 10 steps of −3 instead of 9."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( -17 \\)",
+            "en": "\\( -17 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 37 \\)",
+            "en": "\\( 37 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اُستخدم فرق موجب.",
+            "en": "A positive difference was used."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( -7 \\)",
+            "en": "\\( -7 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 10+6\\times(-3) \\).",
+            "en": "A wrong number of steps was used."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( a_n=a_1+(n-1)d \\) و\\( d=-3 \\).",
+            "en": "a_n = a_1 + (n − 1)d and d = −3."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( a_{10}=10+9\\times(-3) \\).",
+            "en": "a_10 = 10 + 9 × (−3)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 10-27=-17 \\).",
+        "en": "\\( 10-27=-17 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في المتتابعة \\( 10,7,4,\\ldots \\) ما قيمة \\( a_{10} \\)؟",
+        "en": "In the sequence \\( 10, 7, 4, \\ldots \\), what is \\( a_{10} \\)?"
+      }
+    },
+    {
+      "id": "G9M-Q59",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-ARITH-SEQ"
+      ],
+      "stem": {
+        "ar": "في المتتابعة \\( 2,6,10,\\ldots \\) ما رقم الحد الذي قيمته \\( 42 \\)؟",
+        "en": "In the sequence \\( 2, 6, 10, \\ldots \\), which term equals \\( 42 \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 11 \\)",
+            "en": "\\( 11 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 10 \\)",
+            "en": "\\( 10 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( (42-2)/4=10 \\) ونُسي جمع ١.",
+            "en": "(42 − 2)/4 = 10, forgetting to add 1."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 12 \\)",
+            "en": "\\( 12 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "زِيد ١ زيادة.",
+            "en": "An extra 1 was added."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 21 \\)",
+            "en": "\\( 21 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم ٤٢ على ٢.",
+            "en": "42 was divided by 2."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( a_n=2+(n-1)\\times 4=42 \\).",
+            "en": "a_n = 2 + (n − 1)×4 = 42."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( (n-1)\\times 4=40 \\).",
+            "en": "(n − 1)×4 = 40."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( n-1=10 \\)، فـ \\( n=11 \\).",
+        "en": "\\( n-1=10 \\), so \\( n=11 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في المتتابعة \\( 2,6,10,\\ldots \\) ما رقم الحد الذي قيمته \\( 42 \\)؟",
+        "en": "In the sequence \\( 2, 6, 10, \\ldots \\), which term equals \\( 42 \\)?"
+      }
+    },
+    {
+      "id": "G9M-Q60",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-SLOPE-INT"
+      ],
+      "stem": {
+        "ar": "في المعادلة \\( y=-x+5 \\) الميل والمقطع الصادي هما:",
+        "en": "In the equation \\( y=-x+5 \\), the slope and the y-intercept are:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الميل \\( 1 \\)، المقطع \\( 5 \\).",
+            "en": "slope \\( 1 \\), intercept \\( 5 \\)."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُسقطت إشارة الميل.",
+            "en": "The sign of the slope was dropped."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الميل \\( -1 \\)، المقطع \\( 5 \\).",
+            "en": "slope \\( -1 \\), intercept \\( 5 \\)."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الميل \\( 5 \\)، المقطع \\( -1 \\).",
+            "en": "slope \\( 5 \\), intercept \\( -1 \\)."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلب الميل والمقطع.",
+            "en": "The slope and intercept were swapped."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الميل \\( -5 \\)، المقطع \\( 1 \\).",
+            "en": "slope \\( -5 \\), intercept \\( 1 \\)."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "خُلطت الأرقام.",
+            "en": "The numbers were mixed up."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الصورة \\( y=mx+b \\): m الميل وb المقطع.",
+            "en": "In y = mx + b, m is the slope and b is the intercept."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( -x \\) تعني ميلًا قدره \\(-1\\).",
+            "en": "−x means the slope is −1."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( y=-1\\cdot x+5 \\)، فالميل \\(-1\\) والمقطع \\(5\\).",
+        "en": "y = −1·x + 5, so the slope is −1 and the intercept is 5."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما ميل ومقطع واي تساوي سالب سين زائد خمسة؟",
+        "en": "What are the slope and intercept of y = −x + 5?"
+      }
+    },
+    {
+      "id": "G9M-Q61",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SLOPE-INT"
+      ],
+      "stem": {
+        "ar": "معادلة المستقيم الذي ميله \\( \\dfrac{1}{2} \\) ومقطعه الصادي \\( 3 \\) هي:",
+        "en": "The equation of the line with slope \\( \\dfrac{1}{2} \\) and y-intercept \\( 3 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( y=3x+\\dfrac{1}{2} \\)",
+            "en": "\\( y=3x+\\dfrac{1}{2} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلب الميل والمقطع.",
+            "en": "The slope and intercept were swapped."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( y=\\dfrac{1}{2}x-3 \\)",
+            "en": "\\( y=\\dfrac{1}{2}x-3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذ المقطع بإشارة سالبة.",
+            "en": "The intercept was given the wrong sign."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( y=\\dfrac{1}{2}x+3 \\)",
+            "en": "\\( y=\\dfrac{1}{2}x+3 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( y=2x+3 \\)",
+            "en": "\\( y=2x+3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكس الميل.",
+            "en": "The slope was inverted."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( y=mx+b \\).",
+            "en": "y = mx + b."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "m=1/2 و b=3.",
+            "en": "m = 1/2 and b = 3."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( y=\\dfrac{1}{2}x+3 \\).",
+        "en": "\\( y=\\dfrac{1}{2}x+3 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "معادلة المستقيم الذي ميله \\( \\dfrac{1}{2} \\) ومقطعه الصادي \\( 3 \\) هي:",
+        "en": "The equation of the line with slope \\( \\dfrac{1}{2} \\) and y-intercept \\( 3 \\) is:"
+      }
+    },
+    {
+      "id": "G9M-Q62",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SLOPE-INT"
+      ],
+      "stem": {
+        "ar": "الصورة الميلية القاطعة لـ \\( y-2=4x \\) هي:",
+        "en": "The slope-intercept form of \\( y-2=4x \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( y=4x+2 \\)",
+            "en": "\\( y=4x+2 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( y=4x-2 \\)",
+            "en": "\\( y=4x-2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرح ٢ بدل جمعه.",
+            "en": "2 was subtracted instead of added."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( y=2x+4 \\)",
+            "en": "\\( y=2x+4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلب العددان.",
+            "en": "The numbers were swapped."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( y=-4x+2 \\)",
+            "en": "\\( y=-4x+2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُدخلت إشارة سالبة.",
+            "en": "A minus sign was inserted."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أضف ٢ إلى الطرفين.",
+            "en": "Add 2 to both sides."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( y=4x+2 \\).",
+            "en": "y = 4x + 2."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الميل ٤ والمقطع ٢.",
+        "en": "The slope is 4 and the intercept is 2."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "الصورة الميلية القاطعة لـ \\( y-2=4x \\) هي:",
+        "en": "The slope-intercept form of \\( y-2=4x \\) is:"
+      }
+    },
+    {
+      "id": "G9M-Q63",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-SLOPE-INT"
+      ],
+      "stem": {
+        "ar": "معادلة المستقيم الذي يمر بالنقطة \\( (0,-2) \\) وميله \\( \\dfrac{5}{3} \\) هي:",
+        "en": "The equation of the line through \\( (0,-2) \\) with slope \\( \\dfrac{5}{3} \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( y=\\dfrac{5}{3}x+2 \\)",
+            "en": "\\( y=\\dfrac{5}{3}x+2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذ المقطع ٢ بدل \\(-2\\).",
+            "en": "The intercept was taken as 2 instead of −2."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( y=\\dfrac{5}{3}x-2 \\)",
+            "en": "\\( y=\\dfrac{5}{3}x-2 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( y=-\\dfrac{5}{3}x-2 \\)",
+            "en": "\\( y=-\\dfrac{5}{3}x-2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُسقطت إشارة الميل الصحيحة.",
+            "en": "The slope was given the wrong sign."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( y=\\dfrac{3}{5}x-2 \\)",
+            "en": "\\( y=\\dfrac{3}{5}x-2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكس الميل.",
+            "en": "The slope was inverted."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المقطع الصادي هو قيمة y عند \\( x=0 \\)، أي \\(-2\\).",
+            "en": "The y-intercept is the y-value when x = 0, which is −2."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( y=mx+b \\).",
+            "en": "y = mx + b."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( y=\\dfrac{5}{3}x-2 \\).",
+        "en": "\\( y=\\dfrac{5}{3}x-2 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "معادلة المستقيم الذي يمر بالنقطة \\( (0,-2) \\) وميله \\( \\dfrac{5}{3} \\) هي:",
+        "en": "The equation of the line through \\( (0,-2) \\) with slope \\( \\dfrac{5}{3} \\) is:"
+      }
+    },
+    {
+      "id": "G9M-Q64",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-POINT-SLOPE"
+      ],
+      "stem": {
+        "ar": "معادلة المستقيم ذي الميل \\( 2 \\) المار بالنقطة \\( (1,4) \\) بالصورة النقطية الميلية هي:",
+        "en": "The point-slope equation of the line with slope \\( 2 \\) through \\( (1,4) \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( y-4=2(x-1) \\)",
+            "en": "\\( y-4=2(x-1) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( y-1=2(x-4) \\)",
+            "en": "\\( y-1=2(x-4) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلبت إحداثيات النقطة.",
+            "en": "The coordinates of the point were swapped."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( y+4=2(x+1) \\)",
+            "en": "\\( y+4=2(x+1) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست إشارتا الإحداثيين.",
+            "en": "Both coordinates were given the wrong sign."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( y-4=\\dfrac{1}{2}(x-1) \\)",
+            "en": "\\( y-4=\\dfrac{1}{2}(x-1) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكس الميل.",
+            "en": "The slope was inverted."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الصورة \\( y-y_1=m(x-x_1) \\).",
+            "en": "The form is y − y1 = m(x − x1)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هنا \\( m=2 \\) و\\( (x_1,y_1)=(1,4) \\).",
+            "en": "Here m = 2 and (x1, y1) = (1, 4)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "عوّض في \\( y-4=2(x-1) \\).",
+        "en": "Substitute to get y − 4 = 2(x − 1)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما الصورة النقطية الميلية لمستقيم ميله اثنان ويمر بواحد أربعة؟",
+        "en": "What is the point-slope form of the line with slope 2 through (1,4)?"
+      }
+    },
+    {
+      "id": "G9M-Q65",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-POINT-SLOPE"
+      ],
+      "stem": {
+        "ar": "معادلة المستقيم ذي الميل \\( -1 \\) المار بالنقطة \\( (0,5) \\) بالصورة النقطية الميلية هي:",
+        "en": "The point-slope equation of the line with slope \\( -1 \\) through \\( (0,5) \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( y-5=-(x-5) \\)",
+            "en": "\\( y-5=-(x-5) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذت قيمة y مكان x.",
+            "en": "The y-coordinate was used in place of x."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( y-0=-(x-5) \\)",
+            "en": "\\( y-0=-(x-5) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلبت الإحداثيات.",
+            "en": "The coordinates were swapped."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( y-5=-(x-0) \\)",
+            "en": "\\( y-5=-(x-0) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( y+5=-(x-0) \\)",
+            "en": "\\( y+5=-(x-0) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كُتبت \\( y+5 \\) بدل \\( y-5 \\).",
+            "en": "y + 5 was written instead of y − 5."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( y-y_1=m(x-x_1) \\).",
+            "en": "y − y1 = m(x − x1)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الميل \\(-1\\) والنقطة \\( (0,5) \\).",
+            "en": "The slope is −1 and the point is (0, 5)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( y-5=-1(x-0) \\)، وهي نفسها \\( y-5=-(x-0) \\).",
+        "en": "y − 5 = −1(x − 0), which is the same as y − 5 = −(x − 0)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما معادلة المستقيم ذي الميل سالب واحد المار بصفر خمسة؟",
+        "en": "What is the point-slope equation of the line with slope −1 through (0,5)?"
+      }
+    },
+    {
+      "id": "G9M-Q66",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-POINT-SLOPE"
+      ],
+      "stem": {
+        "ar": "معادلة المستقيم ذي الميل \\( 4 \\) المار بـ \\( (-2,3) \\) هي:",
+        "en": "The equation of the line with slope \\( 4 \\) through \\( (-2,3) \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( y-3=4(x-2) \\)",
+            "en": "\\( y-3=4(x-2) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "نُسيت إشارة \\( x_1=-2 \\)، فكُتب \\( x-2 \\).",
+            "en": "The sign of x1 = −2 was dropped, giving x − 2."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( y-3=4(x+2) \\)",
+            "en": "\\( y-3=4(x+2) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( y+3=4(x+2) \\)",
+            "en": "\\( y+3=4(x+2) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كُتبت \\( y+3 \\) بدل \\( y-3 \\).",
+            "en": "y + 3 was written instead of y − 3."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( y-3=\\dfrac{1}{4}(x+2) \\)",
+            "en": "\\( y-3=\\dfrac{1}{4}(x+2) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكس الميل.",
+            "en": "The slope was inverted."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( y-y_1=m(x-x_1) \\).",
+            "en": "y − y1 = m(x − x1)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x-(-2)=x+2 \\).",
+            "en": "x − (−2) = x + 2."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( y-3=4(x-(-2))=4(x+2) \\).",
+        "en": "y − 3 = 4(x − (−2)) = 4(x + 2)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما معادلة المستقيم ذي الميل أربعة المار بسالب اثنين وثلاثة؟",
+        "en": "What is the equation of the line with slope 4 through (−2, 3)?"
+      }
+    },
+    {
+      "id": "G9M-Q67",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-POINT-SLOPE"
+      ],
+      "stem": {
+        "ar": "إذا حُوّلت \\( y-1=2(x+3) \\) إلى الصورة الميلية القاطعة، فإن الناتج:",
+        "en": "If \\( y-1=2(x+3) \\) is rewritten in slope-intercept form, the result is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( y=2x+3 \\)",
+            "en": "\\( y=2x+3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وُزّع ٢ على x فقط ثم نُسي جمع ١.",
+            "en": "2 was distributed only to x, and +1 was forgotten."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( y=2x+5 \\)",
+            "en": "\\( y=2x+5 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 2\\times 3-1=5 \\).",
+            "en": "This is 2 × 3 − 1."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( y=2x-5 \\)",
+            "en": "\\( y=2x-5 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إشارة خاطئة بعد التوزيع.",
+            "en": "A sign error after distributing."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( y=2x+7 \\)",
+            "en": "\\( y=2x+7 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وزّع ٢ ثم اجمع ١.",
+            "en": "Distribute the 2, then add 1."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 2(x+3)=2x+6 \\).",
+            "en": "2(x + 3) = 2x + 6."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( y=2x+6+1=2x+7 \\).",
+        "en": "y = 2x + 6 + 1 = 2x + 7."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حوّل واي ناقص واحد يساوي اثنين في سين زائد ثلاثة إلى الصورة الميلية القاطعة.",
+        "en": "Rewrite y − 1 = 2(x + 3) in slope-intercept form."
+      }
+    },
+    {
+      "id": "G9M-Q68",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-POINT-SLOPE"
+      ],
+      "stem": {
+        "ar": "معادلة المستقيم المار بـ \\( (3,-2) \\) وميله \\( -\\dfrac{2}{3} \\) بالصورة النقطية الميلية هي:",
+        "en": "The point-slope equation of the line through \\( (3,-2) \\) with slope \\( -\\dfrac{2}{3} \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( y+2=-\\dfrac{2}{3}(x-3) \\)",
+            "en": "\\( y+2=-\\dfrac{2}{3}(x-3) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( y-2=-\\dfrac{2}{3}(x-3) \\)",
+            "en": "\\( y-2=-\\dfrac{2}{3}(x-3) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كُتب \\( y-2 \\) رغم أن \\( y_1=-2 \\).",
+            "en": "y − 2 was written even though y1 = −2."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( y+2=\\dfrac{2}{3}(x-3) \\)",
+            "en": "\\( y+2=\\dfrac{2}{3}(x-3) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُسقطت إشارة الميل.",
+            "en": "The sign of the slope was dropped."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( y+2=-\\dfrac{2}{3}(x+3) \\)",
+            "en": "\\( y+2=-\\dfrac{2}{3}(x+3) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كُتب \\( x+3 \\) بدل \\( x-3 \\).",
+            "en": "x + 3 was written instead of x − 3."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( y-(-2)=y+2 \\).",
+            "en": "y − (−2) = y + 2."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الميل \\( -2/3 \\) و\\( x_1=3 \\).",
+            "en": "The slope is −2/3 and x1 = 3."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( y+2=-\\dfrac{2}{3}(x-3) \\).",
+        "en": "y + 2 = (−2/3)(x − 3)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما معادلة المستقيم المار بثلاثة وسالب اثنين وميله سالب ثلثين؟",
+        "en": "What is the point-slope equation of the line through (3, −2) with slope −2/3?"
+      }
+    },
+    {
+      "id": "G9M-Q69",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-PARALLEL"
+      ],
+      "stem": {
+        "ar": "أي المستقيمات الآتية يوازي \\( y=-3x+1 \\)؟",
+        "en": "Which of the following lines is parallel to \\( y=-3x+1 \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( y=3x+4 \\)",
+            "en": "\\( y=3x+4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الميل الموجب ٣ ليس مساويًا لـ \\(-3\\).",
+            "en": "A slope of +3 is not equal to −3."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( y=-3x-8 \\)",
+            "en": "\\( y=-3x-8 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( y=\\dfrac{1}{3}x+1 \\)",
+            "en": "\\( y=\\dfrac{1}{3}x+1 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ميل سالب معكوس، وهو للتعامد لا للتوازي.",
+            "en": "This is the negative reciprocal, used for perpendicular lines."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( y=\\dfrac{1}{3}x-3 \\)",
+            "en": "\\( y=\\dfrac{1}{3}x-3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الميل مختلف.",
+            "en": "The slope is different."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المستقيمات المتوازية لها الميل نفسه.",
+            "en": "Parallel lines have the same slope."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ميل المعطى \\(-3\\).",
+            "en": "The given line has slope −3."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( y=-3x-8 \\) ميله \\(-3\\) أيضًا، فهو يوازي المعطى.",
+        "en": "y = −3x − 8 also has slope −3, so it is parallel to the given line."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي مستقيم يوازي واي تساوي سالب ثلاثة سين زائد واحد؟",
+        "en": "Which line is parallel to y = −3x + 1?"
+      }
+    },
+    {
+      "id": "G9M-Q70",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-PARALLEL"
+      ],
+      "stem": {
+        "ar": "ميل مستقيم يتعامد مع \\( y=\\dfrac{1}{2}x \\) يساوي:",
+        "en": "The slope of a line perpendicular to \\( y=\\dfrac{1}{2}x \\) equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\dfrac{1}{2} \\)",
+            "en": "\\( \\dfrac{1}{2} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ميل التوازي لا التعامد.",
+            "en": "This is the slope for a parallel line, not a perpendicular one."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذ المعكوس دون تغيير الإشارة.",
+            "en": "The reciprocal was taken without changing the sign."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( -2 \\)",
+            "en": "\\( -2 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( -\\dfrac{1}{2} \\)",
+            "en": "\\( -\\dfrac{1}{2} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "غُيّرت الإشارة دون أخذ المعكوس.",
+            "en": "The sign was changed without taking the reciprocal."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ميل العمودي هو المعكوس السالب.",
+            "en": "The perpendicular slope is the negative reciprocal."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "معكوس \\( 1/2 \\) هو \\( 2 \\).",
+            "en": "The reciprocal of 1/2 is 2."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "ثم نغيّر الإشارة: \\(-2\\).",
+        "en": "Then change the sign: −2."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ميل مستقيم يتعامد مع \\( y=\\dfrac{1}{2}x \\) يساوي:",
+        "en": "The slope of a line perpendicular to \\( y=\\dfrac{1}{2}x \\) equals:"
+      }
+    },
+    {
+      "id": "G9M-Q71",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-PARALLEL"
+      ],
+      "stem": {
+        "ar": "العلاقة بين المستقيمين \\( y=4x-1 \\) و\\( y=4x+7 \\) هي أنهما:",
+        "en": "The lines \\( y=4x-1 \\) and \\( y=4x+7 \\) are:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "متوازيان (الميل نفسه والمقطع مختلف).",
+            "en": "parallel (same slope, different intercepts)."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "متطابقان.",
+            "en": "the same line."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المقطعان مختلفان، فهما مستقيمان مختلفان.",
+            "en": "The intercepts differ, so they are different lines."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "متعامدان.",
+            "en": "perpendicular."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ميلاهما \\( 4 \\) و\\( 4 \\)، وجداءهما ليس \\(-1\\).",
+            "en": "Both slopes are 4, and 4 × 4 is not −1."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "متقاطعان في نقطة واحدة بميلين مختلفين.",
+            "en": "intersecting at one point with different slopes."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الميلان متساويان فلا يتقاطعان في نقطة واحدة.",
+            "en": "The slopes are equal, so they do not meet at a single point."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قارن الميلين ثم المقطعين.",
+            "en": "Compare the slopes, then the intercepts."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الميل نفسه والمقطع مختلف يعني توازيًا.",
+            "en": "The same slope and a different intercept means the lines are parallel."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الميلان كلاهما \\( 4 \\)، والمقطعان \\(-1\\) و\\( 7 \\) مختلفان، فهما متوازيان.",
+        "en": "Both slopes are 4, and the intercepts −1 and 7 are different, so the lines are parallel."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما العلاقة بين واي تساوي أربعة سين ناقص واحد وواي تساوي أربعة سين زائد سبعة؟",
+        "en": "How are the lines y = 4x − 1 and y = 4x + 7 related?"
+      }
+    },
+    {
+      "id": "G9M-Q72",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-PARALLEL"
+      ],
+      "stem": {
+        "ar": "مستقيم يعامد المستقيم \\( 2x+y=5 \\). ميل هذا العمودي يساوي:",
+        "en": "A line is perpendicular to \\( 2x+y=5 \\). The slope of that perpendicular line equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( -2 \\)",
+            "en": "\\( -2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ميل \\( 2x+y=5 \\) نفسه (للتوازي).",
+            "en": "This is the slope of 2x + y = 5 itself (used for a parallel line)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\dfrac{1}{2} \\)",
+            "en": "\\( \\dfrac{1}{2} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذت إشارة معكوسة دون المعكوس الصحيح.",
+            "en": "The sign was flipped without taking the correct reciprocal."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( -\\dfrac{1}{2} \\)",
+            "en": "\\( -\\dfrac{1}{2} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذ المعكوس دون تغيير إشارة صحيحة من \\(-2\\).",
+            "en": "The reciprocal of −2 is −1/2 only if the sign is not changed; the negative reciprocal of −2 is +1/2."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اكتب \\( y=-2x+5 \\) أولًا.",
+            "en": "First rewrite as y = −2x + 5."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ميل المعطى \\(-2\\).",
+            "en": "The given slope is −2."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المعكوس السالب لـ \\(-2\\) هو \\( 1/2 \\).",
+        "en": "The negative reciprocal of −2 is 1/2."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "مستقيم يعامد المستقيم \\( 2x+y=5 \\). ميل هذا العمودي يساوي:",
+        "en": "A line is perpendicular to \\( 2x+y=5 \\). The slope of that perpendicular line equals:"
+      }
+    },
+    {
+      "id": "G9M-Q73",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-INEQ-OPS"
+      ],
+      "stem": {
+        "ar": "حل المتباينة \\( x-4<10 \\) هو:",
+        "en": "The solution of the inequality \\( x-4<10 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x<6 \\)",
+            "en": "\\( x<6 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرح ٤ من ١٠ مرة أخرى خطأ.",
+            "en": "4 was subtracted from 10 a second time by mistake."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x>14 \\)",
+            "en": "\\( x>14 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست إشارة المتباينة دون موجب لذلك.",
+            "en": "The inequality sign was flipped without a reason."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x<14 \\)",
+            "en": "\\( x<14 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x\\le 14 \\)",
+            "en": "\\( x\\le 14 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المتباينة الأصلية حادة (<) لا تحتوي على التساوي.",
+            "en": "The original inequality is strict (<) and does not include equality."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اجمع ٤ على الطرفين.",
+            "en": "Add 4 to both sides."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جمع عدد موجب لا يغيّر اتجاه المتباينة.",
+            "en": "Adding a positive number does not change the inequality direction."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x<10+4 \\)، أي \\( x<14 \\).",
+        "en": "x < 10 + 4, so x < 14."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل سين ناقص أربعة أصغر من عشرة؟",
+        "en": "What is the solution of x − 4 < 10?"
+      }
+    },
+    {
+      "id": "G9M-Q74",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-INEQ-OPS"
+      ],
+      "stem": {
+        "ar": "حل المتباينة \\( 5x+2\\ge 17 \\) هو:",
+        "en": "The solution of the inequality \\( 5x+2\\ge 17 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x\\ge 3 \\)",
+            "en": "\\( x\\ge 3 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x\\le 3 \\)",
+            "en": "\\( x\\le 3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست الإشارة دون قسمة على عدد سالب.",
+            "en": "The sign was flipped even though we did not divide by a negative."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x\\ge 15 \\)",
+            "en": "\\( x\\ge 15 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "نُسي قسمة \\( 15 \\) على ٥.",
+            "en": "The 15 was not divided by 5."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x\\ge 19 \\)",
+            "en": "\\( x\\ge 19 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "جُمع ٢ بدل طرحه.",
+            "en": "2 was added instead of subtracted."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اطرح ٢ ثم اقسم على ٥.",
+            "en": "Subtract 2, then divide by 5."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "القسمة على خمسة الموجبة تُبقي الاتجاه.",
+            "en": "Dividing by positive 5 keeps the direction."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 5x\\ge 15 \\)، فـ \\( x\\ge 3 \\).",
+        "en": "5x ≥ 15, so x ≥ 3."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل خمسة سين زائد اثنين أكبر من أو يساوي سبعة عشر؟",
+        "en": "What is the solution of 5x + 2 ≥ 17?"
+      }
+    },
+    {
+      "id": "G9M-Q75",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-INEQ-OPS"
+      ],
+      "stem": {
+        "ar": "حل المتباينة \\( -5x>20 \\) هو:",
+        "en": "The solution of the inequality \\( -5x>20 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x>-4 \\)",
+            "en": "\\( x>-4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "نُسيت عكس الإشارة عند القسمة على سالب.",
+            "en": "The sign was not flipped when dividing by a negative."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x>4 \\)",
+            "en": "\\( x>4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُسقطت إشارة السالب وعُكست أو لم تُعكس بشكل صحيح.",
+            "en": "The negative sign was dropped."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x<4 \\)",
+            "en": "\\( x<4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 20/5=4 \\) دون الإشارة السالبة للخمسة.",
+            "en": "20/5 = 4, ignoring that the 5 is negative."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x<-4 \\)",
+            "en": "\\( x<-4 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عند القسمة على عدد سالب تُعكس إشارة المتباينة.",
+            "en": "When you divide by a negative number, flip the inequality sign."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اقسم الطرفين على \\(-5\\).",
+            "en": "Divide both sides by −5."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x<20/(-5) \\)، أي \\( x<-4 \\).",
+        "en": "x < 20/(−5), so x < −4."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل سالب خمسة سين أكبر من عشرين؟",
+        "en": "What is the solution of −5x > 20?"
+      }
+    },
+    {
+      "id": "G9M-Q76",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-INEQ-OPS"
+      ],
+      "stem": {
+        "ar": "حل المتباينة \\( 3-2x\\le 9 \\) هو:",
+        "en": "The solution of the inequality \\( 3-2x\\le 9 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x\\le -3 \\)",
+            "en": "\\( x\\le -3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "نُسيت عكس الإشارة بعد القسمة على \\(-2\\).",
+            "en": "The sign was not flipped after dividing by −2."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x\\ge -3 \\)",
+            "en": "\\( x\\ge -3 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x\\le 3 \\)",
+            "en": "\\( x\\le 3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( (9-3)/2 \\) دون عكس.",
+            "en": "(9 − 3)/2 without flipping the sign."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x\\ge 6 \\)",
+            "en": "\\( x\\ge 6 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرح ٣ خطأ أو نُسي التعامل مع معامل x.",
+            "en": "A slip with the constant or the coefficient of x."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اطرح ٣ أولًا: \\(-2x\\le 6\\).",
+            "en": "First subtract 3: −2x ≤ 6."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ثم اقسم على \\(-2\\) واعكس الإشارة.",
+            "en": "Then divide by −2 and flip the sign."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x\\ge 6/(-2) \\)، أي \\( x\\ge -3 \\).",
+        "en": "x ≥ 6/(−2), so x ≥ −3."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل ثلاثة ناقص اثنين سين أصغر من أو يساوي تسعة؟",
+        "en": "What is the solution of 3 − 2x ≤ 9?"
+      }
+    },
+    {
+      "id": "G9M-Q77",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-COMPOUND"
+      ],
+      "stem": {
+        "ar": "حل المتباينة المركبة \\( 5<x-1<9 \\) هو:",
+        "en": "The solution of the compound inequality \\( 5<x-1<9 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 4<x<8 \\)",
+            "en": "\\( 4<x<8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرح ١ من الطرفين بدل جمعه.",
+            "en": "1 was subtracted from both sides instead of added."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 6<x<10 \\)",
+            "en": "\\( 6<x<10 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 5<x<9 \\)",
+            "en": "\\( 5<x<9 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لم يُضف ١ إلى أي طرف.",
+            "en": "1 was not added to either end."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 6\\le x\\le 10 \\)",
+            "en": "\\( 6\\le x\\le 10 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المتباينة الأصلية حادة ولا تشمل المساواة.",
+            "en": "The original inequality is strict and does not include equality."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اجمع ١ على الأطراف الثلاثة.",
+            "en": "Add 1 to all three parts."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 5+1<x<9+1 \\).",
+            "en": "5 + 1 < x < 9 + 1."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 6<x<10 \\).",
+        "en": "6 < x < 10."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل خمسة أصغر من سين ناقص واحد أصغر من تسعة؟",
+        "en": "What is the solution of 5 < x − 1 < 9?"
+      }
+    },
+    {
+      "id": "G9M-Q78",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-COMPOUND"
+      ],
+      "stem": {
+        "ar": "الجملة «\\( x<-1 \\) أو \\( x>4 \\)» تعني أن x تحقق:",
+        "en": "The statement “\\( x<-1 \\) or \\( x>4 \\)” means that x satisfies:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الشرطين معًا في الوقت نفسه (تقاطع المجموعتين).",
+            "en": "both conditions at the same time (the intersection of the two sets)."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "«أو» تعني اتحادًا لا تقاطعًا؛ ولا يمكن لعدد أن يكون أصغر من \\(-1\\) وأكبر من ٤ معًا.",
+            "en": "“Or” means a union, not an intersection; no number is both less than −1 and greater than 4."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( -1<x<4 \\) فقط.",
+            "en": "only \\( -1<x<4 \\)."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه منطقة «بين» وهي لـ «و» عندما يكون الاتجاه نحو الداخل.",
+            "en": "This is the “between” region, used with “and” when the inequalities point inward."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "واحدًا من الشرطين على الأقل (اتحاد المجموعتين).",
+            "en": "at least one of the two conditions (the union of the two sets)."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x=-1 \\) أو \\( x=4 \\) فقط.",
+            "en": "only \\( x=-1 \\) or \\( x=4 \\)."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المتباينات حادة فلا يدخل الحدّان.",
+            "en": "The inequalities are strict, so the endpoints are not included."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "«أو» في المتباينات المركبة تعني الاتحاد.",
+            "en": "In compound inequalities, “or” means the union."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "النتيجة مجموعتان على طرفي خط الأعداد.",
+            "en": "The result is two rays on the number line."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "x تنتمي إلى الاتحاد: أصغر من \\(-1\\) أو أكبر من ٤.",
+        "en": "x belongs to the union: less than −1 or greater than 4."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ماذا تعني سين أصغر من سالب واحد أو سين أكبر من أربعة؟",
+        "en": "What does x < −1 or x > 4 mean?"
+      }
+    },
+    {
+      "id": "G9M-Q79",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-COMPOUND"
+      ],
+      "stem": {
+        "ar": "حل المتباينة \\( 4\\le 2x\\le 12 \\) هو:",
+        "en": "The solution of the inequality \\( 4\\le 2x\\le 12 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 2\\le x\\le 6 \\)",
+            "en": "\\( 2\\le x\\le 6 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 2<x<6 \\)",
+            "en": "\\( 2<x<6 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُسقط التساوي رغم أن الأصل يتضمن \\(\\le\\).",
+            "en": "Equality was dropped even though the original uses ≤."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 8\\le x\\le 24 \\)",
+            "en": "\\( 8\\le x\\le 24 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ضُرب الطرفان في ٢ بدل القسمة.",
+            "en": "Both sides were multiplied by 2 instead of divided."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 4\\le x\\le 12 \\)",
+            "en": "\\( 4\\le x\\le 12 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لم يُقسم على ٢.",
+            "en": "There was no division by 2."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اقسم الأطراف الثلاثة على ٢.",
+            "en": "Divide all three parts by 2."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "٢ عدد موجب فلا يُعكس الاتجاه.",
+            "en": "2 is positive, so the direction stays the same."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 4/2\\le x\\le 12/2 \\)، أي \\( 2\\le x\\le 6 \\).",
+        "en": "4/2 ≤ x ≤ 12/2, so 2 ≤ x ≤ 6."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل أربعة أصغر من أو يساوي اثنين سين أصغر من أو يساوي اثني عشر؟",
+        "en": "What is the solution of 4 ≤ 2x ≤ 12?"
+      }
+    },
+    {
+      "id": "G9M-Q80",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-COMPOUND"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( x+1\\le 3 \\) و\\( x-1>-2 \\) هو:",
+        "en": "The solution of \\( x+1\\le 3 \\) and \\( x-1>-2 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( -1\\le x\\le 2 \\)",
+            "en": "\\( -1\\le x\\le 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُدخل \\(-1\\) رغم أن \\( x-1>-2 \\) حادة.",
+            "en": "−1 was included even though x − 1 > −2 is strict."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x\\le 2 \\)",
+            "en": "\\( x\\le 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذ شرط واحد فقط.",
+            "en": "Only one of the two conditions was kept."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( -1<x\\le 2 \\)",
+            "en": "\\( -1<x\\le 2 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x\\le 2 \\) أو \\( x>-1 \\)",
+            "en": "\\( x\\le 2 \\) or \\( x>-1 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "«و» تعني التقاطع لا الاتحاد؛ الاتحاد يغطي كل الأعداد تقريبًا.",
+            "en": "“And” means intersection, not union; the union would cover almost every real number."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( x+1\\le 3 \\) تعطي \\( x\\le 2 \\).",
+            "en": "x + 1 ≤ 3 gives x ≤ 2."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x-1>-2 \\) تعطي \\( x>-1 \\).",
+            "en": "x − 1 > −2 gives x > −1."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التقاطع: \\( -1<x\\le 2 \\).",
+        "en": "The intersection is −1 < x ≤ 2."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل سين زائد واحد أصغر من أو يساوي ثلاثة وسين ناقص واحد أكبر من سالب اثنين؟",
+        "en": "What is the solution of x + 1 ≤ 3 and x − 1 > −2?"
+      }
+    },
+    {
+      "id": "G9M-Q81",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-ABS-INEQ"
+      ],
+      "stem": {
+        "ar": "أي القيم الآتية تحقق المتباينة \\( |x|<2 \\)؟",
+        "en": "Which of the following values satisfies \\( |x|<2 \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( |2|=2 \\) وهو ليس أصغر من ٢.",
+            "en": "|2| = 2, which is not less than 2."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 1.5 \\)",
+            "en": "\\( 1.5 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( -3 \\)",
+            "en": "\\( -3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( |-3|=3>2 \\).",
+            "en": "|−3| = 3, which is greater than 2."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 2.5 \\)",
+            "en": "\\( 2.5 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( |2.5|=2.5>2 \\).",
+            "en": "|2.5| = 2.5, which is greater than 2."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( |x|<2 \\) تعني أن بعد x عن صفر أقل من ٢.",
+            "en": "|x| < 2 means the distance from x to 0 is less than 2."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جرّب القيمة المطلقة لكل خيار.",
+            "en": "Test the absolute value of each option."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( |1.5|=1.5<2 \\)، أما ٢ و٢٫٥ و\\( -3 \\) فلا تحقق الشرط.",
+        "en": "|1.5| = 1.5 < 2, while 2, 2.5, and −3 do not satisfy the inequality."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي قيمة تحقق القيمة المطلقة لسين أصغر من اثنين؟",
+        "en": "Which value satisfies |x| < 2?"
+      }
+    },
+    {
+      "id": "G9M-Q82",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-ABS-INEQ"
+      ],
+      "stem": {
+        "ar": "أي الأعداد الآتية يحقق \\( |x|>5 \\)؟",
+        "en": "Which of the following numbers satisfies \\( |x|>5 \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( -6 \\)",
+            "en": "\\( -6 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 5 \\)",
+            "en": "\\( 5 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( |5|=5 \\) وهو ليس أكبر من ٥.",
+            "en": "|5| = 5, which is not greater than 5."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( -4 \\)",
+            "en": "\\( -4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( |-4|=4<5 \\).",
+            "en": "|−4| = 4, which is less than 5."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 0 \\)",
+            "en": "\\( 0 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( |0|=0 \\).",
+            "en": "|0| = 0."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( |x|>5 \\) تعني أن بعد x عن صفر أكبر من ٥.",
+            "en": "|x| > 5 means the distance from x to 0 is greater than 5."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الأعداد أصغر من \\(-5\\) أو أكبر من ٥.",
+            "en": "Numbers less than −5 or greater than 5."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( |-6|=6>5 \\).",
+        "en": "|−6| = 6 > 5."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي عدد يحقق القيمة المطلقة لسين أكبر من خمسة؟",
+        "en": "Which number satisfies |x| > 5?"
+      }
+    },
+    {
+      "id": "G9M-Q83",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-ABS-INEQ"
+      ],
+      "stem": {
+        "ar": "المتباينة \\( |x-1|\\le 3 \\) تكافئ:",
+        "en": "The inequality \\( |x-1|\\le 3 \\) is equivalent to:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x\\le 4 \\)",
+            "en": "\\( x\\le 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا طرف واحد فقط من الحل.",
+            "en": "This is only one end of the solution."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( -3\\le x\\le 3 \\)",
+            "en": "\\( -3\\le x\\le 3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُوملت كأنها \\( |x|\\le 3 \\) دون إزاحة المركز.",
+            "en": "This treats the inequality as |x| ≤ 3, ignoring the shift."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x\\le -2 \\) أو \\( x\\ge 4 \\)",
+            "en": "\\( x\\le -2 \\) or \\( x\\ge 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه صورة «أكبر من أو يساوي» لا «أصغر من أو يساوي».",
+            "en": "This is the form for “greater than or equal”, not “less than or equal”."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( -2\\le x\\le 4 \\)",
+            "en": "\\( -2\\le x\\le 4 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( |x-1|\\le 3 \\) تعني \\( -3\\le x-1\\le 3 \\).",
+            "en": "|x − 1| ≤ 3 means −3 ≤ x − 1 ≤ 3."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اجمع ١ على الأطراف.",
+            "en": "Add 1 to all three parts."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( -2\\le x\\le 4 \\).",
+        "en": "−2 ≤ x ≤ 4."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما مكافئ القيمة المطلقة لسين ناقص واحد أصغر من أو يساوي ثلاثة؟",
+        "en": "What is equivalent to |x − 1| ≤ 3?"
+      }
+    },
+    {
+      "id": "G9M-Q84",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-ABS-INEQ"
+      ],
+      "stem": {
+        "ar": "المتباينة \\( |2x+2|\\ge 6 \\) تكافئ:",
+        "en": "The inequality \\( |2x+2|\\ge 6 \\) is equivalent to:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( -4\\le x\\le 2 \\)",
+            "en": "\\( -4\\le x\\le 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه صورة «أصغر من أو يساوي» بعد التبسيط.",
+            "en": "This is the “less than or equal” form after simplifying."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x\\le -4 \\) أو \\( x\\ge 2 \\)",
+            "en": "\\( x\\le -4 \\) or \\( x\\ge 2 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x\\le -2 \\) أو \\( x\\ge 2 \\)",
+            "en": "\\( x\\le -2 \\) or \\( x\\ge 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "نُسيت قسمة الطرف الأيسر على ٢ بعد \\( 2x+2\\le -6 \\).",
+            "en": "The left piece was not fully divided after 2x + 2 ≤ −6."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x\\le 2 \\)",
+            "en": "\\( x\\le 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرح فرع واحد فقط.",
+            "en": "Only one branch was kept."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( |A|\\ge 6 \\) تعني \\( A\\le -6 \\) أو \\( A\\ge 6 \\).",
+            "en": "|A| ≥ 6 means A ≤ −6 or A ≥ 6."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ضع \\( A=2x+2 \\).",
+            "en": "Let A = 2x + 2."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 2x+2\\le -6 \\) تعطي \\( x\\le -4 \\)، و\\( 2x+2\\ge 6 \\) تعطي \\( x\\ge 2 \\).",
+        "en": "2x + 2 ≤ −6 gives x ≤ −4, and 2x + 2 ≥ 6 gives x ≥ 2."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما مكافئ القيمة المطلقة لاثنين سين زائد اثنين أكبر من أو يساوي ستة؟",
+        "en": "What is equivalent to |2x + 2| ≥ 6?"
+      }
+    },
+    {
+      "id": "G9M-Q85",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-SYS-GRAPH"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( x=3 \\) و\\( y=2 \\) هو نقطة التقاطع:",
+        "en": "The solution of the system \\( x=3 \\) and \\( y=2 \\) is the intersection point:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (2,3) \\)",
+            "en": "\\( (2,3) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلبت الإحداثيتان.",
+            "en": "The coordinates were swapped."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (3,0) \\)",
+            "en": "\\( (3,0) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذ مقطع السين فقط.",
+            "en": "Only the x-intercept was taken."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (3,2) \\)",
+            "en": "\\( (3,2) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (0,2) \\)",
+            "en": "\\( (0,2) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذ مقطع الصاد فقط.",
+            "en": "Only the y-intercept was taken."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المستقيم x=3 رأسي، وy=2 أفقي.",
+            "en": "The line x = 3 is vertical, and y = 2 is horizontal."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يتقاطعان عند اجتماع القيمتين.",
+            "en": "They meet at the pair of those two values."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "النقطة التي سينها ٣ وصادها ٢ هي \\( (3,2) \\).",
+        "en": "The point with x = 3 and y = 2 is (3, 2)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما نقطة تقاطع سين تساوي ثلاثة وواي تساوي اثنين؟",
+        "en": "What is the intersection of x = 3 and y = 2?"
+      }
+    },
+    {
+      "id": "G9M-Q86",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-SYS-GRAPH"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( y=x \\) و\\( y=6-x \\) هو:",
+        "en": "The solution of the system \\( y=x \\) and \\( y=6-x \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (3,3) \\)",
+            "en": "\\( (3,3) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (6,0) \\)",
+            "en": "\\( (6,0) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه نقطة تقاطع \\( y=6-x \\) مع محور السينات فقط.",
+            "en": "This is only where y = 6 − x meets the x-axis."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (2,4) \\)",
+            "en": "\\( (2,4) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا يقع على \\( y=x \\).",
+            "en": "This point does not lie on y = x."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (0,6) \\)",
+            "en": "\\( (0,6) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه نقطة تقاطع \\( y=6-x \\) مع محور الصادات فقط.",
+            "en": "This is only where y = 6 − x meets the y-axis."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عند التقاطع تتساوى عبارتا y.",
+            "en": "At the intersection the two expressions for y are equal."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x=6-x \\).",
+            "en": "x = 6 − x."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 2x=6 \\)، فـ \\( x=3 \\) و\\( y=3 \\).",
+        "en": "2x = 6, so x = 3 and y = 3."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل واي تساوي سين وواي تساوي ستة ناقص سين؟",
+        "en": "What is the solution of y = x and y = 6 − x?"
+      }
+    },
+    {
+      "id": "G9M-Q87",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SYS-GRAPH"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( y=3x \\) و\\( y=12-x \\) هو:",
+        "en": "The solution of the system \\( y=3x \\) and \\( y=12-x \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (4,12) \\)",
+            "en": "\\( (4,12) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( x=12-x \\) بتجاهل أن y=3x.",
+            "en": "x = 12 − x was used, ignoring y = 3x."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (3,9) \\)",
+            "en": "\\( (3,9) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (2,6) \\)",
+            "en": "\\( (2,6) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يقع على \\( y=3x \\) لكن \\( 12-2=10\\neq 6 \\).",
+            "en": "It lies on y = 3x, but 12 − 2 = 10, not 6."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (12,0) \\)",
+            "en": "\\( (12,0) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مقطع سيني لأحد المستقيمين فقط.",
+            "en": "This is only an intercept of one line."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضع \\( 3x=12-x \\).",
+            "en": "Set 3x = 12 − x."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 4x=12 \\).",
+            "en": "4x = 12."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=3 \\) و\\( y=9 \\).",
+        "en": "x = 3 and y = 9."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل واي تساوي ثلاثة سين وواي تساوي اثني عشر ناقص سين؟",
+        "en": "What is the solution of y = 3x and y = 12 − x?"
+      }
+    },
+    {
+      "id": "G9M-Q88",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SYS-GRAPH"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( y=x-1 \\) و\\( y=-2x+8 \\) هو:",
+        "en": "The solution of the system \\( y=x-1 \\) and \\( y=-2x+8 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (2,1) \\)",
+            "en": "\\( (2,1) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 2-1=1 \\) لكن \\( -2(2)+8=4\\neq 1 \\).",
+            "en": "2 − 1 = 1, but −2(2) + 8 = 4, not 1."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (4,3) \\)",
+            "en": "\\( (4,3) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 4-1=3 \\) لكن \\( -2(4)+8=0\\neq 3 \\).",
+            "en": "4 − 1 = 3, but −2(4) + 8 = 0, not 3."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (3,2) \\)",
+            "en": "\\( (3,2) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (1,0) \\)",
+            "en": "\\( (1,0) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مقطع لأحد المستقيمين فقط.",
+            "en": "This is only an intercept of one line."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( x-1=-2x+8 \\).",
+            "en": "x − 1 = −2x + 8."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 3x=9 \\).",
+            "en": "3x = 9."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=3 \\) و\\( y=2 \\).",
+        "en": "x = 3 and y = 2."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل واي تساوي سين ناقص واحد وواي تساوي سالب اثنين سين زائد ثمانية؟",
+        "en": "What is the solution of y = x − 1 and y = −2x + 8?"
+      }
+    },
+    {
+      "id": "G9M-Q89",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SYS-GRAPH"
+      ],
+      "stem": {
+        "ar": "النظام \\( y=2x+1 \\) و\\( y=2x-4 \\) له:",
+        "en": "The system \\( y=2x+1 \\) and \\( y=2x-4 \\) has:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "حل واحد \\( (0,1) \\).",
+            "en": "one solution \\( (0,1) \\)."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه نقطة على المستقيم الأول فقط.",
+            "en": "This point lies on the first line only."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "عدد غير منتهٍ من الحلول (المستقيمان متطابقان).",
+            "en": "infinitely many solutions (the lines coincide)."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المقطعان مختلفان، فليسا المستقيم نفسه.",
+            "en": "The intercepts differ, so the lines are not the same."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الحل \\( (2,5) \\).",
+            "en": "the solution \\( (2,5) \\)."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يقع على الأول: \\( 2(2)+1=5 \\)، لا على الثاني.",
+            "en": "It lies on the first line, not the second."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لا حل (المستقيمان متوازيان).",
+            "en": "no solution (the lines are parallel)."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الميلان متساويان.",
+            "en": "The slopes are equal."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المقطعان ١ و\\( -4 \\) مختلفان.",
+            "en": "The intercepts 1 and −4 are different."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "ميلان متساويان ومقطعان مختلفان تعني توازيًا ولا تقاطع، فلا حل.",
+        "en": "Equal slopes and different intercepts mean the lines are parallel and never meet, so there is no solution."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "كم حلًا للنظام واي تساوي اثنين سين زائد واحد وواي تساوي اثنين سين ناقص أربعة؟",
+        "en": "How many solutions does y = 2x + 1 and y = 2x − 4 have?"
+      }
+    },
+    {
+      "id": "G9M-Q90",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-SYS-SUB"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( y=x+2 \\) و\\( x+y=10 \\) بطريقة التعويض هو:",
+        "en": "The solution of the system \\( y=x+2 \\) and \\( x+y=10 \\) by substitution is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (6,4) \\)",
+            "en": "\\( (6,4) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلبت قيمتا x وy.",
+            "en": "The values of x and y were swapped."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (4,6) \\)",
+            "en": "\\( (4,6) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (2,8) \\)",
+            "en": "\\( (2,8) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( x=2 \\) من \\( y=x+2 \\) مع تخمين y=8.",
+            "en": "x = 2 was guessed from y = x + 2 with y = 8."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (5,5) \\)",
+            "en": "\\( (5,5) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُهمل أن y تزيد عن x باثنين.",
+            "en": "The condition that y is 2 more than x was ignored."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عوّض \\( y=x+2 \\) في \\( x+y=10 \\).",
+            "en": "Substitute y = x + 2 into x + y = 10."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x+(x+2)=10 \\).",
+            "en": "x + (x + 2) = 10."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 2x+2=10 \\)، فـ \\( x=4 \\) و\\( y=6 \\).",
+        "en": "2x + 2 = 10, so x = 4 and y = 6."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل واي تساوي سين زائد اثنين وسين زائد واي تساوي عشرة بالتعويض؟",
+        "en": "What is the substitution solution of y = x + 2 and x + y = 10?"
+      }
+    },
+    {
+      "id": "G9M-Q91",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-SYS-SUB"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( y=3x \\) و\\( 2x+y=20 \\) هو:",
+        "en": "The solution of the system \\( y=3x \\) and \\( 2x+y=20 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (4,12) \\)",
+            "en": "\\( (4,12) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (5,15) \\)",
+            "en": "\\( (5,15) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 5+15=20 \\) نسيان معامل ٢ أمام x.",
+            "en": "5 + 15 = 20, forgetting the coefficient 2 on x."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (10,10) \\)",
+            "en": "\\( (10,10) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا يحقق y=3x.",
+            "en": "This does not satisfy y = 3x."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (2,6) \\)",
+            "en": "\\( (2,6) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 2(2)+6=10\\neq 20 \\).",
+            "en": "2(2) + 6 = 10, not 20."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عوّض \\( y=3x \\) في المعادلة الثانية.",
+            "en": "Substitute y = 3x into the second equation."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 2x+3x=20 \\).",
+            "en": "2x + 3x = 20."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 5x=20 \\)، فـ \\( x=4 \\) و\\( y=12 \\).",
+        "en": "5x = 20, so x = 4 and y = 12."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل واي تساوي ثلاثة سين واثنين سين زائد واي تساوي عشرين؟",
+        "en": "What is the solution of y = 3x and 2x + y = 20?"
+      }
+    },
+    {
+      "id": "G9M-Q92",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SYS-SUB"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( x=y-3 \\) و\\( x+2y=12 \\) هو:",
+        "en": "The solution of the system \\( x=y-3 \\) and \\( x+2y=12 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (5,2) \\)",
+            "en": "\\( (5,2) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلبت الإحداثيتان.",
+            "en": "The coordinates were swapped."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (3,6) \\)",
+            "en": "\\( (3,6) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تحقق \\( x=y-3 \\) لكن \\( 3+2\\times 6=15\\neq 12 \\).",
+            "en": "x = y − 3 holds, but x + 2y = 3 + 12 = 15, not 12."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (2,5) \\)",
+            "en": "\\( (2,5) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (0,3) \\)",
+            "en": "\\( (0,3) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 0=3-3 \\) لكن \\( 0+6=6\\neq 12 \\).",
+            "en": "0 = 3 − 3, but 0 + 6 = 6, not 12."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عوّض \\( x=y-3 \\) في \\( x+2y=12 \\).",
+            "en": "Substitute x = y − 3 into x + 2y = 12."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( (y-3)+2y=12 \\).",
+            "en": "(y − 3) + 2y = 12."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 3y-3=12 \\)، فـ \\( y=5 \\) و\\( x=2 \\).",
+        "en": "3y − 3 = 12, so y = 5 and x = 2."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل سين تساوي واي ناقص ثلاثة وسين زائد اثنين واي تساوي اثني عشر؟",
+        "en": "What is the solution of x = y − 3 and x + 2y = 12?"
+      }
+    },
+    {
+      "id": "G9M-Q93",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SYS-SUB"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( y=2x-1 \\) و\\( 3x-y=8 \\) هو:",
+        "en": "The solution of the system \\( y=2x-1 \\) and \\( 3x-y=8 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (3,5) \\)",
+            "en": "\\( (3,5) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( y=2(3)-1=5 \\) لكن \\( 3(3)-5=4\\neq 8 \\).",
+            "en": "y = 2(3) − 1 = 5, but 3(3) − 5 = 4, not 8."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (13,7) \\)",
+            "en": "\\( (13,7) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلبت القيمتان.",
+            "en": "The two values were swapped."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (4,7) \\)",
+            "en": "\\( (4,7) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( y=8-1=7 \\) بتخمين، و\\( 3(4)-7=5\\neq 8 \\).",
+            "en": "y was guessed as 7, and 3(4) − 7 = 5, not 8."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (7,13) \\)",
+            "en": "\\( (7,13) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عوّض \\( y=2x-1 \\) في \\( 3x-y=8 \\).",
+            "en": "Substitute y = 2x − 1 into 3x − y = 8."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 3x-(2x-1)=8 \\).",
+            "en": "3x − (2x − 1) = 8."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 3x-2x+1=8 \\)، فـ \\( x=7 \\) و\\( y=13 \\).",
+        "en": "3x − 2x + 1 = 8, so x = 7 and y = 13."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل واي تساوي اثنين سين ناقص واحد وثلاثة سين ناقص واي تساوي ثمانية؟",
+        "en": "What is the solution of y = 2x − 1 and 3x − y = 8?"
+      }
+    },
+    {
+      "id": "G9M-Q94",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-SYS-ELIM"
+      ],
+      "stem": {
+        "ar": "بحذف y من النظام \\( x+y=10 \\) و\\( x-y=2 \\) نحصل على الحل:",
+        "en": "Eliminating y from the system \\( x+y=10 \\) and \\( x-y=2 \\) gives the solution:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (6,4) \\)",
+            "en": "\\( (6,4) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (4,6) \\)",
+            "en": "\\( (4,6) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلبت الإحداثيتان.",
+            "en": "The coordinates were swapped."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (8,2) \\)",
+            "en": "\\( (8,2) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "جُمع خطأ فحُسب \\( 2x=16 \\).",
+            "en": "The equations were added incorrectly, as if 2x = 16."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (5,5) \\)",
+            "en": "\\( (5,5) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُهملت المعادلة الثانية.",
+            "en": "The second equation was ignored."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اجمع المعادلتين لحذف y.",
+            "en": "Add the two equations to eliminate y."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 2x=12 \\).",
+            "en": "2x = 12."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=6 \\) ثم \\( 6+y=10 \\) فـ \\( y=4 \\).",
+        "en": "x = 6, then 6 + y = 10, so y = 4."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما الحل بعد حذف واي من سين زائد واي تساوي عشرة وسين ناقص واي تساوي اثنين؟",
+        "en": "What solution do you get after eliminating y from x + y = 10 and x − y = 2?"
+      }
+    },
+    {
+      "id": "G9M-Q95",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SYS-ELIM"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( 3x+y=11 \\) و\\( x-y=1 \\) بالحذف هو:",
+        "en": "The solution of the system \\( 3x+y=11 \\) and \\( x-y=1 \\) by elimination is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (2,3) \\)",
+            "en": "\\( (2,3) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلبت الإحداثيتان.",
+            "en": "The coordinates were swapped."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (3,2) \\)",
+            "en": "\\( (3,2) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (4,1) \\)",
+            "en": "\\( (4,1) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تحقق \\( x-y=3 \\) لا \\( 1 \\). \\( 4-1=3 \\).",
+            "en": "This fits x − y = 3, not 1."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (1,8) \\)",
+            "en": "\\( (1,8) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تحقق المعادلة الأولى فقط إذا \\( 3+8=11 \\)، لكن \\( 1-8\\neq 1 \\).",
+            "en": "This satisfies only the first equation."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اجمع المعادلتين لحذف y.",
+            "en": "Add the equations to eliminate y."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 4x=12 \\).",
+            "en": "4x = 12."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=3 \\) ثم \\( 3-y=1 \\) فـ \\( y=2 \\).",
+        "en": "x = 3, then 3 − y = 1, so y = 2."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل ثلاثة سين زائد واي تساوي أحد عشر وسين ناقص واي تساوي واحدًا بالحذف؟",
+        "en": "What is the elimination solution of 3x + y = 11 and x − y = 1?"
+      }
+    },
+    {
+      "id": "G9M-Q96",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SYS-ELIM"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( 2x+3y=12 \\) و\\( 2x-y=4 \\) بالحذف هو:",
+        "en": "The solution of the system \\( 2x+3y=12 \\) and \\( 2x-y=4 \\) by elimination is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (2,3) \\)",
+            "en": "\\( (2,3) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 2(2)+3(3)=13\\neq 12 \\).",
+            "en": "2(2) + 3(3) = 13, not 12."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (4,0) \\)",
+            "en": "\\( (4,0) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تحقق الثانية: \\( 8-0=8\\neq 4 \\).",
+            "en": "The second equation gives 8 − 0 = 8, not 4."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (3,2) \\)",
+            "en": "\\( (3,2) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (1, 10/3) \\)",
+            "en": "\\( \\left(1,\\dfrac{10}{3}\\right) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "نتج من إبقاء 2x دون حذف صحيح.",
+            "en": "This comes from leaving 2x in place without a correct elimination."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اطرح المعادلتين لحذف 2x.",
+            "en": "Subtract the equations to eliminate 2x."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( (2x+3y)-(2x-y)=12-4 \\).",
+            "en": "(2x + 3y) − (2x − y) = 12 − 4."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 4y=8 \\)، فـ \\( y=2 \\) ثم \\( 2x-2=4 \\) فـ \\( x=3 \\).",
+        "en": "4y = 8, so y = 2, then 2x − 2 = 4, so x = 3."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل اثنين سين زائد ثلاثة واي تساوي اثني عشر واثنين سين ناقص واي تساوي أربعة؟",
+        "en": "What is the elimination solution of 2x + 3y = 12 and 2x − y = 4?"
+      }
+    },
+    {
+      "id": "G9M-Q97",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SYS-ELIM"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( 3x+2y=16 \\) و\\( 2x-2y=4 \\) بالحذف هو:",
+        "en": "The solution of the system \\( 3x+2y=16 \\) and \\( 2x-2y=4 \\) by elimination is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (4,2) \\)",
+            "en": "\\( (4,2) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (2,4) \\)",
+            "en": "\\( (2,4) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلبت الإحداثيتان.",
+            "en": "The coordinates were swapped."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (4,0) \\)",
+            "en": "\\( (4,0) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تحقق الثانية إذا أُسقط y: \\( 8=4 \\) خطأ. \\( 2(4)-0=8\\neq 4 \\).",
+            "en": "2(4) − 0 = 8, not 4."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (6,-1) \\)",
+            "en": "\\( (6,-1) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 3(6)+2(-1)=16 \\) نعم، لكن \\( 12+2=14\\neq 4 \\).",
+            "en": "The first equation holds, but 2(6) − 2(−1) = 14, not 4."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اجمع المعادلتين لحذف y.",
+            "en": "Add the equations to eliminate y."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 5x=20 \\).",
+            "en": "5x = 20."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x=4 \\) ثم \\( 2(4)-2y=4 \\) فـ \\( 8-2y=4 \\) و\\( y=2 \\).",
+        "en": "x = 4, then 2(4) − 2y = 4, so 8 − 2y = 4 and y = 2."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما حل ثلاثة سين زائد اثنين واي تساوي ستة عشر واثنين سين ناقص اثنين واي تساوي أربعة؟",
+        "en": "What is the elimination solution of 3x + 2y = 16 and 2x − 2y = 4?"
+      }
+    },
+    {
+      "id": "G9M-Q98",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-SYS-APP"
+      ],
+      "stem": {
+        "ar": "دفتر ثمنه n ريال وقلم ثمنه p ريال. إذا كان \\( n+2p=9 \\) و\\( 3n+4p=23 \\)، فما ثمن القلم؟",
+        "en": "A notebook costs n riyals and a pen costs p riyals. If \\( n+2p=9 \\) and \\( 3n+4p=23 \\), what is the price of the pen?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 5 \\) ريالات",
+            "en": "\\( 5 \\) riyals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه قيمة n لا p.",
+            "en": "This is the value of n, not p."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 2 \\) ريالان",
+            "en": "\\( 2 \\) riyals"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 3 \\) ريالات",
+            "en": "\\( 3 \\) riyals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب متوسط المعطيات.",
+            "en": "An average of the given totals was used."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 4 \\) ريالات",
+            "en": "\\( 4 \\) riyals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُخذ معامل p في المعادلة الثانية.",
+            "en": "The coefficient of p in the second equation was taken as the price."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اضرب المعادلة الأولى في ٣ ثم اطرح.",
+            "en": "Multiply the first equation by 3, then subtract."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 3n+6p=27 \\) و\\( 3n+4p=23 \\).",
+            "en": "3n + 6p = 27 and 3n + 4p = 23."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "بالطرح \\( 2p=4 \\) فـ \\( p=2 \\) (و\\( n=5 \\)).",
+        "en": "Subtracting gives 2p = 4, so p = 2 (and n = 5)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "دفتر بـ ن ريال وقلم بـ بـ ريال. إذا كان ن زائد اثنين بـ تساوي تسعة وثلاثة ن زائد أربعة بـ تساوي ثلاثة وعشرين، فما ثمن القلم؟",
+        "en": "A notebook costs n riyals and a pen costs p riyals. If n + 2p = 9 and 3n + 4p = 23, what is the price of the pen?"
+      }
+    },
+    {
+      "id": "G9M-Q99",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SYS-APP"
+      ],
+      "stem": {
+        "ar": "مع عادل ٤٠ قطعة من فئة ريال وفئة ريالين مجموع قيمتها ٥٥ ريالًا. كم قطعة من فئة الريالين معه؟",
+        "en": "Adel has 40 coins of 1-riyal and 2-riyal denominations, worth 55 riyals in total. How many 2-riyal coins does he have?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 25 \\)",
+            "en": "\\( 25 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه عدد قطع الريال الواحد.",
+            "en": "This is the number of 1-riyal coins."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 40 \\)",
+            "en": "\\( 40 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا مجموع القطع لا عدد فئة الريالين.",
+            "en": "This is the total number of coins, not the number of 2-riyal coins."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 15 \\)",
+            "en": "\\( 15 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 10 \\)",
+            "en": "\\( 10 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 55-40=15 \\) ثم نُقص خطأ، أو \\( 55/2 \\) مقرّبًا.",
+            "en": "A slip after 55 − 40 = 15, or 55/2 was rounded."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ليكن t عدد قطع الريالين وo عدد قطع الريال.",
+            "en": "Let t be the number of 2-riyal coins and o the number of 1-riyal coins."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( o+t=40 \\) و\\( o+2t=55 \\).",
+            "en": "o + t = 40 and o + 2t = 55."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "بالطرح \\( t=15 \\) (و\\( o=25 \\)): \\( 25\\times 1+15\\times 2=55 \\).",
+        "en": "Subtracting gives t = 15 (and o = 25): 25 × 1 + 15 × 2 = 55."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "مع عادل أربعون قطعة من ريال وريالين مجموعها خمسة وخمسون ريالًا. كم قطعة من فئة الريالين؟",
+        "en": "Adel has 40 coins of 1 and 2 riyals totaling 55 riyals. How many 2-riyal coins does he have?"
+      }
+    },
+    {
+      "id": "G9M-Q100",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-SYS-APP"
+      ],
+      "stem": {
+        "ar": "سعر تذكرة كبيرة x ريال وصغيرة y ريال. إذا كان مجموع تذكرتين كبيرتين وثلاث صغيرة ٢٥ ريالًا، ومجموع كبيرة واحدة وأربع صغيرة ٢٠ ريالًا، فما سعر التذكرة الكبيرة؟",
+        "en": "A large ticket costs x riyals and a small ticket costs y riyals. Two large tickets and three small ones cost 25 riyals, and one large ticket and four small ones cost 20 riyals. What is the price of a large ticket?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 4 \\) ريالات",
+            "en": "\\( 4 \\) riyals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه سعر التذكرة الصغيرة y.",
+            "en": "This is the price y of a small ticket."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 5 \\) ريالات",
+            "en": "\\( 5 \\) riyals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تخمين قريب من المتوسط.",
+            "en": "A guess near an average of the totals."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 7 \\) ريالات",
+            "en": "\\( 7 \\) riyals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تقدير دون حل النظام حلًا كاملًا.",
+            "en": "An estimate without fully solving the system."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 8 \\) ريالات",
+            "en": "\\( 8 \\) riyals"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "النظام: \\( 2x+3y=25 \\) و\\( x+4y=20 \\).",
+            "en": "The system is 2x + 3y = 25 and x + 4y = 20."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اضرب الثانية في ٢ ثم اطرح لحذف x.",
+            "en": "Multiply the second equation by 2, then subtract to eliminate x."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 2x+8y=40 \\) مطروحًا منها \\( 2x+3y=25 \\) تعطي \\( 5y=15 \\) فـ \\( y=3 \\). ثم \\( x+4\\cdot 3=20 \\) فـ \\( x=8 \\).",
+        "en": "2x + 8y = 40 minus 2x + 3y = 25 gives 5y = 15, so y = 3. Then x + 12 = 20, so x = 8."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "تذكرتان كبيرتان وثلاث صغيرة بـ خمسة وعشرين، وكبيرة وأربع صغيرة بـ عشرين. ما سعر الكبيرة؟",
+        "en": "Two large and three small tickets cost 25, and one large and four small cost 20. What is the large ticket price?"
+      }
     }
   ]
 }

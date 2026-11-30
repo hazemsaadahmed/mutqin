@@ -924,3 +924,12 @@ html[dir="rtl"] .xp-toast.is-in { transform: translate(50%, 0); }
   margin-top: 4px;
   unicode-bidi: isolate;
 }
+
+
+.practice-promise {
+  margin: 4px 0 16px;
+  text-align: center;
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: var(--color-action);
+}

@@ -21,9 +21,10 @@
       freeBadge: "مجاني",
       start: "ابدأ التدريب",
       practice: "وضع التدريب",
-      practiceHint: "تلميحات متدرجة بعد كل سؤال، مع تصحيح فوري.",
+      practiceHint: "١٠٠ سؤال تدريبي مع تلميحات متدرجة وتصحيح فوري.",
       timed: "محاكاة مؤقتة",
-      timedHint: "اختبار كامل بوقت محدد. الشرح يظهر في النهاية.",
+      timedHint: (n) => (n ? `محاكاة من ${n} سؤالًا تُختار عشوائيًا من البنك، بوقت محدد. الشرح يظهر في النهاية.` : "اختبار كامل بوقت محدد. الشرح يظهر في النهاية."),
+      hundredPractice: "١٠٠ سؤال تدريبي لكل مادة",
       questionOf: (i, n) => `السؤال ${i} من ${n}`,
       listen: "استمع إلى نص السؤال",
       confirm: "تأكيد الإجابة",
@@ -92,9 +93,10 @@
       freeBadge: "Free",
       start: "Start practice",
       practice: "Practice mode",
-      practiceHint: "Stepped hints and instant feedback after each question.",
+      practiceHint: "100 practice questions with stepped hints and instant feedback.",
       timed: "Timed simulation",
-      timedHint: "A full timed run. Explanations appear at the end.",
+      timedHint: (n) => (n ? `A timed mock of ${n} questions drawn at random from the bank. Explanations appear at the end.` : "A full timed run. Explanations appear at the end."),
+      hundredPractice: "100 practice questions per subject",
       questionOf: (i, n) => `Question ${i} of ${n}`,
       listen: "Listen to the question",
       confirm: "Confirm answer",
@@ -174,6 +176,7 @@
     lastView: null,
     bonusXp: 0,
     celebrate: false,
+    quizSet: null,
   };
 
   const app = document.getElementById("app");
@@ -343,8 +346,52 @@
       </header>`;
   }
 
+
+  function shuffled(list) {
+    const a = list.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const tmp = a[i];
+      a[i] = a[j];
+      a[j] = tmp;
+    }
+    return a;
+  }
+
+  function sampleQuiz(all, n) {
+    if (!all.length) return [];
+    if (all.length <= n) return shuffled(all);
+    const want = {
+      easy: Math.round(n * 0.3),
+      medium: Math.round(n * 0.5),
+      hard: Math.round(n * 0.2),
+    };
+    let sum = want.easy + want.medium + want.hard;
+    if (sum > n) want.medium -= sum - n;
+    if (sum < n) want.medium += n - sum;
+    const buckets = { easy: [], medium: [], hard: [] };
+    all.forEach((q) => {
+      const key = buckets[q.difficulty] ? q.difficulty : "medium";
+      buckets[key].push(q);
+    });
+    ["easy", "medium", "hard"].forEach((k) => { buckets[k] = shuffled(buckets[k]); });
+    const picked = [];
+    const leftover = [];
+    ["easy", "medium", "hard"].forEach((k) => {
+      picked.push.apply(picked, buckets[k].slice(0, want[k]));
+      leftover.push.apply(leftover, buckets[k].slice(want[k]));
+    });
+    const rest = shuffled(leftover);
+    while (picked.length < n && rest.length) picked.push(rest.shift());
+    return shuffled(picked).slice(0, n);
+  }
+
   function questions() {
-    return (state.bank && state.bank.questions) || [];
+    const all = (state.bank && state.bank.questions) || [];
+    if ((state.view === "quiz" || state.view === "results") && Array.isArray(state.quizSet) && state.quizSet.length) {
+      return state.quizSet;
+    }
+    return all;
   }
 
   function outcomeById(id) {
@@ -402,6 +449,13 @@
     state.leadError = "";
     state.leadResent = false;
     state.startedAt = Date.now();
+    const all = (state.bank && state.bank.questions) || [];
+    if (state.mode === "timed") {
+      const cap = (state.bank.settings && state.bank.settings.timedSampleSize) || all.length;
+      state.quizSet = sampleQuiz(all, Math.min(cap, all.length));
+    } else {
+      state.quizSet = all.slice();
+    }
     const total = (state.bank.settings && state.bank.settings.timedDefaultSeconds) || 480;
     state.remaining = state.mode === "timed" ? total : null;
     if (state.mode === "timed") startTimer();
@@ -657,7 +711,7 @@
               <strong>${t("practice")}</strong><span>${t("practiceHint")}</span>
             </button>
             <button class="mode" type="button" data-mode="timed" aria-pressed="${state.mode === "timed"}">
-              <strong>${t("timed")}</strong><span>${t("timedHint")}</span>
+              <strong>${t("timed")}</strong><span>${t("timedHint", Math.min((state.bank.settings && state.bank.settings.timedSampleSize) || questions().length, questions().length))}</span>
             </button>
           </div>
           <button class="primary-btn" type="button" data-act="start">${t("start")}</button>

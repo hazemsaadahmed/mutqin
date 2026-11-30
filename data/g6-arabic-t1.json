@@ -12,8 +12,8 @@
       "en": "Grade 6 Arabic (Lughati) — Term 1"
     },
     "subtitle": {
-      "ar": "ثلاثون سؤالًا أصليًا في وحدة قدوات ومثل عليا",
-      "en": "Thirty original questions from the Role models unit"
+      "ar": "١٠٠ سؤال تدريبي أصلي وفق خريطة منهج ١٤٤٨",
+      "en": "100 original practice questions mapped to the 1448 curriculum"
     },
     "grade": 6,
     "gradeLabel": {
@@ -35,7 +35,8 @@
   },
   "settings": {
     "timedDefaultSeconds": 2700,
-    "pointsDefault": 1
+    "pointsDefault": 1,
+    "timedSampleSize": 30
   },
   "outcomes": [
     {
@@ -157,6 +158,17 @@
       "chapter": {
         "ar": "الاستماع والقراءة والتواصل",
         "en": "Listening, reading, and communication"
+      }
+    },
+    {
+      "id": "G6A-T1-NASKH",
+      "label": {
+        "ar": "خط النسخ",
+        "en": "Naskh handwriting"
+      },
+      "chapter": {
+        "ar": "الخط",
+        "en": "Handwriting"
       }
     }
   ],
@@ -2651,6 +2663,6096 @@
         "en": "A suitable talk about a role model names a clear trait, a concrete deed, and an effect others can follow. Random details about walls, food, or blank pages do not build that description."
       },
       "points": 1
+    },
+    {
+      "id": "G6A-Q31",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-WASL-QAT"
+      ],
+      "stem": {
+        "ar": "في أي الكلمات الآتية همزة وصل؟",
+        "en": "In which of the following words is the initial hamza a connecting hamza (hamzat al-wasl)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "أَكَلَ",
+            "en": "akala (he ate)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "همزة الماضي الثلاثي «أكل» همزة قطع.",
+            "en": "The hamza of the three-letter past verb akala is a cutting hamza."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "استخرجَ",
+            "en": "istakhraja (he extracted)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "أحمدُ",
+            "en": "Ahmad"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "همزة العلم «أحمد» همزة قطع.",
+            "en": "The hamza of the proper name Ahmad is a cutting hamza."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "إلى",
+            "en": "ila (to)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "همزة حرف الجر «إلى» همزة قطع.",
+            "en": "The hamza of the preposition ila is a cutting hamza."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "همزة الوصل تدخل في بعض الأفعال الخماسية والسداسية وفي «ال» وبعض الأسماء.",
+            "en": "A connecting hamza appears in some five- and six-letter verbs, in al-, and in some nouns."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "استخرج فعل سداسي يبدأ بهمزة وصل.",
+            "en": "istakhraja is a six-letter verb beginning with a connecting hamza."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "همزة «استخرج» همزة وصل، بخلاف أكل وأحمد وإلى فهي قطع.",
+        "en": "The hamza of istakhraja is a connecting hamza, unlike akala, Ahmad, and ila, which are cutting."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في أي الكلمات الآتية همزة وصل؟",
+        "en": "In which of the following words is the initial hamza a connecting hamza (hamzat al-wasl)?"
+      }
+    },
+    {
+      "id": "G6A-Q32",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-WASL-QAT"
+      ],
+      "stem": {
+        "ar": "همزة «ال» التعريف في كلمة «الكتاب» هي:",
+        "en": "The hamza of the definite article al- in the word al-kitab is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "همزة وصل.",
+            "en": "a connecting hamza."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "همزة قطع تُنطق دائمًا بعد الواو كما تُنطق في أول الكلام من غير تخفيف.",
+            "en": "a cutting hamza that is always pronounced after waw exactly as at the start of speech, with no weakening."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "همزة «ال» وصل تسقط في النطق بعد حركة سابقة.",
+            "en": "The hamza of al- is a connecting hamza and is dropped in pronunciation after a preceding vowel."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ليست همزة.",
+            "en": "not a hamza at all."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ألف «ال» همزة وصل.",
+            "en": "The alif of al- is a connecting hamza."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "همزة متوسطة على واو.",
+            "en": "a medial hamza on waw."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هي في أول الأداة «ال» لا متوسطة.",
+            "en": "It is at the beginning of the article al-, not medial."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "من مواضع همزة الوصل: «ال» التعريف.",
+            "en": "One place for a connecting hamza is the article al-."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تُنطق في الابتداء وتسقط في الدرج.",
+            "en": "It is pronounced at the start of speech and dropped in connected speech."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "همزة «ال» في «الكتاب» همزة وصل.",
+        "en": "The hamza of al- in al-kitab is a connecting hamza."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "همزة «ال» التعريف في كلمة «الكتاب» هي:",
+        "en": "The hamza of the definite article al- in the word al-kitab is:"
+      }
+    },
+    {
+      "id": "G6A-Q33",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-WASL-QAT"
+      ],
+      "stem": {
+        "ar": "أي الجمل كُتبت فيها همزة القطع في أول الفعل كتابة صحيحة؟",
+        "en": "In which sentence is the cutting hamza at the beginning of the verb written correctly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "اكلَ الولدُ التفاحةَ. (من غير همزة ظاهرة على الألف)",
+            "en": "akala al-waladu... (with no visible hamza on the alif)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفعل الثلاثي «أكل» همزته قطع فتُكتب «أكل».",
+            "en": "The three-letter verb akala has a cutting hamza, so it is written أكل."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "استمعُ إلى النشرة. بهمزة قطع على الألف (أستمع) إذا أُريد الماضي السداسي «استمع»",
+            "en": "astami'u... with a cutting hamza if the intended verb is the six-letter past istama'a"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ماضي «استمع» السداسي همزته وصل: استمعَ.",
+            "en": "The six-letter past istama'a has a connecting hamza: استمع."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "أكرمَ المعلمُ الطالبَ.",
+            "en": "akrama al-mu'allimu al-taliba. (he honoured)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "انطلقَ اللاعبُ بهمزة قطع «أنطلق» إذا كان الماضي الخماسي «انطلق»",
+            "en": "intalaqa written as a cutting أنطلق if the five-letter past is meant"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انطلق خماسي فهمزته وصل.",
+            "en": "intalaqa is five-letter, so its hamza is connecting."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "همزة القطع تُكتب وتُنطق في الماضي الثلاثي والرباعي مثل أكل وأكرم.",
+            "en": "A cutting hamza is written and pronounced in three- and four-letter past verbs such as akala and akrama."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أكرم رباعي على وزن أفعل فهمزته قطع.",
+            "en": "akrama is a four-letter verb on the pattern af'ala, so its hamza is cutting."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجملة الصحيحة: أكرمَ المعلمُ الطالبَ.",
+        "en": "The correct sentence is أكرمَ المعلمُ الطالبَ."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الجمل كُتبت فيها همزة القطع في أول الفعل كتابة صحيحة؟",
+        "en": "In which sentence is the cutting hamza at the beginning of the verb written correctly?"
+      }
+    },
+    {
+      "id": "G6A-Q34",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-WASL-QAT"
+      ],
+      "stem": {
+        "ar": "في «يا اسمَعْ النصيحةَ» إذا كُتبت همزة فعل الأمر من الثلاثي «سمع» بعد «يا»، فالصحيح أنها:",
+        "en": "In a phrase beginning with the particle ya followed by the imperative of the three-letter verb sami'a (listen), the hamza is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "همزة قطع واجبة في أمر الثلاثي كهمزة «أكل».",
+            "en": "a required cutting hamza in the imperative of a three-letter verb, like the hamza of akala."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أمر الثلاثي مثل «اسمع» همزته وصل.",
+            "en": "The imperative of a three-letter verb such as isma' has a connecting hamza."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ليست ألفًا أصلًا في أي أمر.",
+            "en": "not an alif at all in any imperative."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ألف الوصل تظهر في أمر بعض الثلاثي.",
+            "en": "A connecting alif does appear in the imperative of some three-letter verbs."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "همزة متطرفة على السطر.",
+            "en": "a final hamza on the line."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الهمزة هنا في أول الأمر.",
+            "en": "The hamza here is at the beginning of the imperative."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "همزة وصل في أمر الثلاثي «اسمع»، تسقط في النطق بعد حركة «يا» في درج الكلام.",
+            "en": "a connecting hamza in the three-letter imperative isma', dropped in pronunciation after the vowel of ya in connected speech."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أمر الفعل الثلاثي مثل اكتب واسمع همزته وصل.",
+            "en": "The imperative of a three-letter verb such as uktub or isma' has a connecting hamza."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "في درج الكلام بعد حركة تسقط نطقًا.",
+            "en": "In connected speech after a vowel it is dropped in pronunciation."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "همزة «اسمع» وصل، وتسقط نطقًا بعد «يا» في الدرج.",
+        "en": "The hamza of isma' is connecting, and it is dropped in pronunciation after ya in connected speech."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في «يا اسمَعْ النصيحةَ» إذا كُتبت همزة فعل الأمر من الثلاثي «سمع» بعد «يا»، فالصحيح أنها:",
+        "en": "In a phrase beginning with the particle ya followed by the imperative of the three-letter verb sami'a (listen), the hamza is:"
+      }
+    },
+    {
+      "id": "G6A-Q35",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-WASL-QAT"
+      ],
+      "stem": {
+        "ar": "أي التمييزات الآتية بين همزتي الوصل والقطع أدق؟",
+        "en": "Which of the following distinctions between connecting and cutting hamza is most accurate?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "القطع تُكتب وتُنطق في الابتداء والدرج، والوصل تُنطق في الابتداء وتسقط في الدرج.",
+            "en": "A cutting hamza is written and pronounced both at the start and in connected speech; a connecting hamza is pronounced at the start and dropped in connected speech."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الوصل تُنطق دائمًا في الدرج، والقطع تسقط دائمًا في الابتداء.",
+            "en": "A connecting hamza is always pronounced in connected speech, and a cutting hamza is always dropped at the start."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا عكس القاعدة.",
+            "en": "This is the opposite of the rule."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لا فرق في النطق بين النوعين أبدًا.",
+            "en": "There is never any difference in pronunciation between the two types."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفرق يظهر خاصة في درج الكلام.",
+            "en": "The difference appears especially in connected speech."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "القطع في «ال» فقط، والوصل في «أحمد» فقط.",
+            "en": "Cutting hamza occurs only in al-, and connecting hamza only in Ahmad."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "العكس أقرب: «ال» وصل و«أحمد» قطع.",
+            "en": "The opposite is closer: al- is connecting and Ahmad is cutting."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اختبر النطق بعد واو أو فاء في درج الكلام.",
+            "en": "Test the pronunciation after waw or fa in connected speech."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "«وأكل» تبقى الهمزة، و«واستمع» تسقط.",
+            "en": "In wa-akala the hamza remains; in wa-stami' it is dropped."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "القطع ثابتة نطقًا في الحالين، والوصل تسقط في الدرج.",
+        "en": "A cutting hamza stays in pronunciation in both positions; a connecting hamza is dropped in connected speech."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي التمييزات الآتية بين همزتي الوصل والقطع أدق؟",
+        "en": "Which of the following distinctions between connecting and cutting hamza is most accurate?"
+      }
+    },
+    {
+      "id": "G6A-Q36",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-IBN"
+      ],
+      "stem": {
+        "ar": "أي الجمل حُذفت فيها ألف «ابن» وفق وقوعها بين علمين؟",
+        "en": "In which sentence is the alif of ibn dropped according to the rule when it stands between two proper names?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "جاء ابنُ سعيدٍ إلى الملعب. (بين فعل وعلم)",
+            "en": "ja'a ibn Sa'id... (between a verb and a name)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هنا لم تقع بين علمين فالألف تثبت.",
+            "en": "Here it does not stand between two proper names, so the alif is kept."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ابنُ خلدون عالمٌ. في أول الجملة",
+            "en": "Ibn Khaldun is a scholar, at the start of the sentence."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "في أول السطر أو الجملة تثبت الألف غالبًا.",
+            "en": "At the start of the line or sentence the alif is usually kept."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "خالدُ بنُ الوليد قائدٌ مشهور.",
+            "en": "Khalid bn al-Walid is a famous commander."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "يا ابنَ الكرام، تقدّمْ.",
+            "en": "ya ibna al-kiram..."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد «يا» تثبت الألف.",
+            "en": "After ya the alif is kept."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تُحذف ألف ابن إذا وقعت بين علمين والثاني أب للأول، ولم تكن أول السطر.",
+            "en": "The alif of ibn is dropped when it stands between two proper names and the second is the father of the first, and it is not at the start of the line."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خالد بن الوليد مثال قاعدي.",
+            "en": "Khalid bn al-Walid is a standard example."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "حُذفت الألف في «خالد بن الوليد» لوقوع ابن بين علمين.",
+        "en": "The alif is dropped in Khalid bn al-Walid because ibn stands between two proper names."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الجمل حُذفت فيها ألف «ابن» وفق وقوعها بين علمين؟",
+        "en": "In which sentence is the alif of ibn dropped according to the rule when it stands between two proper names?"
+      }
+    },
+    {
+      "id": "G6A-Q37",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-IBN"
+      ],
+      "stem": {
+        "ar": "أي الجمل كتبت ألف «ابن» فيها على الوجه الصحيح لأنها وقعت في أول السطر؟",
+        "en": "Which sentence correctly writes the alif of ibn because the word stands at the start of the line?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "بنُ سيرينَ عالمٌ — في أول السطر محذوفة الألف.",
+            "en": "Bn Sirin is a scholar — at the start of the line with the alif dropped."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "في أول السطر تُثبت الألف، لا تُحذف.",
+            "en": "At the start of the line the alif is kept, not dropped."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ابنُ سيرينَ عالمٌ — في أول السطر بألف مثبتة.",
+            "en": "Ibn Sirin is a scholar — at the start of the line with the alif kept."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "محمدُ بنُ سيرينَ في وسط السطر بين علمين بألف مثبتة خلاف القياس.",
+            "en": "Muhammad ibn Sirin mid-line between two names, with the alif kept against the standard rule."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بين علمين في وسط السطر القياس حذف الألف، وليست هذه حالة أول السطر.",
+            "en": "Between two names mid-line the standard is to drop the alif; this is not a start-of-line case."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لا تُكتب ابن في أول السطر أصلًا.",
+            "en": "Ibn is never written at the start of a line at all."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تُكتب وتُثبت ألفها إذا ابتدأ بها السطر.",
+            "en": "It is written, and its alif is kept, when it begins the line."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انظر موضع الكلمة: أول السطر موضع إثبات.",
+            "en": "Look at the position of the word: the start of the line is a position for keeping the alif."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الحذف القياسي بين علمين في وسط السطر لا في ابتدائه.",
+            "en": "The standard dropping is between two names mid-line, not at the beginning."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجملة «ابنُ سيرينَ عالمٌ» في أول السطر تثبت فيها الألف.",
+        "en": "In ‘Ibn Sirin is a scholar’ at the start of the line, the alif is kept."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الجمل كتبت ألف «ابن» فيها على الوجه الصحيح لأنها وقعت في أول السطر؟",
+        "en": "Which sentence correctly writes the alif of ibn because the word stands at the start of the line?"
+      }
+    },
+    {
+      "id": "G6A-Q38",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-IBN"
+      ],
+      "stem": {
+        "ar": "أي الجمل أثبتت فيها ألف «ابن» لأن الكلمة لم تقع بين علمين؟",
+        "en": "In which sentence is the alif of ibn kept because the word does not stand between two proper names?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "هذا ابنُ جارِنا مجتهدٌ.",
+            "en": "This is our neighbour’s son; he is hard-working."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "حسنُ بنُ عليّ في وسط السطر بين علمين.",
+            "en": "Hasan bn Ali, mid-line between two names."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هنا القياس حذف الألف.",
+            "en": "Here the standard is to drop the alif."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "يوسفُ بنُ أيوب بين علمين في وسط السطر.",
+            "en": "Yusuf bn Ayyub between two names mid-line."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "القياس الحذف.",
+            "en": "The standard is to drop the alif."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "عمرُ بنُ عبدالعزيز بين علمين.",
+            "en": "Umar bn Abd al-Aziz between two names."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "القياس الحذف.",
+            "en": "The standard is to drop the alif."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "«جارنا» ليس علمًا للأب بين علمين.",
+            "en": "jarina (our neighbour) is not a father’s proper name between two names."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لذلك تثبت الألف: ابن جارنا.",
+            "en": "So the alif is kept: ibn jarina."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجملة «هذا ابنُ جارِنا مجتهدٌ» تثبت فيها الألف لأنها لم تقع بين علمين.",
+        "en": "In ‘this is our neighbour’s son’ the alif is kept because ibn does not stand between two proper names."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الجمل أثبتت فيها ألف «ابن» لأن الكلمة لم تقع بين علمين؟",
+        "en": "In which sentence is the alif of ibn kept because the word does not stand between two proper names?"
+      }
+    },
+    {
+      "id": "G6A-Q39",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-IBN"
+      ],
+      "stem": {
+        "ar": "لماذا تُكتب: «يا ابنَ آدمَ» بإثبات الألف؟",
+        "en": "Why is ya ibna Adama written with the alif of ibn kept?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لأنها بين علمين في وسط السطر بلا نداء.",
+            "en": "Because it stands between two proper names mid-line with no vocative."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قبلها «يا» للنداء، وهذا من مواضع الإثبات.",
+            "en": "It is preceded by vocative ya, which is a position for keeping the alif."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لأن ابن لا تُكتب ألفها أبدًا بعد يا.",
+            "en": "Because the alif of ibn is never written after ya."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "العكس: بعد يا تثبت.",
+            "en": "The opposite is true: after ya it is kept."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لأن آدم ليس اسمًا.",
+            "en": "Because Adam is not a name."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "آدم علم.",
+            "en": "Adam is a proper name."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لأن «ابن» وقعت بعد حرف النداء «يا»، فتثبت ألفها.",
+            "en": "Because ibn comes after the vocative particle ya, so its alif is kept."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "من مواضع إثبات ألف ابن: وقوعها بعد يا.",
+            "en": "One position for keeping the alif of ibn is after ya."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "النداء يقطع صورة «بين علمين» المعروفة للحذف.",
+            "en": "The vocative interrupts the usual ‘between two names’ pattern for dropping the alif."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "تثبت الألف في «يا ابنَ آدمَ» لأنها بعد يا.",
+        "en": "The alif is kept in ya ibna Adama because it follows ya."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "لماذا تُكتب: «يا ابنَ آدمَ» بإثبات الألف؟",
+        "en": "Why is ya ibna Adama written with the alif of ibn kept?"
+      }
+    },
+    {
+      "id": "G6A-Q40",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-IBN"
+      ],
+      "stem": {
+        "ar": "أي المواضع يوجب حذف ألف «ابنة» على القياس المدرسي الشبيه بابن، إذا وقعت بين علمين في وسط السطر؟",
+        "en": "Which position requires dropping the alif of ibnah, on the school rule similar to ibn, when it stands between two proper names mid-line?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ابنةُ خالدٍ جاءت. (في الابتداء)",
+            "en": "ibnat Khalid ja'at (at the beginning)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "في الابتداء تثبت الألف.",
+            "en": "At the beginning the alif is kept."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "فاطمةُ بنةُ أسدٍ في وسط السطر بين علمين.",
+            "en": "Fatimah bnat Asad, mid-line between two proper names."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "يا ابنةَ الكرام.",
+            "en": "ya ibnata al-kiram"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد يا تثبت الألف.",
+            "en": "After ya the alif is kept."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "هذه ابنةُ عمّي.",
+            "en": "this is my uncle’s daughter"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لم تقع بين علمين فالألف تثبت.",
+            "en": "It does not stand between two proper names, so the alif is kept."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قاعدة ابنة قريبة من ابن في كثير من المعالجة المدرسية.",
+            "en": "The school treatment of ibnah is close to that of ibn."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بين علمين في وسط السطر تُحذف الألف: فاطمة بنة أسد.",
+            "en": "Between two names mid-line the alif is dropped: Fatimah bnat Asad."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الموضع القياسي للحذف: فاطمة بنة أسد في وسط السطر.",
+        "en": "The standard position for dropping the alif is Fatimah bnat Asad mid-line."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي المواضع يوجب حذف ألف «ابنة» على القياس المدرسي الشبيه بابن، إذا وقعت بين علمين في وسط السطر؟",
+        "en": "Which position requires dropping the alif of ibnah, on the school rule similar to ibn, when it stands between two proper names mid-line?"
+      }
+    },
+    {
+      "id": "G6A-Q41",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-IBN"
+      ],
+      "stem": {
+        "ar": "أي الأحكام أدق إذا وقعت «ابن» أول السطر مع أن المعنى «محمد ابن عبدالله»؟",
+        "en": "Which ruling is more accurate if ibn falls at the start of a new line, even though the meaning is Muhammad ibn Abd Allah?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تُحذف الألف رغم أول السطر لأن المعنى بين علمين.",
+            "en": "The alif is dropped despite the start of the line because the meaning is ‘between two names’."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الابتداء بالسطر من مواضع الإثبات في القاعدة المدرسية.",
+            "en": "The start of the line is a position for keeping the alif in the school rule."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "تُحذف الألف وتُحذف النون أيضًا.",
+            "en": "The alif is dropped and the nun is dropped too."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النون لا تُحذف بهذه القاعدة.",
+            "en": "The nun is not dropped by this rule."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تُثبت الألف لأن الكلمة وقعت في أول السطر، حتى لو كان ما قبلها علمًا في السطر السابق.",
+            "en": "The alif is kept because the word stands at the start of the line, even if a proper name precedes it on the previous line."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لا تُكتب الكلمة أصلًا في أول السطر.",
+            "en": "The word must not be written at the start of a line at all."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يجوز أن تقع أول السطر وتثبت ألفها.",
+            "en": "It may stand at the start of the line, and then its alif is kept."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "موضع الكلمة في السطر جزء من القاعدة.",
+            "en": "The position of the word on the line is part of the rule."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أول السطر يوجب الإثبات مدرسيًا.",
+            "en": "The start of the line requires keeping the alif in the school treatment."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "إذا بدأت «ابن» السطر تثبت ألفها ولو كان ما قبلها علمًا.",
+        "en": "If ibn begins the line, its alif is kept even if a proper name precedes it."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الأحكام أدق إذا وقعت «ابن» أول السطر مع أن المعنى «محمد ابن عبدالله»؟",
+        "en": "Which ruling is more accurate if ibn falls at the start of a new line, even though the meaning is Muhammad ibn Abd Allah?"
+      }
+    },
+    {
+      "id": "G6A-Q42",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-MID"
+      ],
+      "stem": {
+        "ar": "الكتابة الصحيحة لكلمة بمعنى «مؤمن» والهمزة فيها مضمومة بعد ضم هي:",
+        "en": "The correct spelling of the word meaning ‘a believer’, in which the hamza has damma after a damma, is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مِئْمن على ياء",
+            "en": "mi'min with hamza on ya"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحركة الأقوى هنا الضم لا الكسر.",
+            "en": "The stronger movement here is damma, not kasra."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مُؤْمِن (الهمزة على واو)",
+            "en": "mu'min (hamza on waw)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مأمن بهمزة على ألف فقط من غير مراعاة الضم",
+            "en": "ma'man with hamza on alif only, ignoring the damma"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قبل الهمزة ضم فمقعدها الواو.",
+            "en": "There is a damma before the hamza, so the seat is waw."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مؤءمن بهمزتين منفصلتين",
+            "en": "two separate hamzas"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الكلمة بهمزة واحدة متوسطة على واو.",
+            "en": "The word has one medial hamza on waw."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المقاعد: الكسر يناسب الياء، والضم الواو، والفتح الألف.",
+            "en": "The seats: kasra suits ya, damma suits waw, and fatha suits alif."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "في «مؤمن» ما قبل الهمزة مضموم.",
+            "en": "In mu'min the letter before the hamza has damma."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "تُكتب «مؤمن» بهمزة على واو.",
+        "en": "It is written مؤمن with the hamza on waw."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "الكتابة الصحيحة لكلمة بمعنى «مؤمن» والهمزة فيها مضمومة بعد ضم هي:",
+        "en": "The correct spelling of the word meaning ‘a believer’, in which the hamza has damma after a damma, is:"
+      }
+    },
+    {
+      "id": "G6A-Q43",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-MID"
+      ],
+      "stem": {
+        "ar": "لماذا تُكتب الهمزة على ألف في «سَأَلَ»؟",
+        "en": "Why is the hamza written on alif in sa'ala?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لأن حركة الهمزة الفتح، وما قبلها مفتوح، فالألف مقعدها.",
+            "en": "Because the hamza has fatha and the letter before it has fatha, so alif is its seat."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لأن ما قبلها مكسور.",
+            "en": "Because the letter before it has kasra."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السين مفتوحة لا مكسورة.",
+            "en": "The sin has fatha, not kasra."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لأن الهمزة متطرفة بعد واو مد.",
+            "en": "Because it is a final hamza after a waw of prolongation."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الهمزة هنا متوسطة في سأل.",
+            "en": "The hamza here is medial in sa'ala."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لأن الكلمة مبنية من ثلاثة حروف بلا همزة.",
+            "en": "Because the word is built of three letters with no hamza."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "فيها همزة ظاهرة.",
+            "en": "It has a visible hamza."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "للهمزة المتوسطة يُنظر إلى حركتها وحركة ما قبلها، والأقوى تُحدد المقعد.",
+            "en": "For a medial hamza we look at its movement and that of the letter before it; the stronger one decides the seat."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الفتح يناسب الألف.",
+            "en": "Fatha suits alif."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في سَأَلَ الفتح في الهمزة وما قبلها، فتُكتب على ألف.",
+        "en": "In sa'ala both the hamza and the letter before it have fatha, so it is written on alif."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "لماذا تُكتب الهمزة على ألف في «سَأَلَ»؟",
+        "en": "Why is the hamza written on alif in sa'ala?"
+      }
+    },
+    {
+      "id": "G6A-Q44",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-MID"
+      ],
+      "stem": {
+        "ar": "الكتابة الصحيحة لكلمة «سؤال» (بضم ما قبل الهمزة وفتح الهمزة) هي:",
+        "en": "The correct spelling of su'al (damma before the hamza, and fatha on the hamza) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "سئال على ياء",
+            "en": "si'al with hamza on ya"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليس ما قبلها مكسورًا.",
+            "en": "The letter before it does not have kasra."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "سأل على ألف من غير واو",
+            "en": "sa'al on alif with no waw"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ما قبل الهمزة مضموم في «سؤال».",
+            "en": "The letter before the hamza has damma in su'al."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "سؤال (الهمزة على واو)",
+            "en": "su'al (hamza on waw)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "سءال على السطر بين السين والواو",
+            "en": "hamza on the line between sin and waw"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الضم أقوى من الفتح فيحدد الواو مقعدًا.",
+            "en": "Damma outranks fatha and determines a waw seat."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الضم أقوى من الفتح.",
+            "en": "Damma is stronger than fatha."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لذلك مقعد الهمزة الواو: سؤال.",
+            "en": "So the seat of the hamza is waw: سؤال."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "تُكتب «سؤال» بهمزة على واو.",
+        "en": "It is written سؤال with the hamza on waw."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "الكتابة الصحيحة لكلمة «سؤال» (بضم ما قبل الهمزة وفتح الهمزة) هي:",
+        "en": "The correct spelling of su'al (damma before the hamza, and fatha on the hamza) is:"
+      }
+    },
+    {
+      "id": "G6A-Q45",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-MID"
+      ],
+      "stem": {
+        "ar": "الهمزة المتطرفة في «دفء» تُكتب على السطر لأن:",
+        "en": "The final hamza in dif' (warmth) is written on the line because:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ما قبلها مكسور.",
+            "en": "the letter before it has kasra."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفاء ساكنة بعد مد أو حرف ساكن؛ والمكسور يناسب الياء كما في شاطئ.",
+            "en": "The fa is not kasra; kasra would suit a ya seat, as in shati'."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ما قبلها مضموم فيُمتنع السطر.",
+            "en": "the letter before it has damma, which forbids the line."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المضموم يناسب الواو كما في تواطؤ.",
+            "en": "Damma would suit waw, as in tawatu'."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الهمزة متوسطة لا متطرفة.",
+            "en": "the hamza is medial, not final."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هي آخر الكلمة.",
+            "en": "It is at the end of the word."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ما قبلها ساكن (مد أو حرف صحيح ساكن)، فالمتطرفة تُكتب على السطر.",
+            "en": "the letter before it is silent (a prolongation or a vowelless consonant), so a final hamza is written on the line."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الهمزة المتطرفة يُنظر فيها إلى حركة ما قبلها فقط.",
+            "en": "For a final hamza we look only at the movement of the letter before it."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بعد ساكن تُكتب على السطر: دفء، ضوء، شيء له قواعده إن كان ياء مد.",
+            "en": "After a silent letter it is written on the line: dif', daw'; shay' has its own rule when ya is a prolongation."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في «دفء» ما قبل الهمزة ساكن فتُكتب على السطر.",
+        "en": "In dif' the letter before the hamza is silent, so the hamza is written on the line."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "الهمزة المتطرفة في «دفء» تُكتب على السطر لأن:",
+        "en": "The final hamza in dif' (warmth) is written on the line because:"
+      }
+    },
+    {
+      "id": "G6A-Q46",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-MID"
+      ],
+      "stem": {
+        "ar": "أي الكلمات كُتبت همزتها المتوسطة على ياء وفق أولوية الكسر؟",
+        "en": "In which word is the medial hamza written on ya according to the priority of kasra?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "بِئْر، مِئْرة (إن كُتبت على هذا الوزن)، أو «سُئِلَ» لأن الكسر على الهمزة أو ما قبلها يفرض الياء.",
+            "en": "bi'r, or su'ila, because kasra on the hamza or on the letter before it requires a ya seat."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "سَأَلَ",
+            "en": "sa'ala"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه على ألف لفتح الحركتين.",
+            "en": "This is on alif because both movements are fatha."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "سُؤال",
+            "en": "su'al"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه على واو لضم ما قبلها.",
+            "en": "This is on waw because of the damma before it."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مُؤْمِن",
+            "en": "mu'min"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه على واو لضم ما قبلها.",
+            "en": "This is on waw because of the damma before it."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الكسر أقوى الحركات في اختيار مقعد الهمزة.",
+            "en": "Kasra is the strongest movement in choosing the hamza’s seat."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بئر: ما قبلها مكسور. سُئل: الهمزة مكسورة.",
+            "en": "In bi'r the letter before it has kasra. In su'ila the hamza itself has kasra."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "بئر أو سئل مثال صحيح لكتابة الهمزة على ياء بسبب الكسر.",
+        "en": "bi'r or su'ila is a sound example of writing the hamza on ya because of kasra."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الكلمات كُتبت همزتها المتوسطة على ياء وفق أولوية الكسر؟",
+        "en": "In which word is the medial hamza written on ya according to the priority of kasra?"
+      }
+    },
+    {
+      "id": "G6A-Q47",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-NASKH"
+      ],
+      "stem": {
+        "ar": "من خصائص خط النسخ في الكتابة المدرسية:",
+        "en": "One feature of naskh script in school handwriting is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "إهمال النقاط على الحروف المنقوطة تمامًا.",
+            "en": "Leaving out the dots on dotted letters completely."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النسخ يلتزم بالنقاط لوضوح القراءة.",
+            "en": "Naskh keeps the dots so that reading stays clear."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "كتابة الحروف منفصلة دائمًا حتى ما حقه الاتصال.",
+            "en": "Always writing letters as separate, even those that should join."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النسخ يراعي اتصال ما يتصل من الحروف.",
+            "en": "Naskh attends to joining the letters that join."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "وضوح الحروف، وانتظامها على السطر، ومراعاة أشكال الحرف بحسب موقعه: أولًا ووسطًا وآخرًا.",
+            "en": "Clear letters, even alignment on the line, and attending to each letter’s shapes at the beginning, middle, and end."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "إلغاء الحركات والهمزات في كل كلمة.",
+            "en": "Dropping all vowels and hamzas in every word."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الوضوح يقتضي إثبات ما يلزم من الهمزات.",
+            "en": "Clarity requires writing the hamzas that are needed."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "النسخ خط واضح يُعلَّم في المدرسة.",
+            "en": "Naskh is a clear script taught at school."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يراعي السطر وأشكال الاتصال.",
+            "en": "It attends to the line and to the joining shapes."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "من خصائصه الوضوح والانتظام على السطر ومراعاة شكل الحرف بحسب موقعه.",
+        "en": "Its features include clarity, even placement on the line, and the correct letter shape for each position."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "من خصائص خط النسخ في الكتابة المدرسية:",
+        "en": "One feature of naskh script in school handwriting is:"
+      }
+    },
+    {
+      "id": "G6A-Q48",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-NASKH"
+      ],
+      "stem": {
+        "ar": "لماذا لا تُوصل الحروف «د، ذ، ر، ز، و» بما بعدها في خط النسخ؟",
+        "en": "Why are the letters dal, dhal, ra, zay, and waw not joined to the letter after them in naskh?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لأنها حروف لاتينية.",
+            "en": "Because they are Latin letters."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه حروف عربية، لكن من الحروف التي لا تتصل بما بعدها.",
+            "en": "These are Arabic letters, but they belong to the set that does not join to what follows."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لأنها من الحروف التي لا تتصل بما بعدها، ويُراعى ذلك في النسخ.",
+            "en": "Because they are among the letters that do not join to what follows, and naskh respects that."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لأن خط النسخ يمنع اتصال أي حرف بأي حرف.",
+            "en": "Because naskh forbids any letter from joining any other letter."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كثير من الحروف تتصل؛ والاستثناء لهذه المجموعة.",
+            "en": "Many letters do join; this group is the exception."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لأنها تُكتب فوق السطر بخط الرقعة فقط.",
+            "en": "Because they are written above the line in ruq'ah only."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السؤال عن قاعدة الاتصال في النسخ.",
+            "en": "The question is about the joining rule in naskh."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بعض الحروف لا تتصل بما بعدها.",
+            "en": "Some letters do not join to the letter after them."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "د ذ ر ز و (و ا غالبًا) من هذه المجموعة.",
+            "en": "dal, dhal, ra, zay, and waw (and usually alif) belong to this group."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في النسخ لا تُوصل هذه الحروف بما بعدها لأنها غير قابلة لهذا الاتصال.",
+        "en": "In naskh these letters are not joined to what follows because they do not take that kind of join."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "لماذا لا تُوصل الحروف «د، ذ، ر، ز، و» بما بعدها في خط النسخ؟",
+        "en": "Why are the letters dal, dhal, ra, zay, and waw not joined to the letter after them in naskh?"
+      }
+    },
+    {
+      "id": "G6A-Q49",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-NASKH"
+      ],
+      "stem": {
+        "ar": "عند كتابة كلمة «محمد» بخط النسخ، ما المراعاة الأدق؟",
+        "en": "When writing the word Muhammad in naskh, what is the most accurate thing to attend to?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "اتصال الميم والحاء والميم، ثم الدال من غير وصل بما بعدها، مع وضع الحروف على السطر بوضوح.",
+            "en": "Joining mim, ha, and mim, then writing dal without a join after it, and placing the letters clearly on the line."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "فصل كل الحروف فصلًا تامًا كأنها مطبوعة باللاتينية.",
+            "en": "Separating every letter completely as if printed in Latin."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحروف المتصلة يجب وصلها في النسخ.",
+            "en": "Letters that join should be joined in naskh."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "حذف نقاط الحاء لأنها غير منقوطة أصلًا ثم حذف الميم.",
+            "en": "Dropping dots from ha because it has none, then dropping the mim."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا تُحذف الميم من الاسم.",
+            "en": "The mim is not dropped from the name."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "رفع الكلمة كلها عن السطر من غير انتظام.",
+            "en": "Lifting the whole word off the line with no evenness."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النسخ ينتظم على السطر.",
+            "en": "Naskh sits evenly on the line."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انظر أي الحروف تتصل: م ح م تتصل، والدال لا يتصل بما بعده.",
+            "en": "See which letters join: mim-ha-mim join, and dal does not join to what follows."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الوضوح والجلوس على السطر من خصائص النسخ.",
+            "en": "Clarity and sitting on the line are features of naskh."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "تُوصل الميمات والحاء، وتُكتب الدال من غير وصل لاحق، على السطر بوضوح.",
+        "en": "The mims and ha are joined, and dal is written with no following join, clearly on the line."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "عند كتابة كلمة «محمد» بخط النسخ، ما المراعاة الأدق؟",
+        "en": "When writing the word Muhammad in naskh, what is the most accurate thing to attend to?"
+      }
+    },
+    {
+      "id": "G6A-Q50",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-NASKH"
+      ],
+      "stem": {
+        "ar": "أي الممارسات تتفق مع خط النسخ أكثر من غيرها؟",
+        "en": "Which practice agrees with naskh more than the others?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "دمج الحروف حتى يصعب تمييز العين من الغين.",
+            "en": "Merging letters until ayn and ghayn are hard to tell apart."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النسخ يطلب التمييز الواضح.",
+            "en": "Naskh requires clear distinction."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "إهمال السطر تمامًا.",
+            "en": "Ignoring the line completely."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الانتظام على السطر مقصود.",
+            "en": "Even placement on the line is intended."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "كتابة الصاد كالطاء من غير فرق.",
+            "en": "Writing sad exactly like ta with no difference."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لكل حرف صورته.",
+            "en": "Each letter has its own shape."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تمييز الحروف المتشابهة بالنقاط والشكل، والمحافظة على نسبة معتدلة لحجم الحرف.",
+            "en": "Distinguishing similar letters by dots and shape, and keeping a moderate, even letter size."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "النسخ خط قراءة واضح.",
+            "en": "Naskh is a script meant to be read clearly."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "النقاط والنسب تساعد القارئ.",
+            "en": "Dots and proportions help the reader."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "تمييز المتشابه والمحافظة على حجم معتدل من سمات النسخ.",
+        "en": "Distinguishing similar letters and keeping a moderate size are features of naskh."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الممارسات تتفق مع خط النسخ أكثر من غيرها؟",
+        "en": "Which practice agrees with naskh more than the others?"
+      }
+    },
+    {
+      "id": "G6A-Q51",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-NASKH"
+      ],
+      "stem": {
+        "ar": "ما الفرق المقصود مدرسيًا بين رسم الحرف في أول الكلمة ووسطها في النسخ؟",
+        "en": "What difference is intended, at school level, between a letter’s shape at the beginning of a word and in the middle, in naskh?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لا فرق أبدًا لأي حرف متصل.",
+            "en": "There is never any difference for any joining letter."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لكثير من الحروف صورة ابتدائية ووسطى ونهائية.",
+            "en": "Many letters have initial, medial, and final shapes."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "للحرف المتصل صور تناسب موقعه: بدايةً ووسطًا ونهايةً، ويُراعى ذلك عند الكتابة.",
+            "en": "A joining letter has shapes that suit its position: beginning, middle, and end, and this is observed in writing."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الصورة النهائية تُستخدم في أول الكلمة فقط.",
+            "en": "The final shape is used only at the beginning of the word."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا عكس الاستعمال.",
+            "en": "This is the opposite of the usage."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الوسط لا يُكتب فيه أي حرف عربي.",
+            "en": "No Arabic letter is written in the middle."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وسط الكلمة موضع اتصال واضح.",
+            "en": "The middle of the word is a clear joining position."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الحرف يتغيّر شكله بحسب اتصاله بما قبله وما بعده.",
+            "en": "A letter’s shape changes according to whether it joins to what precedes and follows it."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "النسخ يدرّب على هذه الصور.",
+            "en": "Naskh trains students in these shapes."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "يُراعى في النسخ اختيار صورة الحرف المناسبة لموضعه في الكلمة.",
+        "en": "In naskh we choose the letter shape that suits its position in the word."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما الفرق المقصود مدرسيًا بين رسم الحرف في أول الكلمة ووسطها في النسخ؟",
+        "en": "What difference is intended, at school level, between a letter’s shape at the beginning of a word and in the middle, in naskh?"
+      }
+    },
+    {
+      "id": "G6A-Q52",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-NASKH"
+      ],
+      "stem": {
+        "ar": "لماذا يُعد خط النسخ مناسبًا لنسخ الآيات والكتب المدرسية أكثر من خط شديد الميل صعب القراءة؟",
+        "en": "Why is naskh regarded as more suitable for copying verses and schoolbooks than a heavily slanted script that is hard to read?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لأنه يخفي الحروف ليزداد الغموض.",
+            "en": "Because it hides letters to increase obscurity."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الهدف الوضوح لا الغموض.",
+            "en": "The aim is clarity, not obscurity."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لأنه لا يلتزم السطر أبدًا.",
+            "en": "Because it never keeps to the line."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النسخ منتظم على السطر.",
+            "en": "Naskh is even on the line."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لأنه يقدّم حروفًا واضحة يسهل على القارئ تمييزها، وهذا يناسب التعليم وقراءة النصوص.",
+            "en": "Because it presents clear letters that the reader can distinguish easily, which suits teaching and the reading of texts."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لأنه يمنع التنقيط في المصاحف.",
+            "en": "Because it forbids dotting in copies of the Qur’an."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النقط جزء من الوضوح.",
+            "en": "Dots are part of clarity."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "غاية النسخ في التعليم وضوح القراءة.",
+            "en": "The aim of naskh in education is clear reading."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "النصوص المدرسية تحتاج إلى تمييز سهل للحروف.",
+            "en": "School texts need letters that are easy to tell apart."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "مناسبة النسخ للكتب تأتي من وضوح حروفه وسهولة قراءتها.",
+        "en": "Naskh suits schoolbooks because its letters are clear and easy to read."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "لماذا يُعد خط النسخ مناسبًا لنسخ الآيات والكتب المدرسية أكثر من خط شديد الميل صعب القراءة؟",
+        "en": "Why is naskh regarded as more suitable for copying verses and schoolbooks than a heavily slanted script that is hard to read?"
+      }
+    },
+    {
+      "id": "G6A-Q53",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-KANA"
+      ],
+      "stem": {
+        "ar": "في جملة «صار الطريقُ طويلاً» اسم صار وخبرها:",
+        "en": "In the sentence sara al-tariqu tawilan (‘the road became long’), the ism and khabar of sara are:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الاسم: الطريقُ (مرفوع) — الخبر: طويلاً (منصوب).",
+            "en": "Ism: al-tariqu (nominative) — khabar: tawilan (accusative)."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الاسم: طويلاً — الخبر: الطريقُ.",
+            "en": "Ism: tawilan — khabar: al-tariqu."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلب الإعراب؛ الاسم مرفوع والخبر منصوب.",
+            "en": "The parsing is reversed; the ism is nominative and the khabar accusative."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "كلاهما منصوب.",
+            "en": "Both are accusative."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اسم كان وأخواتها مرفوع.",
+            "en": "The ism of kana and its sisters is nominative."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "كلاهما مرفوع كخبر إن.",
+            "en": "Both are nominative, as with the khabar of inna."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "خبر كان منصوب لا مرفوع.",
+            "en": "The khabar of kana is accusative, not nominative."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كان وأخواتها ترفع الاسم وتنصب الخبر.",
+            "en": "Kana and its sisters take a nominative ism and an accusative khabar."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صار من أخوات كان.",
+            "en": "sara is one of kana’s sisters."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الطريقُ اسم صار مرفوع، وطويلاً خبرها منصوب.",
+        "en": "al-tariqu is the nominative ism of sara, and tawilan is its accusative khabar."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في جملة «صار الطريقُ طويلاً» اسم صار وخبرها:",
+        "en": "In the sentence sara al-tariqu tawilan (‘the road became long’), the ism and khabar of sara are:"
+      }
+    },
+    {
+      "id": "G6A-Q54",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-KANA"
+      ],
+      "stem": {
+        "ar": "أي الجمل استُعملت فيها «ظل» استعمال كان وأخواتها استعمالًا صحيحًا؟",
+        "en": "In which sentence is zalla used correctly, in the same way as kana and its sisters?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ظلَّ الطالبِ مجتهدٌ. (بجر الطالب ورفع مجتهد)",
+            "en": "zalla al-talibi mujtahidun (genitive ism, nominative khabar)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الاسم يجب أن يُرفع والخبر يُنصب: ظل الطالبُ مجتهدًا.",
+            "en": "The ism must be nominative and the khabar accusative: zalla al-talibu mujtahidan."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ظلَّ الطالبَ مجتهدٌ.",
+            "en": "zalla al-taliba mujtahidun"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلب الإعراب.",
+            "en": "The parsing is reversed."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ظلَّ الطالبُ مجتهدًا.",
+            "en": "zalla al-talibu mujtahidan."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ظلَّ إنّ الطالبُ مجتهدًا.",
+            "en": "zalla inna al-talibu..."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا تُجمع ظل وإن على هذا الوجه في الجملة الواحدة بهذا الشكل المدرسي.",
+            "en": "zalla and inna are not combined in this school-level way in one clause."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ظل من أخوات كان: ترفع الاسم وتنصب الخبر.",
+            "en": "zalla is one of kana’s sisters: nominative ism, accusative khabar."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الطالبُ مجتهدًا.",
+            "en": "al-talibu mujtahidan."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجملة الصحيحة: ظلَّ الطالبُ مجتهدًا.",
+        "en": "The correct sentence is ظلَّ الطالبُ مجتهدًا."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الجمل استُعملت فيها «ظل» استعمال كان وأخواتها استعمالًا صحيحًا؟",
+        "en": "In which sentence is zalla used correctly, in the same way as kana and its sisters?"
+      }
+    },
+    {
+      "id": "G6A-Q55",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-KANA"
+      ],
+      "stem": {
+        "ar": "خبر «أمسى» في جملة «أمسى الحارسُ يقظًا» هو:",
+        "en": "The khabar of amsa in amsa al-harisu yaqizan (‘the guard became vigilant in the evening’) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الحارسُ",
+            "en": "al-harisu"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحارس اسم أمسى المرفوع.",
+            "en": "al-haris is the nominative ism of amsa."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "يقظًا",
+            "en": "yaqizan"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "أمسى",
+            "en": "amsa"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أمسى فعل ناسخ لا خبر.",
+            "en": "amsa is the copular verb, not the khabar."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أل التعريف فقط",
+            "en": "the definite article only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أل جزء من الاسم لا الخبر.",
+            "en": "al- is part of the ism, not the khabar."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الخبر هو ما أخبر به عن الاسم بعد الناسخ.",
+            "en": "The khabar is what is said about the ism after the copula."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يقظًا منصوب، فهو الخبر.",
+            "en": "yaqizan is accusative, so it is the khabar."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "خبر أمسى هو «يقظًا».",
+        "en": "The khabar of amsa is yaqizan."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "خبر «أمسى» في جملة «أمسى الحارسُ يقظًا» هو:",
+        "en": "The khabar of amsa in amsa al-harisu yaqizan (‘the guard became vigilant in the evening’) is:"
+      }
+    },
+    {
+      "id": "G6A-Q56",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-KANA"
+      ],
+      "stem": {
+        "ar": "أي الكلمات من أخوات كان؟",
+        "en": "Which of the following is one of kana’s sisters?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ليت",
+            "en": "layta"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليت من أخوات إن.",
+            "en": "layta is one of inna’s sisters."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لعل",
+            "en": "la'alla"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لعل من أخوات إن.",
+            "en": "la'alla is one of inna’s sisters."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "كأن",
+            "en": "ka-anna"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كأن من أخوات إن.",
+            "en": "ka-anna is one of inna’s sisters."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "بات",
+            "en": "bata"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "من أخوات كان: أصبح وأضحى وظل وأمسى وبات وصار وليس وما زال...",
+            "en": "Kana’s sisters include asbaha, adha, zalla, amsa, bata, sara, laysa, ma zala..."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ليت ولعل وكأن من أخوات إن.",
+            "en": "layta, la'alla, and ka-anna belong to inna’s sisters."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "بات من أخوات كان.",
+        "en": "bata is one of kana’s sisters."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الكلمات من أخوات كان؟",
+        "en": "Which of the following is one of kana’s sisters?"
+      }
+    },
+    {
+      "id": "G6A-Q57",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-KANA"
+      ],
+      "stem": {
+        "ar": "أي الجمل أخطأ في خبر «ما دام»؟",
+        "en": "Which sentence has an error in the khabar of ma dama?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ما دام الجوُّ لطيفٌ. (برفع لطيف)",
+            "en": "ma dama al-jawwu latifun (latif nominative)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ما دام الجوُّ لطيفًا.",
+            "en": "ma dama al-jawwu latifan."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه جملة صحيحة: الاسم مرفوع والخبر منصوب.",
+            "en": "This sentence is correct: the ism is nominative and the khabar accusative."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ما دام الطالبُ مجتهدًا.",
+            "en": "ma dama al-talibu mujtahidan."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه جملة صحيحة لا خطأ في خبر ما دام.",
+            "en": "This sentence is correct; there is no error in the khabar of ma dama."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ما دامت النافذةُ مفتوحةً.",
+            "en": "ma damat al-nafidhatu maftuhatan."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه جملة صحيحة: النافذةُ اسم ما دام ومفتوحةً خبرها.",
+            "en": "This sentence is correct: al-nafidhatu is the ism and maftuhatan is the khabar."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ما دام من أخوات كان تنصب الخبر.",
+            "en": "ma dama is one of kana’s sisters and takes an accusative khabar."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لطيفٌ مرفوع خطأ في هذا الموضع.",
+            "en": "latifun in the nominative is wrong in this position."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الخطأ في «ما دام الجوُّ لطيفٌ» لأن الخبر جاء مرفوعًا لا منصوبًا.",
+        "en": "The error is in ma dama al-jawwu latifun, because the khabar is nominative instead of accusative."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الجمل أخطأ في خبر «ما دام»؟",
+        "en": "Which sentence has an error in the khabar of ma dama?"
+      }
+    },
+    {
+      "id": "G6A-Q58",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-INNA"
+      ],
+      "stem": {
+        "ar": "في جملة «لعل الفرجَ قريبٌ» اسم لعل وخبرها:",
+        "en": "In the sentence la'alla al-faraja qaribun (‘perhaps relief is near’), the ism and khabar of la'alla are:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الاسم: قريبٌ — الخبر: الفرجَ.",
+            "en": "Ism: qaribun — khabar: al-faraja."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلب الإعراب.",
+            "en": "The parsing is reversed."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "كلاهما منصوب كاسم كان وخبرها معكوسين.",
+            "en": "Both are accusative, like kana with the roles reversed."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "خبر إن وأخواتها مرفوع.",
+            "en": "The khabar of inna and its sisters is nominative."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الاسم: الفرجَ (منصوب) — الخبر: قريبٌ (مرفوع).",
+            "en": "Ism: al-faraja (accusative) — khabar: qaribun (nominative)."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لعل هي الاسم.",
+            "en": "la'alla itself is the ism."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لعل حرف ناسخ لا اسم.",
+            "en": "la'alla is a copular particle, not the ism."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إن وأخواتها تنصب الاسم وترفع الخبر.",
+            "en": "Inna and its sisters take an accusative ism and a nominative khabar."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لعل من أخوات إن.",
+            "en": "la'alla is one of inna’s sisters."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الفرجَ اسم لعل منصوب، وقريبٌ خبرها مرفوع.",
+        "en": "al-faraja is the accusative ism of la'alla, and qaribun is its nominative khabar."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في جملة «لعل الفرجَ قريبٌ» اسم لعل وخبرها:",
+        "en": "In the sentence la'alla al-faraja qaribun (‘perhaps relief is near’), the ism and khabar of la'alla are:"
+      }
+    },
+    {
+      "id": "G6A-Q59",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-INNA"
+      ],
+      "stem": {
+        "ar": "أي الجمل صحيحة في استعمال «لكنّ»؟",
+        "en": "Which sentence uses lakinna correctly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "نجح الطلابُ لكنّ الجوُّ ممطرٌ. (برفع اسم لكن)",
+            "en": "the students succeeded but lakinna al-jawwu (nominative) is rainy"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اسم لكن يجب أن يُنصب: لكنّ الجوَّ.",
+            "en": "The ism of lakinna must be accusative: lakinna al-jawwa."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "نجح الطلابُ لكنّ الامتحانَ سهلٌ.",
+            "en": "The students succeeded, but lakinna al-imtihana (accusative) sahlun."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لكنّ الامتحانُ سهلًا.",
+            "en": "lakinna al-imtihanu sahlan"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلب الإعراب.",
+            "en": "The parsing is reversed."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لكنْ مخففة مع نصب الاسم ورفع الخبر كلكنّ المشددة في كل حكم بلا فرق مدرسي هنا إن قُصدت المشددة.",
+            "en": "lightened lakin with the same government as lakinna if the heavy form is intended"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السؤال عن لكنّ المشددة العاملة.",
+            "en": "The question is about the heavy working lakinna."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "لكنّ تنصب الاسم وترفع الخبر.",
+            "en": "lakinna takes an accusative ism and a nominative khabar."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الامتحانَ سهلٌ.",
+            "en": "al-imtihana sahlun."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجملة الصحيحة: نجح الطلابُ لكنّ الامتحانَ سهلٌ.",
+        "en": "The correct sentence is نجح الطلابُ لكنّ الامتحانَ سهلٌ."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الجمل صحيحة في استعمال «لكنّ»؟",
+        "en": "Which sentence uses lakinna correctly?"
+      }
+    },
+    {
+      "id": "G6A-Q60",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-INNA"
+      ],
+      "stem": {
+        "ar": "«إنّ» في جملة «إنّ الصدقَ نجاةٌ» تفيد غالبًا:",
+        "en": "Inna in inna al-sidqa najatun (‘truthfulness is safety’) most often expresses:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "التوكيد.",
+            "en": "emphasis / confirmation."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "التمني.",
+            "en": "a wish."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التمني من معاني ليت.",
+            "en": "A wish is a meaning of layta."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "التشبيه.",
+            "en": "likeness."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التشبيه من معاني كأن.",
+            "en": "Likeness is a meaning of ka-anna."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الاستدراك.",
+            "en": "correction after a contrast (istidrak)."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الاستدراك من معاني لكن.",
+            "en": "Istidrak is a meaning of lakinna."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "لكل أخت من أخوات إن معنى غالب.",
+            "en": "Each of inna’s sisters has a leading meaning."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إنّ للتوكيد، ليت للتمني، لعل للترجي، كأن للتشبيه، لكن للاستدراك.",
+            "en": "inna is for emphasis, layta for a wish, la'alla for hope, ka-anna for likeness, lakinna for contrast."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "إنّ في هذه الجملة تفيد التوكيد.",
+        "en": "Inna in this sentence expresses emphasis."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "«إنّ» في جملة «إنّ الصدقَ نجاةٌ» تفيد غالبًا:",
+        "en": "Inna in inna al-sidqa najatun (‘truthfulness is safety’) most often expresses:"
+      }
+    },
+    {
+      "id": "G6A-Q61",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-INNA"
+      ],
+      "stem": {
+        "ar": "أي الكلمات من أخوات إنّ؟",
+        "en": "Which of the following is one of inna’s sisters?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "أصبح",
+            "en": "asbaha"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أصبح من أخوات كان.",
+            "en": "asbaha is one of kana’s sisters."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ليس",
+            "en": "laysa"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليس من أخوات كان.",
+            "en": "laysa is one of kana’s sisters."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "صار",
+            "en": "sara"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صار من أخوات كان.",
+            "en": "sara is one of kana’s sisters."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ليت",
+            "en": "layta"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أخوات إن: أنّ وكأن ولكنّ وليت ولعل.",
+            "en": "Inna’s sisters are anna, ka-anna, lakinna, layta, and la'alla."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أصبح وليس وصار من أخوات كان.",
+            "en": "asbaha, laysa, and sara belong to kana’s sisters."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "ليت من أخوات إنّ.",
+        "en": "layta is one of inna’s sisters."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الكلمات من أخوات إنّ؟",
+        "en": "Which of the following is one of inna’s sisters?"
+      }
+    },
+    {
+      "id": "G6A-Q62",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-INNA"
+      ],
+      "stem": {
+        "ar": "أي الجمل أخطأ في اسم «كأنّ»؟",
+        "en": "Which sentence has an error in the ism of ka-anna?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "كأنّ القمرَ مصباحٌ.",
+            "en": "ka-anna al-qamara misbahun."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه جملة صحيحة: القمرَ اسم كأن منصوب ومصباحٌ خبرها.",
+            "en": "This sentence is correct: al-qamara is the accusative ism and misbahun is the khabar."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "كأنّ الحديقةَ لوحةٌ.",
+            "en": "ka-anna al-hadiqata lawhatun."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه جملة صحيحة لا خطأ في اسم كأن.",
+            "en": "This sentence is correct; there is no error in the ism of ka-anna."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "كأنّ الزهرُ جميلٌ. (برفع الزهر)",
+            "en": "ka-anna al-zahru jamilun (al-zahr nominative)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "كأنّ البحرَ مرآةٌ.",
+            "en": "ka-anna al-bahra mir'atun."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه جملة صحيحة: البحرَ منصوب على أنه اسم كأن.",
+            "en": "This sentence is correct: al-bahra is accusative as the ism of ka-anna."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كأن تنصب الاسم.",
+            "en": "ka-anna takes an accusative ism."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الزهرُ مرفوع خطأ هنا.",
+            "en": "al-zahru is wrongly nominative here."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الخطأ في «كأنّ الزهرُ جميلٌ» لأن الاسم جاء مرفوعًا.",
+        "en": "The error is in ka-anna al-zahru jamilun, because the ism is nominative."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الجمل أخطأ في اسم «كأنّ»؟",
+        "en": "Which sentence has an error in the ism of ka-anna?"
+      }
+    },
+    {
+      "id": "G6A-Q63",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-PARTICIPLES"
+      ],
+      "stem": {
+        "ar": "اسم الفاعل من الفعل الثلاثي «درسَ» هو:",
+        "en": "The active participle of the triliteral verb darasa (‘he studied / he taught a lesson’) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مدروس",
+            "en": "madrus"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مدروس اسم مفعول لا اسم فاعل.",
+            "en": "madrus is the passive participle, not the active one."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "دارس",
+            "en": "daris"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مدرسة",
+            "en": "madrasa"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مدرسة اسم مكان أو مؤسسة، ليست اسم فاعل على وزن فاعل.",
+            "en": "madrasa is a place noun or institution, not the active participle on the pattern fa'il."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "دَرْس",
+            "en": "dars"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "درس مصدر أو اسم، لا اسم فاعل.",
+            "en": "dars is a verbal noun or noun, not the active participle."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسم الفاعل من الثلاثي على وزن فاعل.",
+            "en": "The active participle of a triliteral verb is on the pattern fa'il."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "درس → دارس.",
+            "en": "darasa → daris."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "اسم الفاعل من درس هو دارس.",
+        "en": "The active participle of darasa is daris."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "اسم الفاعل من الفعل الثلاثي «درسَ» هو:",
+        "en": "The active participle of the triliteral verb darasa (‘he studied / he taught a lesson’) is:"
+      }
+    },
+    {
+      "id": "G6A-Q64",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-PARTICIPLES"
+      ],
+      "stem": {
+        "ar": "اسم المفعول من الفعل الثلاثي «حملَ» هو:",
+        "en": "The passive participle of the triliteral verb hamala (‘he carried’) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "محمول",
+            "en": "mahmul"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "حامل",
+            "en": "hamil"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حامل اسم فاعل لا اسم مفعول.",
+            "en": "hamil is the active participle, not the passive one."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "حِمْل",
+            "en": "himl"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حمل اسم أو مصدر، لا اسم مفعول.",
+            "en": "himl is a noun or verbal noun, not the passive participle."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "حمّال",
+            "en": "hammal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حمّال صيغة مبالغة، لا اسم مفعول على وزن مفعول.",
+            "en": "hammal is an intensive form, not the passive participle on the pattern maf'ul."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسم المفعول من الثلاثي على وزن مفعول.",
+            "en": "The passive participle of a triliteral verb is on the pattern maf'ul."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حمل → محمول.",
+            "en": "hamala → mahmul."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "اسم المفعول من حمل هو محمول.",
+        "en": "The passive participle of hamala is mahmul."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "اسم المفعول من الفعل الثلاثي «حملَ» هو:",
+        "en": "The passive participle of the triliteral verb hamala (‘he carried’) is:"
+      }
+    },
+    {
+      "id": "G6A-Q65",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-PARTICIPLES"
+      ],
+      "stem": {
+        "ar": "اسم الفاعل من الفعل الثلاثي «سمعَ» هو:",
+        "en": "The active participle of the triliteral verb sami'a (‘he heard’) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مسموع",
+            "en": "masmu'"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مسموع اسم مفعول.",
+            "en": "masmu' is the passive participle."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "سماع",
+            "en": "sama'"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "سماع مصدر، لا اسم فاعل على وزن فاعل.",
+            "en": "sama' is a verbal noun, not the active participle on fa'il."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "سامع",
+            "en": "sami'"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "سمعان",
+            "en": "sam'an"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست الصيغة القياسية لاسم الفاعل من سمع.",
+            "en": "This is not the standard active-participle form from sami'a."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وزن فاعل من سمع: سامع.",
+            "en": "The pattern fa'il from sami'a is sami'."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لا تخلط بين الفاعل والمفعول.",
+            "en": "Do not confuse the active and passive participles."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "اسم الفاعل من سمع هو سامع.",
+        "en": "The active participle of sami'a is sami'."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "اسم الفاعل من الفعل الثلاثي «سمعَ» هو:",
+        "en": "The active participle of the triliteral verb sami'a (‘he heard’) is:"
+      }
+    },
+    {
+      "id": "G6A-Q66",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-PARTICIPLES"
+      ],
+      "stem": {
+        "ar": "في جملة «البابُ مكسورٌ» كلمة «مكسور» هي:",
+        "en": "In the sentence al-babu maksurun (‘the door is broken’), the word maksur is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "اسم فاعل من كسر.",
+            "en": "an active participle from kasara."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اسم الفاعل كاسر، أما مكسور فعلى وزن مفعول.",
+            "en": "The active participle is kasir; maksur is on the pattern maf'ul."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "فعل ماضٍ.",
+            "en": "a past-tense verb."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مكسور اسم مشتق لا فعل ماضٍ.",
+            "en": "maksur is a derived noun, not a past-tense verb."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "اسم آلة على وزن مِفعال.",
+            "en": "a noun of instrument on the pattern mif'aal."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اسم الآلة من كسر قد يكون مِكسارًا، لا مكسورًا.",
+            "en": "A noun of instrument from kasara might be miksar, not maksur."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "اسم مفعول من الفعل الثلاثي «كسر».",
+            "en": "a passive participle from the triliteral verb kasara."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وزن مفعول يدل على ما وقع عليه الفعل.",
+            "en": "The pattern maf'ul denotes what the action falls upon."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الباب هو الذي كُسر، فمكسور اسم مفعول.",
+            "en": "The door is what was broken, so maksur is a passive participle."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "مكسور اسم مفعول من كسر.",
+        "en": "maksur is the passive participle of kasara."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في جملة «البابُ مكسورٌ» كلمة «مكسور» هي:",
+        "en": "In the sentence al-babu maksurun (‘the door is broken’), the word maksur is:"
+      }
+    },
+    {
+      "id": "G6A-Q67",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-PARTICIPLES"
+      ],
+      "stem": {
+        "ar": "أي الجمل تفرّق تمييزًا صحيحًا بين اسم الفاعل واسم المفعول من «شرب»؟",
+        "en": "Which sentence correctly distinguishes the active and passive participles of shariba (‘he drank’)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "شارب اسم مفعول، ومشروب اسم فاعل.",
+            "en": "sharib is the passive participle, and mashrub is the active participle."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلبت التسميتان.",
+            "en": "The two labels have been swapped."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "شارب اسم فاعل (من قام بالشرب)، ومشروب اسم مفعول (ما شُرب).",
+            "en": "sharib is the active participle (the one who drank), and mashrub is the passive participle (what was drunk)."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "كلاهما اسم آلة.",
+            "en": "Both are nouns of instrument."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اسم الآلة له أوزان مثل مِفعال، لا فاعل ومفعول في هذا الباب.",
+            "en": "The noun of instrument has patterns such as mif'aal, not fa'il and maf'ul in this unit."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مشروب فعل مضارع.",
+            "en": "mashrub is a present-tense verb."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مشروب اسم مشتق على وزن مفعول.",
+            "en": "mashrub is a derived noun on the pattern maf'ul."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فاعل لمن قام بالفعل، ومفعول لما وقع عليه الفعل.",
+            "en": "fa'il is for the one who did the action, and maf'ul is for what the action fell upon."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شرب → شارب / مشروب.",
+            "en": "shariba → sharib / mashrub."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "شارب فاعل، ومشروب مفعول.",
+        "en": "sharib is active, and mashrub is passive."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الجمل تفرّق تمييزًا صحيحًا بين اسم الفاعل واسم المفعول من «شرب»؟",
+        "en": "Which sentence correctly distinguishes the active and passive participles of shariba (‘he drank’)?"
+      }
+    },
+    {
+      "id": "G6A-Q68",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-PARTICIPLES"
+      ],
+      "stem": {
+        "ar": "اسم الفاعل من الفعل الثلاثي الأجوف «قال» هو:",
+        "en": "The active participle of the hollow triliteral verb qala (‘he said’) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "قائل",
+            "en": "qa'il"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مقول",
+            "en": "maqul"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مقول اسم مفعول من قال.",
+            "en": "maqul is the passive participle of qala."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "قوَل",
+            "en": "qawal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست الصيغة القياسية لاسم الفاعل.",
+            "en": "This is not the standard active-participle form."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أقوال",
+            "en": "aqwal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أقوال جمع قول، لا اسم فاعل مفرد.",
+            "en": "aqwal is a plural of qawl, not a singular active participle."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الأجوف تُقلب عينه همزة غالبًا في اسم الفاعل: قال → قائل.",
+            "en": "In a hollow verb the middle letter often becomes a hamza in the active participle: qala → qa'il."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لا تخلط بين قائل ومقول.",
+            "en": "Do not confuse qa'il with maqul."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "اسم الفاعل من قال هو قائل.",
+        "en": "The active participle of qala is qa'il."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "اسم الفاعل من الفعل الثلاثي الأجوف «قال» هو:",
+        "en": "The active participle of the hollow triliteral verb qala (‘he said’) is:"
+      }
+    },
+    {
+      "id": "G6A-Q69",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-INSTRUMENT"
+      ],
+      "stem": {
+        "ar": "اسم الآلة من «وزن» على وزن مِفعال هو:",
+        "en": "The noun of instrument from wazana (‘he weighed’) on the pattern mif'aal is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "موزون",
+            "en": "mawzun"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "موزون اسم مفعول لا اسم آلة.",
+            "en": "mawzun is a passive participle, not a noun of instrument."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "وازن",
+            "en": "wazin"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وازن اسم فاعل.",
+            "en": "wazin is an active participle."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ميزان",
+            "en": "mizan"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "وزن",
+            "en": "wazn"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وزن مصدر، لا اسم آلة على مِفعال.",
+            "en": "wazn is a verbal noun, not a noun of instrument on mif'aal."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "من أوزان اسم الآلة مِفعال.",
+            "en": "One pattern of the noun of instrument is mif'aal."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "وزن → ميزان.",
+            "en": "wazana → mizan."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "اسم الآلة من وزن على مِفعال هو ميزان.",
+        "en": "The noun of instrument from wazana on mif'aal is mizan."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "اسم الآلة من «وزن» على وزن مِفعال هو:",
+        "en": "The noun of instrument from wazana (‘he weighed’) on the pattern mif'aal is:"
+      }
+    },
+    {
+      "id": "G6A-Q70",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-INSTRUMENT"
+      ],
+      "stem": {
+        "ar": "أي الكلمات الآتية اسم آلة على وزن مِفعال؟",
+        "en": "Which of the following words is a noun of instrument on the pattern mif‘aal?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مكتوب",
+            "en": "maktub"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مكتوب اسم مفعول من كتب.",
+            "en": "maktub is the passive participle of kataba."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "منشار",
+            "en": "minshar (a saw)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "كاتب",
+            "en": "katib"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كاتب اسم فاعل.",
+            "en": "katib is an active participle."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "كتاب",
+            "en": "kitab"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كتاب اسم ذات أو مصدر في بعض الاستعمالات، لا اسم آلة على الأوزان الثلاثة المدرسية.",
+            "en": "kitab is a noun (or sometimes a verbal noun), not a noun of instrument on the three school patterns."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسم الآلة اسم يُشتق لما يُستعمل في العمل، على أوزان مثل مِفعال ومِفعل ومِفعلة.",
+            "en": "A noun of instrument is derived for a tool used in an action, on patterns such as mif'aal, mif'al, and mif'alah."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "منشار على وزن مِفعال، وهو أداة النشر.",
+            "en": "minshar is on the pattern mif'aal, and it is a sawing tool."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "منشار اسم آلة، بخلاف مكتوب وكاتب وكتاب.",
+        "en": "minshar is a noun of instrument, unlike maktub, katib, and kitab."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الكلمات الآتية اسم آلة على وزن مِفعال؟",
+        "en": "Which of the following words is a noun of instrument on the pattern mif‘aal?"
+      }
+    },
+    {
+      "id": "G6A-Q71",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-INSTRUMENT"
+      ],
+      "stem": {
+        "ar": "«مِنْجَل» اسم آلة على وزن:",
+        "en": "Minjal (a sickle) is a noun of instrument on the pattern:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مِفْعَل",
+            "en": "mif'al"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مِفعال",
+            "en": "mif'aal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مِفعال نحو مفتاح ومنشار؛ منجل بغير مد بعد العين.",
+            "en": "mif'aal is the pattern of miftah and minshar; minjal has no prolongation after the ayn."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مِفعلة",
+            "en": "mif'alah"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مِفعلة نحو مكنسة، بتاء في الآخر.",
+            "en": "mif'alah is the pattern of miknasah, with a ta at the end."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مفعول",
+            "en": "maf'ul"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مفعول وزن اسم المفعول لا اسم الآلة.",
+            "en": "maf'ul is the passive-participle pattern, not the noun of instrument."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أوزان اسم الآلة المدرسية: مِفعال، مِفعل، مِفعلة.",
+            "en": "The school patterns of the noun of instrument are mif'aal, mif'al, and mif'alah."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "منجل: ميم مكسورة ثم ساكن ثم فتح، من غير ألف مد ولا تاء: مِفعل.",
+            "en": "minjal has a kasra on the mim, then a sukun, then a fatha, with no madd alif and no ta: mif'al."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "منجل على وزن مِفعل.",
+        "en": "minjal is on the pattern mif'al."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "«مِنْجَل» اسم آلة على وزن:",
+        "en": "Minjal (a sickle) is a noun of instrument on the pattern:"
+      }
+    },
+    {
+      "id": "G6A-Q72",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-INSTRUMENT"
+      ],
+      "stem": {
+        "ar": "«مِصباح» اسم آلة على وزن:",
+        "en": "Misbah (a lamp) is a noun of instrument on the pattern:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مِفعل",
+            "en": "mif'al"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مِفعل بغير ألف مد، نحو مبرد ومنجل.",
+            "en": "mif'al has no madd alif, as in mibrad and minjal."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مفعول",
+            "en": "maf'ul"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مفعول لاسم المفعول.",
+            "en": "maf'ul is for the passive participle."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "فاعل",
+            "en": "fa'il"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "فاعل لاسم الفاعل.",
+            "en": "fa'il is for the active participle."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مِفعال",
+            "en": "mif'aal"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مِفعال فيها ألف بعد العين: مِفْعَال.",
+            "en": "mif'aal has an alif after the ayn: mif'aal."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مصباح كالمفتاح على هذا الوزن.",
+            "en": "misbah, like miftah, is on this pattern."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "مصباح على وزن مِفعال.",
+        "en": "misbah is on the pattern mif'aal."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "«مِصباح» اسم آلة على وزن:",
+        "en": "Misbah (a lamp) is a noun of instrument on the pattern:"
+      }
+    },
+    {
+      "id": "G6A-Q73",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-INSTRUMENT"
+      ],
+      "stem": {
+        "ar": "أي التمييزات الآتية بين اسم الآلة واسم المفعول صحيحة؟",
+        "en": "Which of the following distinctions between a noun of instrument and a passive participle is correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مفتاح اسم مفعول، ومفتوح اسم آلة.",
+            "en": "miftah is a passive participle, and maftuh is a noun of instrument."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقلبت التسميتان: مفتاح آلة على مِفعال، ومفتوح مفعول.",
+            "en": "The labels are swapped: miftah is an instrument on mif'aal, and maftuh is a passive participle."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "كلاهما على وزن مفعول حتمًا.",
+            "en": "Both are necessarily on the pattern maf'ul."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اسم الآلة له أوزان مِفعال ومِفعل ومِفعلة.",
+            "en": "The noun of instrument has the patterns mif'aal, mif'al, and mif'alah."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مفتاح اسم آلة على وزن مِفعال (أداة الفتح)، ومفتوح اسم مفعول من فتح (ما فُتح).",
+            "en": "miftah is a noun of instrument on the pattern mif'aal (a tool for opening), and maftuh is a passive participle of fataha (what was opened)."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مفتوح اسم فاعل من فتح.",
+            "en": "maftuh is an active participle of fataha."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اسم الفاعل فاتح.",
+            "en": "The active participle is fatih."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انظر الوزن والمعنى: الأداة أم ما وقع عليه الفعل.",
+            "en": "Look at the pattern and the meaning: a tool, or what the action fell upon."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مِفتاح ≠ مفتوح.",
+            "en": "miftah is not the same as maftuh."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المفتاح آلة، والمفتوح اسم مفعول.",
+        "en": "miftah is a tool, and maftuh is a passive participle."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي التمييزات الآتية بين اسم الآلة واسم المفعول صحيحة؟",
+        "en": "Which of the following distinctions between a noun of instrument and a passive participle is correct?"
+      }
+    },
+    {
+      "id": "G6A-Q74",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-SCAN"
+      ],
+      "stem": {
+        "ar": "إذا أردت أن تأخذ فكرة عامة سريعة عن موضوع نص من عنوانه وعناوينه الفرعية وصوره، فالاستراتيجية الأنسب هي:",
+        "en": "If you want a quick general idea of a text’s topic from its title, subheadings, and pictures, the most suitable strategy is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "التصفح (قراءة استطلاعية عامة).",
+            "en": "Browsing / surveying (a general exploratory reading)."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "المسح للبحث عن رقم واحد فقط من غير نظر إلى العنوان.",
+            "en": "Scanning for a single number only, with no look at the title."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المسح لالتقاط تفصيل محدد، أما الفكرة العامة فمن التصفح.",
+            "en": "Scanning is for picking up a specific detail; a general idea comes from browsing."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "حفظ النص حرفًا حرفًا من أول مرة.",
+            "en": "Memorizing the text word for word the first time."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ليس خطوة أولى لأخذ فكرة عامة.",
+            "en": "This is not a first step for getting a general idea."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "إغلاق الكتاب من غير نظر.",
+            "en": "Closing the book without looking."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا يعطي أي فكرة عن النص.",
+            "en": "This gives no idea of the text."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التصفح نظرة عامة: العنوان والعناوين الفرعية والصور.",
+            "en": "Browsing is a general look: title, subheadings, and pictures."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المسح بحث عن تفصيل محدد.",
+            "en": "Scanning is a search for a specific detail."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "أخذ فكرة عامة من العنوان والصور يناسب التصفح.",
+        "en": "Getting a general idea from the title and pictures suits browsing."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "إذا أردت أن تأخذ فكرة عامة سريعة عن موضوع نص من عنوانه وعناوينه الفرعية وصوره، فالاستراتيجية الأنسب هي:",
+        "en": "If you want a quick general idea of a text’s topic from its title, subheadings, and pictures, the most suitable strategy is:"
+      }
+    },
+    {
+      "id": "G6A-Q75",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-SCAN"
+      ],
+      "stem": {
+        "ar": "للبحث السريع عن اسم عالم في قائمة طويلة داخل مقال، الأنسب هو:",
+        "en": "To search quickly for a scholar’s name in a long list inside an article, the most suitable strategy is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "قراءة المقال كله بصوت مرتفع مرتين قبل البدء بالبحث.",
+            "en": "Reading the whole article aloud twice before starting the search."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا أبطأ من المسح عن اسم محدد.",
+            "en": "This is slower than scanning for a specific name."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "النظر إلى الغلاف فقط.",
+            "en": "Looking at the cover only."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الاسم المطلوب داخل القائمة لا على الغلاف بالضرورة.",
+            "en": "The required name is inside the list, not necessarily on the cover."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "المسح: تمرير العين بحثًا عن الاسم المحدد.",
+            "en": "Scanning: running the eye in search of the specific name."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تلخيص المقال قبل أن تعرف أين ورد الاسم.",
+            "en": "Summarizing the article before you know where the name occurs."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التلخيص خطوة لاحقة أو مختلفة عن البحث السريع عن اسم.",
+            "en": "Summarizing is a later or different step from a quick search for a name."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المسح يناسب البحث عن اسم أو رقم أو تاريخ محدد.",
+            "en": "Scanning suits a search for a specific name, number, or date."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لا حاجة إلى قراءة كل كلمة بالترتيب نفسه.",
+            "en": "There is no need to read every word in the same order."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "البحث السريع عن اسم في قائمة هو مسح.",
+        "en": "A quick search for a name in a list is scanning."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "للبحث السريع عن اسم عالم في قائمة طويلة داخل مقال، الأنسب هو:",
+        "en": "To search quickly for a scholar’s name in a long list inside an article, the most suitable strategy is:"
+      }
+    },
+    {
+      "id": "G6A-Q76",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-SCAN"
+      ],
+      "stem": {
+        "ar": "متى تكون القراءة المتأنية أدق من المسح وحده؟",
+        "en": "When is a careful close reading more accurate than scanning alone?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "حين تريد فقط معرفة الصفحة التي ورد فيها عنوان فرعي.",
+            "en": "When you only want to know the page on which a subheading appears."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يناسب تصفحًا أو مسحًا سريعًا.",
+            "en": "This suits a quick browse or scan."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "حين تريد فهم علاقة الأسباب بالنتائج أو معنى فقرة كاملة.",
+            "en": "When you want to understand how causes relate to results, or the meaning of a whole paragraph."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "حين تبحث عن رقم هاتف في دليل.",
+            "en": "When you are looking up a telephone number in a directory."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا موضع مناسب للمسح.",
+            "en": "This is a suitable place for scanning."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "حين تريد معرفة لون غلاف الكتاب فقط.",
+            "en": "When you only want to know the colour of the book’s cover."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا لا يحتاج قراءة متأنية للنص.",
+            "en": "This does not need a close reading of the text."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المسح يلتقط تفصيلًا، والفهم العميق يحتاج قراءة متأنية.",
+            "en": "Scanning picks up a detail; deep understanding needs close reading."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "العلاقات والمعاني في الفقرة لا تُؤخذ من كلمة واحدة دائمًا.",
+            "en": "Relations and meanings in a paragraph are not always taken from a single word."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "فهم الأسباب والنتائج أو معنى فقرة يناسب القراءة المتأنية لا المسح وحده.",
+        "en": "Understanding causes and results, or a paragraph’s meaning, suits close reading, not scanning alone."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "متى تكون القراءة المتأنية أدق من المسح وحده؟",
+        "en": "When is a careful close reading more accurate than scanning alone?"
+      }
+    },
+    {
+      "id": "G6A-Q77",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-SCAN"
+      ],
+      "stem": {
+        "ar": "النظر أولًا في فهرس الكتاب أو قائمة المحتويات يناسب:",
+        "en": "Looking first at a book’s index or table of contents is suitable for:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "حفظ الفهرس بدل قراءة أي فصل.",
+            "en": "Memorizing the contents instead of reading any chapter."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفهرس أداة للتصفح لا بديلًا دائمًا عن القراءة.",
+            "en": "The contents page is a browsing tool, not always a substitute for reading."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "المسح عن حرف واحد داخل فقرة من غير عنوان.",
+            "en": "Scanning for a single letter inside a paragraph with no heading."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفهرس يعطي خريطة عامة لا بحثًا عن حرف.",
+            "en": "The contents page gives a general map, not a search for a letter."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "إلغاء العنوان الرئيس.",
+            "en": "Cancelling the main title."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "العنوان والفهرس يتكاملان في التصفح.",
+            "en": "The title and the contents page work together in browsing."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "التصفح لمعرفة أقسام النص وموضع الموضوع الذي تبحث عنه.",
+            "en": "Browsing to learn the sections of the text and where the topic you want is found."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الفهرس خريطة للنص.",
+            "en": "The contents page is a map of the text."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هذا من خطوات التصفح قبل القراءة التفصيلية.",
+            "en": "This is one of the browsing steps before a detailed reading."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "النظر في الفهرس تصفح لمعرفة الأقسام ومواضع الموضوعات.",
+        "en": "Looking at the contents is browsing in order to learn the sections and the locations of topics."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "النظر أولًا في فهرس الكتاب أو قائمة المحتويات يناسب:",
+        "en": "Looking first at a book’s index or table of contents is suitable for:"
+      }
+    },
+    {
+      "id": "G6A-Q78",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-SCAN"
+      ],
+      "stem": {
+        "ar": "للبحث عن موعد إقلاع رحلة في جدول مواعيد، الاستراتيجية الأنسب هي:",
+        "en": "To find a flight’s departure time in a timetable, the most suitable strategy is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "المسح عن رقم الرحلة أو اسم المدينة ثم قراءة الخانة المطلوبة.",
+            "en": "Scanning for the flight number or the city name, then reading the required cell."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "قراءة مقدمة الكتاب المدرسي كله أولًا.",
+            "en": "First reading the whole introduction of the school textbook."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "موعد الرحلة في الجدول لا في مقدمة كتاب آخر.",
+            "en": "The departure time is in the timetable, not in another book’s introduction."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تلخيص سيرة مؤلف الجدول.",
+            "en": "Summarizing the biography of the timetable’s author."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا لا يستخرج موعد الإقلاع.",
+            "en": "This does not extract the departure time."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تصفح الصور الفنية من غير النظر إلى الأرقام.",
+            "en": "Browsing artistic pictures without looking at the numbers."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المطلوب رقم في جدول، وهو موضع مسح.",
+            "en": "What is required is a number in a table, which is a case for scanning."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الجداول مناسبة للمسح عن رقم أو اسم.",
+            "en": "Tables are suitable for scanning for a number or a name."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بعد العثور على الصف أو العمود تُقرأ الخانة.",
+            "en": "After finding the row or column, the cell is read."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "البحث عن موعد في جدول مسح موجّه ثم قراءة الخانة.",
+        "en": "Finding a time in a timetable is directed scanning, then reading the cell."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "للبحث عن موعد إقلاع رحلة في جدول مواعيد، الاستراتيجية الأنسب هي:",
+        "en": "To find a flight’s departure time in a timetable, the most suitable strategy is:"
+      }
+    },
+    {
+      "id": "G6A-Q79",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-SCAN"
+      ],
+      "stem": {
+        "ar": "طالب أراد فهم مقال عن قدوة: تصفّح العنوان والصور أولًا، ثم مسح النص عن تاريخ الميلاد، ثم قرأ فقرة الإنجاز قراءة متأنية. أي الأحكام أدق؟",
+        "en": "A student wanted to understand an article about a role model: he first browsed the title and pictures, then scanned the text for the date of birth, then read the achievement paragraph closely. Which judgement is most accurate?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "أخطأ لأنه استعمل أكثر من استراتيجية في النص نفسه.",
+            "en": "He was wrong because he used more than one strategy on the same text."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يجوز الجمع بين التصفح والمسح والقراءة المتأنية بحسب الغرض.",
+            "en": "Browsing, scanning, and close reading may be combined according to the purpose."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الصواب أن يبدأ بالحفظ الحرفي قبل أي تصفح.",
+            "en": "The correct method is to begin with word-for-word memorization before any browsing."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التصفح أولًا أوفق لأخذ خريطة النص.",
+            "en": "Browsing first is more suitable for getting a map of the text."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "رتّب الاستراتيجيات وفق الغرض: فكرة عامة، ثم تفصيل محدد، ثم فهم فقرة مهمة.",
+            "en": "He ordered the strategies according to purpose: a general idea, then a specific detail, then understanding an important paragraph."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "المسح يغني عن القراءة المتأنية لفقرة الإنجاز في كل الأحوال.",
+            "en": "Scanning always makes close reading of the achievement paragraph unnecessary."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "فهم الإنجاز قد يحتاج قراءة متأنية.",
+            "en": "Understanding the achievement may need close reading."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الاستراتيجية تُختار بحسب الهدف.",
+            "en": "The strategy is chosen according to the goal."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "التصفح للفكرة، والمسح للتفصيل، والقراءة المتأنية للفهم.",
+            "en": "Browsing is for the idea, scanning for the detail, and close reading for understanding."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "ترتيب الطالب سليم لأنه وافق أغراضًا مختلفة في النص نفسه.",
+        "en": "The student’s order is sound because it matched different purposes in the same text."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "طالب أراد فهم مقال عن قدوة: تصفّح العنوان والصور أولًا، ثم مسح النص عن تاريخ الميلاد، ثم قرأ فقرة الإنجاز قراءة متأنية. أي الأحكام أدق؟",
+        "en": "A student wanted to understand an article about a role model: he first browsed the title and pictures, then scanned the text for the date of birth, then read the achievement paragraph closely. Which judgement is most accurate?"
+      }
+    },
+    {
+      "id": "G6A-Q80",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-SUMMARY"
+      ],
+      "stem": {
+        "ar": "من أهم سمات التلخيص الجيد أن يكون:",
+        "en": "One of the most important features of a good summary is that it is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "أطول من النص الأصلي بإضافة قصص جديدة.",
+            "en": "longer than the original text, by adding new stories."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التلخيص اختصار لا تطويل بإضافات خارجة.",
+            "en": "A summary is a shortening, not a lengthening with outside additions."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "أقصر من الأصل، حافظًا للأفكار الرئيسة.",
+            "en": "shorter than the original, while keeping the main ideas."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "نسخًا حرفيًا لكل الجمل.",
+            "en": "a word-for-word copy of every sentence."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النسخ الحرفي ليس تلخيصًا.",
+            "en": "A word-for-word copy is not a summary."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "خاليًا من أي فكرة رئيسة.",
+            "en": "empty of any main idea."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حفظ الأفكار الرئيسة هو جوهر التلخيص.",
+            "en": "Keeping the main ideas is the essence of a summary."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التلخيص اختصار مع أمانة للأفكار الأساسية.",
+            "en": "A summary is a shortening that stays faithful to the basic ideas."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يُحذف المكرر والتفصيل الزائد.",
+            "en": "Repetition and extra detail are left out."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التلخيص الجيد أقصر من الأصل ويحفظ الأفكار الرئيسة.",
+        "en": "A good summary is shorter than the original and keeps the main ideas."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "من أهم سمات التلخيص الجيد أن يكون:",
+        "en": "One of the most important features of a good summary is that it is:"
+      }
+    },
+    {
+      "id": "G6A-Q81",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-SUMMARY"
+      ],
+      "stem": {
+        "ar": "عند تلخيص فقرة، التصرف الأنسب هو:",
+        "en": "When summarizing a paragraph, the most appropriate action is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "إعادة الأفكار الأساسية بأسلوبك مع ترك الجمل المكررة.",
+            "en": "Restating the basic ideas in your own wording and leaving out repeated sentences."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "نقل الفقرة كاملة كما هي بلا حذف.",
+            "en": "Copying the whole paragraph as it is, with nothing left out."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا نقل لا تلخيص.",
+            "en": "This is copying, not summarizing."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "حذف الفكرة الرئيسة والإبقاء على مثال جانبي فقط.",
+            "en": "Dropping the main idea and keeping only a side example."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفكرة الرئيسة أولى بالحفظ.",
+            "en": "The main idea is the first thing to keep."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "إضافة نهاية مخالفة لما قاله الكاتب من غير تمييز.",
+            "en": "Adding an ending that contradicts the writer, without marking it as yours."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التلخيص لا يغيّر معنى النص.",
+            "en": "A summary does not change the meaning of the text."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التلخيص إعادة صياغة للأساسي لا نسخ حرفي.",
+            "en": "A summary is a rewording of what is essential, not a word-for-word copy."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المكرر يُحذف.",
+            "en": "What is repeated is left out."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الأمثل إعادة الأفكار الأساسية بأسلوبك وترك المكرر.",
+        "en": "The best method is to restate the basic ideas in your own wording and leave out repetition."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "عند تلخيص فقرة، التصرف الأنسب هو:",
+        "en": "When summarizing a paragraph, the most appropriate action is:"
+      }
+    },
+    {
+      "id": "G6A-Q82",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-SUMMARY"
+      ],
+      "stem": {
+        "ar": "في تلخيص فقرة من سيرة، الأولى أن يُحفظ:",
+        "en": "In summarizing a paragraph from a biography, the first thing to keep is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "كل توابع الألوان ووصف الأثاث إن لم يكن له دور في الحدث.",
+            "en": "Every colour adjective and description of furniture, if it has no role in the event."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التفاصيل الزائدة تُترك إذا لم تدعم الفكرة الرئيسة.",
+            "en": "Extra details are left out if they do not support the main idea."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "رأيُك المخالف لحدث السيرة من غير إشارة.",
+            "en": "Your opposing opinion of the biographical event, with no indication."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التلخيص يعرض ما في النص لا رأيًا بديلًا غير مميَّز.",
+            "en": "A summary presents what is in the text, not an unmarked substitute opinion."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الحدث الرئيس في حياة الشخصية وما يترتب عليه.",
+            "en": "The main event in the person’s life and what follows from it."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "قائمة بكل كلمات الفقرة بالترتيب نفسه.",
+            "en": "A list of every word in the paragraph in the same order."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ليس تلخيصًا.",
+            "en": "This is not a summary."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "السيرة تُلخص بأحداثها الأساسية.",
+            "en": "A biography is summarized by its basic events."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ما يترتب على الحدث أهم من وصف جانبي بلا وظيفة.",
+            "en": "What follows from the event matters more than a side description with no function."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الأولى حفظ الحدث الرئيس وما يترتب عليه.",
+        "en": "The first duty is to keep the main event and what follows from it."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في تلخيص فقرة من سيرة، الأولى أن يُحفظ:",
+        "en": "In summarizing a paragraph from a biography, the first thing to keep is:"
+      }
+    },
+    {
+      "id": "G6A-Q83",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-SUMMARY"
+      ],
+      "stem": {
+        "ar": "عند وصف شخصية في نص، يكتمل الوصف غالبًا إذا شمل:",
+        "en": "When describing a character in a text, the description is usually complete if it includes:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الاسم فقط من غير صفة ولا عمل.",
+            "en": "The name only, with no trait and no action."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الاسم وحده لا يبني صورة الشخصية.",
+            "en": "The name alone does not build a picture of the character."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لون الغلاف فقط.",
+            "en": "The colour of the cover only."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ليس وصف شخصية.",
+            "en": "This is not a character description."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "أرقام الصفحات من غير معنى.",
+            "en": "Page numbers with no meaning."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الأرقام ليست عناصر الوصف المقصودة هنا.",
+            "en": "Numbers are not the intended elements of description here."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "صفة بارزة، ومظهرًا أو حالًا إن ورد، وعملًا يوضح تلك الصفة.",
+            "en": "A distinctive trait, an appearance or state if it is given, and an action that makes that trait clear."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وصف الشخصية يجمع الصفة والمثال عليها.",
+            "en": "Character description combines a trait and an example of it."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "العمل يكشف الصفة أكثر من الادعاء وحده.",
+            "en": "An action reveals the trait more than a claim alone."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "يكتمل الوصف بصفة بارزة وما يوضحها من مظهر أو عمل.",
+        "en": "The description is complete with a distinctive trait and the appearance or action that makes it clear."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "عند وصف شخصية في نص، يكتمل الوصف غالبًا إذا شمل:",
+        "en": "When describing a character in a text, the description is usually complete if it includes:"
+      }
+    },
+    {
+      "id": "G6A-Q84",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-SUMMARY"
+      ],
+      "stem": {
+        "ar": "أي الترتيبات أنسب لتلخيص سيرة قصيرة؟",
+        "en": "Which order is most suitable for summarizing a short biography?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "التعريف بالشخص، ثم أهم الأحداث مرتبة، ثم الأثر أو الخاتمة.",
+            "en": "An introduction to the person, then the most important events in order, then the effect or the ending."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الخاتمة أولًا، ثم أحداث بلا ترتيب، ثم حذف الاسم.",
+            "en": "The ending first, then events with no order, then dropping the name."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حذف الاسم وترتيب عشوائي يضعف التلخيص.",
+            "en": "Dropping the name and using a random order weakens the summary."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تكرار المقدمة ثلاث مرات من غير أحداث.",
+            "en": "Repeating the introduction three times with no events."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الأحداث جوهر السيرة.",
+            "en": "The events are the heart of the biography."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "نسخ الحوار كاملًا في الوسط فقط.",
+            "en": "Copying the dialogue in full, only in the middle."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحوار الكامل تفصيل قد يُختصر.",
+            "en": "A full dialogue is detail that may be shortened."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التلخيص يراعي الترتيب المنطقي أو الزمني.",
+            "en": "A summary follows a logical or chronological order."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "السيرة تبدأ بالتعريف وتنتهي بالأثر غالبًا.",
+            "en": "A biography often begins with an introduction and ends with the effect."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الأنسب: تعريف، فأحداث مرتبة، فأثر أو خاتمة.",
+        "en": "The most suitable order is: introduction, then events in order, then effect or ending."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الترتيبات أنسب لتلخيص سيرة قصيرة؟",
+        "en": "Which order is most suitable for summarizing a short biography?"
+      }
+    },
+    {
+      "id": "G6A-Q85",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-SUMMARY"
+      ],
+      "stem": {
+        "ar": "ما الذي لا يُضاف إلى تلخيص أَمين لنص سيري؟",
+        "en": "What should not be added to a faithful summary of a biographical text?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "فكرة رئيسة ذكرها النص بصيغة أقصر.",
+            "en": "A main idea that the text stated, in a shorter wording."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا جوهر التلخيص الأمين.",
+            "en": "This is the essence of a faithful summary."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "حكم شخصي أو حدث لم يرد في النص، من غير تمييز أنه من عندك.",
+            "en": "A personal judgement or an event that did not appear in the text, unmarked as your own."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ربط وجيز بين حدثين وردا في الفقرة.",
+            "en": "A brief link between two events that appeared in the paragraph."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الربط الأمين لا يُعد إضافة دخيلة.",
+            "en": "A faithful link is not an outside addition."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "حذف جملة مكررة المعنى.",
+            "en": "Leaving out a sentence that repeats a meaning already given."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حذف المكرر مطلوب في التلخيص.",
+            "en": "Leaving out repetition is required in a summary."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الأمانة تعني عدم إدخال ما ليس في النص كأنه منه.",
+            "en": "Faithfulness means not bringing in what is not in the text as if it belonged there."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الرأي الشخصي إن ذُكر يُميَّز، والأولى تركه في التلخيص المدرسي.",
+            "en": "If a personal opinion is mentioned it should be marked, and in a school summary it is better left out."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "لا يُضاف حكم أو حدث خارج النص من غير تمييز.",
+        "en": "A judgement or event outside the text should not be added without being marked."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما الذي لا يُضاف إلى تلخيص أَمين لنص سيري؟",
+        "en": "What should not be added to a faithful summary of a biographical text?"
+      }
+    },
+    {
+      "id": "G6A-Q86",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-SUMMARY"
+      ],
+      "stem": {
+        "ar": "كيف يختلف غرض تلخيص أحداث السيرة عن غرض وصف الشخصية؟",
+        "en": "How does the purpose of summarizing the events of a biography differ from the purpose of describing a character?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لا فرق: كلاهما نسخ حرفي للغلاف فقط.",
+            "en": "There is no difference: both are a word-for-word copy of the cover only."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لكل منهما غرض مختلف داخل النص.",
+            "en": "Each has a different purpose inside the text."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "التلخيص يهتم بلون الثياب فقط، والوصف يهتم بترتيب السنوات فقط.",
+            "en": "The summary is concerned only with the colour of clothes, and the description only with the order of the years."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا عكس التركيز المعتاد أو خلط غير دقيق.",
+            "en": "This is the opposite of the usual focus, or an inaccurate mix."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "التلخيص يجمع الأحداث الرئيسة وما يترتب عليها، أما وصف الشخصية فيبرز صفاتها وما يدل عليها من قول أو فعل.",
+            "en": "A summary gathers the main events and what follows from them, while a character description highlights the person’s traits and the words or actions that show them."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "وصف الشخصية يلغي كل الأحداث، والتلخيص يلغي كل الصفات حتمًا.",
+            "en": "Character description necessarily cancels every event, and a summary necessarily cancels every trait."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قد يرد الحدث في الوصف مثالًا، وقد ترد الصفة في التلخيص إن كانت رئيسة.",
+            "en": "An event may appear in a description as an example, and a trait may appear in a summary if it is central."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حدّد ما يُطلب: أحداث أم صفات.",
+            "en": "Identify what is asked for: events or traits."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الحدث مسار السيرة، والصفة صورة الشخص.",
+            "en": "The event is the path of the biography; the trait is the picture of the person."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التلخيص للأحداث الرئيسة، والوصف لإبراز الصفات وأدلتها.",
+        "en": "A summary is for the main events, and a description is for highlighting traits and the evidence for them."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "كيف يختلف غرض تلخيص أحداث السيرة عن غرض وصف الشخصية؟",
+        "en": "How does the purpose of summarizing the events of a biography differ from the purpose of describing a character?"
+      }
+    },
+    {
+      "id": "G6A-Q87",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-LISTEN"
+      ],
+      "stem": {
+        "ar": "عند الاستماع أول مرة إلى سيرة قصيرة، من الأنسب أن تنتبه أولًا إلى:",
+        "en": "When first listening to a short biography, it is most suitable to pay attention first to:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "اسم الشخصية ومكان نشأتها أو ما يقابل ذلك من تعريف موجز.",
+            "en": "The person’s name and place of upbringing, or the equivalent brief introduction."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "أخطاء الطباعة في كتاب آخر غير مسموع.",
+            "en": "Printing errors in another book that is not being heard."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الاستماع يركز على ما يُقال في النص المسموع.",
+            "en": "Listening focuses on what is said in the spoken text."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لون مقعدك فقط.",
+            "en": "The colour of your seat only."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا لا يستخرج معلومات السيرة.",
+            "en": "This does not extract biographical information."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "كتابة نهاية مخالفة قبل انتهاء الاستماع.",
+            "en": "Writing a contradictory ending before the listening has finished."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يُستمع أولًا ثم يُلخص.",
+            "en": "One listens first, then summarizes."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التعريف بالشخصية يأتي غالبًا في بداية السيرة.",
+            "en": "The introduction of the person often comes at the beginning of the biography."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الاسم وموطن النشأة مفتاحان للفهم.",
+            "en": "The name and the place of upbringing are keys to understanding."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في الاستماع الأول يُنتبه إلى الاسم وموطن النشأة أو ما يماثلهما.",
+        "en": "On the first listening, attention is paid to the name and the place of upbringing, or the equivalent."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "عند الاستماع أول مرة إلى سيرة قصيرة، من الأنسب أن تنتبه أولًا إلى:",
+        "en": "When first listening to a short biography, it is most suitable to pay attention first to:"
+      }
+    },
+    {
+      "id": "G6A-Q88",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-LISTEN"
+      ],
+      "stem": {
+        "ar": "من أغراض الاستماع إلى سيرة هادفة في هذا الصف:",
+        "en": "One purpose of listening to a purposeful biography in this grade is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "حفظ أرقام الصفحات من غير معنى.",
+            "en": "Memorizing page numbers with no meaning."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليس هذا غرض الاستماع إلى السيرة.",
+            "en": "This is not the purpose of listening to a biography."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "تجاهل قيم القدوة تمامًا.",
+            "en": "Ignoring the role model’s values completely."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السير الهادفة تُعرض للاتعاظ والتعلم.",
+            "en": "Purposeful biographies are presented for learning and taking a lesson."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تعلم قواعد الجدول الدوري.",
+            "en": "Learning the rules of the periodic table."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا غرض علمي آخر.",
+            "en": "This is a different scientific purpose."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "التعرف إلى حياة شخصية والانتفاع بعمل أو خلق يُقتدى به.",
+            "en": "Getting to know a person’s life and benefiting from a deed or a character trait worth following."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "السيرة الهادفة تجمع الخبر والفائدة.",
+            "en": "A purposeful biography combines information and a benefit."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "القدوة تُفهم من العمل والخلق.",
+            "en": "A role model is understood from deeds and character."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الغرض التعرف إلى الحياة والانتفاع بما يُقتدى به.",
+        "en": "The purpose is to get to know the life and to benefit from what is worth following."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "من أغراض الاستماع إلى سيرة هادفة في هذا الصف:",
+        "en": "One purpose of listening to a purposeful biography in this grade is:"
+      }
+    },
+    {
+      "id": "G6A-Q89",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-LISTEN"
+      ],
+      "stem": {
+        "ar": "أثناء الاستماع إلى سيرة، أنسب ما يُدوَّن في ملاحظات موجزة هو:",
+        "en": "While listening to a biography, the most suitable things to jot in brief notes are:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "كل حرف يُنطق من غير اختيار.",
+            "en": "Every spoken letter, with no selection."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الملاحظات موجزة تنتقي الأهم.",
+            "en": "Notes are brief and select what matters most."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الأحداث الرئيسة والتواريخ أو الأسماء المهمة إن وردت.",
+            "en": "The main events and any important dates or names that occur."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "رسوم عشوائية لا صلة لها بالنص.",
+            "en": "Random drawings with no link to the text."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا لا يخدم التذكر المنظم.",
+            "en": "This does not serve organized recall."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "نهاية القصة قبل سماعها.",
+            "en": "The ending of the story before it is heard."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا تُكتب النهاية قبل ورودها.",
+            "en": "The ending should not be written before it occurs."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الملاحظات أداة للتذكر لا لنسخ الصوت كاملًا.",
+            "en": "Notes are a tool for recall, not for copying the whole speech."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يُلتقط الأساس: حدث، تاريخ، اسم.",
+            "en": "What is essential is captured: an event, a date, a name."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الأنسب تدوين الأحداث الرئيسة والأسماء والتواريخ المهمة.",
+        "en": "The most suitable notes record the main events and the important names and dates."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أثناء الاستماع إلى سيرة، أنسب ما يُدوَّن في ملاحظات موجزة هو:",
+        "en": "While listening to a biography, the most suitable things to jot in brief notes are:"
+      }
+    },
+    {
+      "id": "G6A-Q90",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-LISTEN"
+      ],
+      "stem": {
+        "ar": "سمعت في السيرة أن العالم وُلد في مدينة، ثم جملة عن لون حقيبته في رحلة قصيرة، ثم اكتشافه العلمي. أيها أولى بالعناية عند الفهم؟",
+        "en": "In the biography you heard that the scholar was born in a city, then a sentence about the colour of his bag on a short trip, then his scientific discovery. Which deserves the most attention when understanding the text?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لون الحقيبة وحده لأنه تفصيل طريف.",
+            "en": "The colour of the bag alone, because it is an amusing detail."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا تفصيل جانبي إن لم يخدم الحدث الرئيس.",
+            "en": "This is a side detail if it does not serve the main event."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "إهمال مكان المولد والاكتشاف معًا.",
+            "en": "Ignoring both the birthplace and the discovery."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كلاهما أهم من لون الحقيبة عادة.",
+            "en": "Both are usually more important than the colour of the bag."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مكان المولد والاكتشاف العلمي، لأنهما من عناصر التعريف والإنجاز، أما لون الحقيبة فتفصيل ثانوي ما لم يربطه النص بمعنى أكبر.",
+            "en": "The birthplace and the scientific discovery, because they are elements of introduction and achievement, while the colour of the bag is a secondary detail unless the text links it to a larger meaning."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الاهتمام بلون الحقيبة وإلغاء الإنجاز.",
+            "en": "Paying attention to the colour of the bag and cancelling the achievement."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الإنجاز قلب السيرة الهادفة.",
+            "en": "The achievement is the heart of a purposeful biography."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ميّز العنصر الرئيس من التفصيل الثانوي.",
+            "en": "Distinguish a main element from a secondary detail."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المولد والإنجاز يبنيان الفهم، ولون الحقيبة غالبًا لا.",
+            "en": "Birthplace and achievement build understanding; the colour of the bag usually does not."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الأولى مكان المولد والاكتشاف، لا لون الحقيبة ما لم يكتسب دلالة في النص.",
+        "en": "The birthplace and the discovery come first, not the colour of the bag unless it gains a meaning in the text."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "سمعت في السيرة أن العالم وُلد في مدينة، ثم جملة عن لون حقيبته في رحلة قصيرة، ثم اكتشافه العلمي. أيها أولى بالعناية عند الفهم؟",
+        "en": "In the biography you heard that the scholar was born in a city, then a sentence about the colour of his bag on a short trip, then his scientific discovery. Which deserves the most attention when understanding the text?"
+      }
+    },
+    {
+      "id": "G6A-Q91",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-LISTEN"
+      ],
+      "stem": {
+        "ar": "فاتك تاريخ مهم أثناء الاستماع. التصرف الأنسب هو:",
+        "en": "You missed an important date while listening. The most appropriate action is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "إعادة الاستماع إلى الموضع المطلوب، أو سؤال المعلم، وتدوين التاريخ بعد التثبت.",
+            "en": "Listen again to the required part, or ask the teacher, and write the date down after confirming it."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "اختراع تاريخ مناسب من خيالك.",
+            "en": "Inventing a convenient date from your imagination."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يخالف الأمانة.",
+            "en": "This goes against faithfulness."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "حذف الشخصية من التلخيص لأن تاريخًا واحدًا فات.",
+            "en": "Dropping the person from the summary because one date was missed."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إغفال تاريخ لا يلغي بقية السيرة.",
+            "en": "Missing a date does not cancel the rest of the biography."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "إكمال كراسة غيرها بموضوع مختلف فورًا من غير الرجوع.",
+            "en": "At once filling a different workbook with a different topic, with no return to the listening."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا لا يستدرك الفائت.",
+            "en": "This does not recover what was missed."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الاستماع قد يُعاد لالتقاط تفصيل فات.",
+            "en": "Listening may be repeated to catch a missed detail."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لا يُختلق معلومة غير مسموعة.",
+            "en": "Information that was not heard should not be invented."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الأنسب إعادة الموضع أو السؤال ثم التدوين بعد التثبت.",
+        "en": "The most appropriate action is to replay that part or ask, then write the date after confirming it."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "فاتك تاريخ مهم أثناء الاستماع. التصرف الأنسب هو:",
+        "en": "You missed an important date while listening. The most appropriate action is:"
+      }
+    },
+    {
+      "id": "G6A-Q92",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-LISTEN"
+      ],
+      "stem": {
+        "ar": "سمعت أن القدوة كان يوزّع الماء في الحر على المارة، من غير أن يقول الراوي «إنه كريم» صراحة. الاستنتاج الأدق:",
+        "en": "You heard that the role model used to distribute water to passers-by in the heat, without the narrator saying explicitly ‘he is generous’. The most accurate inference is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لا يمكن استنتاج أي صفة لأن الراوي لم يستعمل صفة واحدة.",
+            "en": "No trait can be inferred because the narrator did not use a single adjective."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "العمل يدل على الصفة ولو لم تُسمَّ.",
+            "en": "An action indicates a trait even if it is not named."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "إنه بخيل لأن توزيع الماء ينقض الكرم.",
+            "en": "He is miserly, because distributing water contradicts generosity."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التوزيع في الحر دليل كرم لا بخل.",
+            "en": "Distributing water in the heat is evidence of generosity, not of miserliness."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "العمل لا علاقة له بالخلق.",
+            "en": "The action has no link to character."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السيرة الهادفة تربط العمل بالخلق.",
+            "en": "A purposeful biography links action to character."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "يمكن أن يُستنتج أنه متّصف بالكرم أو الإحسان، لأن العمل المذكور يدل على ذلك.",
+            "en": "It can be inferred that he is characterized by generosity or kindness, because the action mentioned indicates that."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "في الاستماع قد تُفهم الصفة من العمل.",
+            "en": "In listening, a trait may be understood from an action."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "التصريج ليس شرطًا الوحيد للاستنتاج.",
+            "en": "An explicit statement is not the only condition for an inference."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "توزيع الماء في الحر يدل على الكرم أو الإحسان ولو لم يُصرَّح بالكلمة.",
+        "en": "Distributing water in the heat indicates generosity or kindness even if the word is not stated."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "سمعت أن القدوة كان يوزّع الماء في الحر على المارة، من غير أن يقول الراوي «إنه كريم» صراحة. الاستنتاج الأدق:",
+        "en": "You heard that the role model used to distribute water to passers-by in the heat, without the narrator saying explicitly ‘he is generous’. The most accurate inference is:"
+      }
+    },
+    {
+      "id": "G6A-Q93",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-LISTEN"
+      ],
+      "stem": {
+        "ar": "بعد الاستماع إلى سيرة، أي الأسئلة أكثر مناسبة لمناقشة هادفة؟",
+        "en": "After listening to a biography, which question is more suitable for a purposeful discussion?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ما لون حذائي أنا اليوم؟",
+            "en": "What colour are my shoes today?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا لا يرتبط بالنص المسموع.",
+            "en": "This has no link to the text that was heard."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ما العمل الذي أعجبني في حياة الشخصية، وكيف يمكن أن أقتدي به في صفّي؟",
+            "en": "Which deed in the person’s life did I admire, and how can I follow it in my class?"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "كم عدد نوافذ قاعة أخرى لم تُذكر؟",
+            "en": "How many windows are there in another hall that was not mentioned?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السؤال خارج النص.",
+            "en": "The question is outside the text."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "هل يمكن إلغاء الاستماع لأنه لا فائدة منه أبدًا؟",
+            "en": "Can we cancel listening because it has no benefit at all?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السيرة الهادفة لها فائدة تربوية.",
+            "en": "A purposeful biography has an educational benefit."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المناقشة الهادفة تربط المسموع بالحياة.",
+            "en": "A purposeful discussion links what was heard to life."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "السؤال عن العمل والاقتداء يناسب غرض الوحدة.",
+            "en": "A question about the deed and following it suits the purpose of the unit."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "أنسب سؤال ما يتعلق بعمل أعجب السامع وكيفية الاقتداء به.",
+        "en": "The most suitable question is one about a deed the listener admired and how to follow it."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "بعد الاستماع إلى سيرة، أي الأسئلة أكثر مناسبة لمناقشة هادفة؟",
+        "en": "After listening to a biography, which question is more suitable for a purposeful discussion?"
+      }
+    },
+    {
+      "id": "G6A-Q94",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-WRITE-SPEAK"
+      ],
+      "stem": {
+        "ar": "عند بدء حديث شفهي قصير عن قدوة أمام الصف، الأنسب أن تبدأ بـ:",
+        "en": "When beginning a short oral talk about a role model in front of the class, it is most suitable to start with:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تحية موجزة ثم التعريف باسم الشخصية وسبب اختيارك لها.",
+            "en": "A brief greeting, then introducing the person’s name and why you chose them."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الخاتمة والشكر قبل ذكر الاسم.",
+            "en": "The ending and thanks before mentioning the name."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الخاتمة في آخر الحديث لا في أوله.",
+            "en": "The ending belongs at the end of the talk, not at the beginning."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الاعتذار عن الكلام من غير موضوع.",
+            "en": "Apologizing for speaking, with no topic."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا لا يفتح موضوع القدوة.",
+            "en": "This does not open the topic of the role model."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "قراءة قائمة أرقام لا صلة لها بالشخصية.",
+            "en": "Reading a list of numbers with no link to the person."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "البداية تعريف وسبب اختيار.",
+            "en": "The opening is an introduction and a reason for the choice."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "البداية توضّح للسامع عمَّن تتحدث ولماذا.",
+            "en": "The opening makes clear to the listener whom you are talking about and why."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "التحية أدب الحديث أمام الصف.",
+            "en": "A greeting is part of the courtesy of speaking in front of the class."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الأنسب تحية ثم اسم الشخصية وسبب الاختيار.",
+        "en": "The most suitable opening is a greeting, then the person’s name and the reason for the choice."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "عند بدء حديث شفهي قصير عن قدوة أمام الصف، الأنسب أن تبدأ بـ:",
+        "en": "When beginning a short oral talk about a role model in front of the class, it is most suitable to start with:"
+      }
+    },
+    {
+      "id": "G6A-Q95",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-WRITE-SPEAK"
+      ],
+      "stem": {
+        "ar": "عند سرد حدث من حياة القدوة في تعبير كتابي قصير، الأنسب استعمال:",
+        "en": "When narrating an event from the role model’s life in a short piece of writing, it is most suitable to use:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "أسئلة عن الجدول الدوري فقط.",
+            "en": "Questions about the periodic table only."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا موضوع علمي آخر.",
+            "en": "This is a different scientific topic."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "جمل بلا ترتيب زمني ولا روابط.",
+            "en": "Sentences with no time order and no connectives."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السرد يحتاج ترتيبًا وروابط.",
+            "en": "Narration needs order and connectives."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "أفعال وأحداث مرتبة، مع روابط مثل: أولًا، ثم، وبعد ذلك.",
+            "en": "Verbs and events in order, with connectives such as first, then, and after that."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "وصف غلاف دفتر صديقك فقط.",
+            "en": "A description of your friend’s notebook cover only."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا لا يسرد حدث القدوة.",
+            "en": "This does not narrate the role model’s event."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "السرد يقوم على ترتيب الأحداث.",
+            "en": "Narration is built on the order of events."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الروابط تعين القارئ على المتابعة.",
+            "en": "Connectives help the reader follow."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الأنسب أحداث مرتبة وروابط زمنية واضحة.",
+        "en": "The most suitable method is events in order and clear time connectives."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "عند سرد حدث من حياة القدوة في تعبير كتابي قصير، الأنسب استعمال:",
+        "en": "When narrating an event from the role model’s life in a short piece of writing, it is most suitable to use:"
+      }
+    },
+    {
+      "id": "G6A-Q96",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-WRITE-SPEAK"
+      ],
+      "stem": {
+        "ar": "أي الخطط أنسب لتعبير كتابي قصير عن قدوة؟",
+        "en": "Which plan is most suitable for a short piece of writing about a role model?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "خاتمة فقط من غير تعريف ولا حدث.",
+            "en": "An ending only, with no introduction and no event."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النص يحتاج بداية ووسطًا ونهاية.",
+            "en": "The text needs a beginning, a middle, and an end."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مقدمة تعرّف بالشخصية، ثم حدثان أو ثلاثة مهمة، ثم خاتمة فيها أثر أو دعوة إلى الاقتداء.",
+            "en": "An introduction that presents the person, then two or three important events, then an ending with an effect or an invitation to follow the example."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تكرار المقدمة عشر مرات.",
+            "en": "Repeating the introduction ten times."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التكرار يضعف التعبير.",
+            "en": "Repetition weakens the writing."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "نسخ صفحة من كتاب آخر من غير فهم ولا ترتيب خاص.",
+            "en": "Copying a page from another book with no understanding and no plan of your own."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التعبير المطلوب صياغة منظمة بأسلوبك.",
+            "en": "The required writing is an organized wording in your own style."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التعبير المدرسي يُخطَّط: مقدمة، عرض، خاتمة.",
+            "en": "School writing is planned: introduction, body, ending."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "السيرة القصيرة لا تحتمل الإطالة بكل التفاصيل.",
+            "en": "A short biography cannot carry every detail at length."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الخطة الأنسب مقدمة فأحداث مهمة فخاتمة ذات أثر.",
+        "en": "The most suitable plan is an introduction, then important events, then an ending with an effect."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي الخطط أنسب لتعبير كتابي قصير عن قدوة؟",
+        "en": "Which plan is most suitable for a short piece of writing about a role model?"
+      }
+    },
+    {
+      "id": "G6A-Q97",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-WRITE-SPEAK"
+      ],
+      "stem": {
+        "ar": "عند وصف شخص في حديث شفهي، يزداد الوضوح إذا:",
+        "en": "When describing a person in an oral talk, clarity increases if you:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ذكرت صفة من غير أي مثال.",
+            "en": "mention a trait with no example at all."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المثال يجعل الصفة أوضح للسامع.",
+            "en": "An example makes the trait clearer to the listener."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "أسقطت الاسم والصفة معًا.",
+            "en": "drop both the name and the trait."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يُبهم الحديث.",
+            "en": "This makes the talk unclear."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "صرخت من غير جمل تامة.",
+            "en": "shout without complete sentences."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وضوح الجملة أهم من شدة الصوت وحدها.",
+            "en": "A clear sentence matters more than loudness alone."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ذكرت صفة بارزة ثم مثالًا عمليًا يدل عليها.",
+            "en": "mention a distinctive trait and then a practical example that shows it."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الوصف الشفهي يحتاج دليلًا تسمعه الأذن.",
+            "en": "Oral description needs evidence the ear can follow."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الصفة + المثال أوضح من الصفة وحدها.",
+            "en": "A trait plus an example is clearer than the trait alone."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "يزداد الوضوح بصفة بارزة يتبعها مثال يدل عليها.",
+        "en": "Clarity increases with a distinctive trait followed by an example that shows it."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "عند وصف شخص في حديث شفهي، يزداد الوضوح إذا:",
+        "en": "When describing a person in an oral talk, clarity increases if you:"
+      }
+    },
+    {
+      "id": "G6A-Q98",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-WRITE-SPEAK"
+      ],
+      "stem": {
+        "ar": "أي المقارنات بين التعبير الشفهي والكتابي أدق في هذا الباب؟",
+        "en": "Which comparison between oral and written expression is more accurate in this unit?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الكتابي يُراجع ويُنقَّح قبل التسليم، والشفهي يحتاج صوتًا واضحًا وترتيبًا يُفهم من مرة استماع.",
+            "en": "Written work can be reviewed and revised before it is handed in, while oral work needs a clear voice and an order that can be understood in a single hearing."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الشفهي لا يحتاج إلى ترتيب، والكتابي لا يحتاج إلى أفكار.",
+            "en": "Oral work needs no order, and written work needs no ideas."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كلاهما يحتاج أفكارًا وترتيبًا.",
+            "en": "Both need ideas and order."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لا فرق أبدًا في أي مهارة.",
+            "en": "There is never any difference in any skill."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لكل منهما مطالب خاصة مع اشتراك في الأفكار.",
+            "en": "Each has its own demands, though they share the ideas."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الكتابية تُلقى بصوت فقط، والشفهية تُكتب من غير نطق.",
+            "en": "Written work is delivered by voice only, and oral work is written with no speaking."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا عكس الوسيلتين.",
+            "en": "This is the opposite of the two modes."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الكتابة تتيح المراجعة، والحديث يُسمع مرة في الغالب.",
+            "en": "Writing allows revision; a talk is usually heard once."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لذلك يوضح الشفهي صوته وترتيبه، ويُنقَّح الكتابي.",
+            "en": "So oral work makes its voice and order clear, and written work is revised."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الكتابي يُراجع، والشفهي يُرتَّب ويُلقى بوضوح.",
+        "en": "Written work is reviewed, and oral work is ordered and delivered clearly."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي المقارنات بين التعبير الشفهي والكتابي أدق في هذا الباب؟",
+        "en": "Which comparison between oral and written expression is more accurate in this unit?"
+      }
+    },
+    {
+      "id": "G6A-Q99",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-WRITE-SPEAK"
+      ],
+      "stem": {
+        "ar": "عند الاستفادة من سيرة قرأتها في كتاب، التصرف الأنسب في تعبيرك هو:",
+        "en": "When drawing on a biography you read in a book, the most appropriate action in your own writing is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "نسخ الصفحة كاملة كأنها من إنشائك من غير إشارة.",
+            "en": "Copying the whole page as if it were your own composition, with no acknowledgement."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ينافي الأمانة.",
+            "en": "This goes against honesty."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "تغيير الاسم فقط والإبقاء على الجمل كما هي.",
+            "en": "Changing the name only and keeping the sentences as they are."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ما زال النقل غير أمين.",
+            "en": "The borrowing is still not honest."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "إعادة الأفكار بأسلوبك، مع الإشارة إلى المصدر إن طُلب أو اقتبست عبارة.",
+            "en": "Restating the ideas in your own wording, and acknowledging the source if you are asked to or if you quote a phrase."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "إخفاء أنك قرأت أي شيء ثم ادعاء أحداث لم ترد.",
+            "en": "Hiding that you read anything, then claiming events that did not appear."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اختلاق الأحداث يخالف الأمانة أيضًا.",
+            "en": "Inventing events also goes against honesty."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التعبير الجيد صياغة ذاتية لا نسخ خفي.",
+            "en": "Good writing is wording of your own, not hidden copying."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الاقتباس يُبيَّن، والأفكار تُعاد بالأسلوب الشخصي.",
+            "en": "A quotation is acknowledged, and ideas are restated in a personal style."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الأنسب إعادة الأفكار بأسلوبك والإشارة إلى المصدر عند الاقتباس.",
+        "en": "The most appropriate action is to restate the ideas in your own wording and to acknowledge the source when you quote."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "عند الاستفادة من سيرة قرأتها في كتاب، التصرف الأنسب في تعبيرك هو:",
+        "en": "When drawing on a biography you read in a book, the most appropriate action in your own writing is:"
+      }
+    },
+    {
+      "id": "G6A-Q100",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-WRITE-SPEAK"
+      ],
+      "stem": {
+        "ar": "أي النهايات أنسب لحديث شفهي قصير عن قدوة؟",
+        "en": "Which ending is most suitable for a short oral talk about a role model?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "التوقف فجأة في وسط حدث من غير خاتمة.",
+            "en": "Stopping suddenly in the middle of an event, with no ending."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحديث يحتاج خاتمة واضحة.",
+            "en": "The talk needs a clear ending."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "جملة تجمع الأثر أو الدرس، ثم شكر السامعين.",
+            "en": "A sentence that gathers the effect or the lesson, then thanks to the listeners."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الاعتذار لأن الموضوع بلا فائدة، من غير تلخيص.",
+            "en": "Apologizing because the topic has no benefit, with no brief close."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يضعف الختام ولا يلخص الفائدة.",
+            "en": "This weakens the close and does not sum up the benefit."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "قراءة قائمة أدوات المختبر.",
+            "en": "Reading a list of laboratory tools."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا خارج موضوع القدوة.",
+            "en": "This is outside the topic of the role model."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الخاتمة تلخص الفائدة وتُغلق الحديث بأدب.",
+            "en": "The ending sums up the benefit and closes the talk courteously."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الشكر جزء من أدب الحديث أمام الصف.",
+            "en": "Thanks are part of the courtesy of speaking in front of the class."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الأنسب أثر أو درس موجز ثم شكر السامعين.",
+        "en": "The most suitable ending is a brief effect or lesson, then thanks to the listeners."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي النهايات أنسب لحديث شفهي قصير عن قدوة؟",
+        "en": "Which ending is most suitable for a short oral talk about a role model?"
+      }
     }
   ]
 }

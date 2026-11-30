@@ -29,7 +29,7 @@
             "ar": "الرياضيات",
             "en": "Mathematics"
           },
-          "questionCount": 30
+          "questionCount": 100
         },
         {
           "id": "g6-science-t1",
@@ -39,7 +39,7 @@
             "ar": "العلوم",
             "en": "Science"
           },
-          "questionCount": 30
+          "questionCount": 100
         },
         {
           "id": "g6-arabic-t1",
@@ -49,7 +49,7 @@
             "ar": "لغتي",
             "en": "Arabic"
           },
-          "questionCount": 30
+          "questionCount": 100
         },
         {
           "id": "g6-english-t1",
@@ -59,7 +59,7 @@
             "ar": "الإنجليزية — Top Goal 3",
             "en": "English — Top Goal 3"
           },
-          "questionCount": 30
+          "questionCount": 100
         }
       ]
     },
@@ -90,7 +90,7 @@
             "ar": "الرياضيات",
             "en": "Mathematics"
           },
-          "questionCount": 30
+          "questionCount": 100
         },
         {
           "id": "g9-science-t1",
@@ -100,7 +100,7 @@
             "ar": "العلوم",
             "en": "Science"
           },
-          "questionCount": 30
+          "questionCount": 100
         },
         {
           "id": "g9-arabic-t1",
@@ -110,7 +110,7 @@
             "ar": "لغتي الخالدة",
             "en": "Arabic"
           },
-          "questionCount": 30
+          "questionCount": 100
         },
         {
           "id": "g9-english-t1",
@@ -120,7 +120,7 @@
             "ar": "الإنجليزية — Super Goal 3",
             "en": "English — Super Goal 3"
           },
-          "questionCount": 30
+          "questionCount": 100
         }
       ]
     }
