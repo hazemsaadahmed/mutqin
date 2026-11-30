@@ -47,6 +47,35 @@
       review: "مراجعة الإجابات",
       timeUp: "انتهى الوقت",
       emptySelect: "اختر إجابة أولًا",
+      leadTitle: "اعرض التقرير المفصّل لولي الأمر",
+      leadIntro: "ظهرت نتيجتك أعلاه. أكمل هذه البيانات القصيرة لفتح بطاقة فجوات المهارات، ومراجعة الإجابات، وملخص يمكن مشاركته عبر واتساب.",
+      leadName: "اسم ولي الأمر",
+      leadWhatsapp: "رقم واتساب",
+      leadWhatsappHint: "يبدأ عادة بـ 5، تسعة أرقام بعد مفتاح +966.",
+      leadGrade: "الصف",
+      leadCity: "المدينة",
+      leadCityOther: "المدينة (إن اخترت أخرى)",
+      leadEmail: "البريد الإلكتروني (اختياري)",
+      leadConsent: "أوافق على أن تتواصل معي مُتقِن عبر واتساب بشأن حزم الدراسة.",
+      leadPrivacy: "نستخدم هذه البيانات للتواصل حول نتيجة التشخيص وحزم التدريب. لا نبيع بياناتك، وتُحفظ في سجل خاص لدى مُتقِن.",
+      leadSubmit: "عرض التقرير المفصّل",
+      leadSending: "جارٍ الحفظ…",
+      leadErrName: "اكتب اسم ولي الأمر.",
+      leadErrPhone: "أدخل رقم واتساب سعودي صحيحًا (مثال: 5xxxxxxxx).",
+      leadErrGrade: "اختر الصف.",
+      leadErrCity: "اختر المدينة أو اكتب اسمها.",
+      leadErrConsent: "يلزم الموافقة على التواصل عبر واتساب للمتابعة.",
+      leadErrEmail: "صيغة البريد غير صحيحة.",
+      cityOther: "أخرى",
+      mute: "كتم الصوت",
+      unmute: "تشغيل الصوت",
+      xpLabel: "نقاط",
+      streakLabel: "سلسلة",
+      dayStreak: (n) => `${n} يوم`,
+      questionsLabel: (n) => `${n} أسئلة`,
+      celebrateTitle: "أحسنت!",
+      celebratePerfect: "إتقان تام",
+      celebrateGood: "تقدم ممتاز",
     },
     en: {
       brand: "Mutqin",
@@ -89,6 +118,35 @@
       review: "Review answers",
       timeUp: "Time is up",
       emptySelect: "Choose an answer first",
+      leadTitle: "Unlock the detailed parent report",
+      leadIntro: "Your score is above. Fill in this short form to open the skill-gap scorecard, the answer review, and a summary you can share on WhatsApp.",
+      leadName: "Parent's name",
+      leadWhatsapp: "WhatsApp number",
+      leadWhatsappHint: "Usually starts with 5 — nine digits after the +966 country code.",
+      leadGrade: "Grade",
+      leadCity: "City",
+      leadCityOther: "City name (if you chose Other)",
+      leadEmail: "Email (optional)",
+      leadConsent: "I agree Mutqin may contact me on WhatsApp about study packs.",
+      leadPrivacy: "We use this information to follow up on the diagnostic and study packs. We do not sell your data; it is kept in Mutqin's private record.",
+      leadSubmit: "Show the detailed report",
+      leadSending: "Saving…",
+      leadErrName: "Enter the parent's name.",
+      leadErrPhone: "Enter a valid Saudi WhatsApp number (for example 5xxxxxxxx).",
+      leadErrGrade: "Choose a grade.",
+      leadErrCity: "Choose a city, or type its name.",
+      leadErrConsent: "Consent to WhatsApp contact is required to continue.",
+      leadErrEmail: "That email address does not look valid.",
+      cityOther: "Other",
+      mute: "Mute sound",
+      unmute: "Sound on",
+      xpLabel: "XP",
+      streakLabel: "Streak",
+      dayStreak: (n) => (n === 1 ? "1 day" : `${n} days`),
+      questionsLabel: (n) => (n === 1 ? "1 question" : `${n} questions`),
+      celebrateTitle: "Well done!",
+      celebratePerfect: "Perfect mastery",
+      celebrateGood: "Great progress",
     },
   };
 
@@ -108,6 +166,14 @@
     remaining: null,
     timerId: null,
     startedAt: null,
+    leadUnlocked: false,
+    leadError: "",
+    leadSending: false,
+    leadResent: false,
+    leadCityOther: "",
+    lastView: null,
+    bonusXp: 0,
+    celebrate: false,
   };
 
   const app = document.getElementById("app");
@@ -187,6 +253,78 @@
     }
   }
 
+  function langToggle() {
+    return `<div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" data-lang="ar" aria-pressed="${state.lang === "ar"}">${t("langAr")}</button>
+      <button type="button" data-lang="en" aria-pressed="${state.lang === "en"}">${t("langEn")}</button>
+    </div>`;
+  }
+
+  function muteButton(onDark) {
+    const xp = window.MutqinExperience;
+    const muted = xp ? xp.isMuted() : false;
+    const cls = onDark ? "icon-btn icon-btn-on-dark" : "icon-btn";
+    const label = muted ? t("unmute") : t("mute");
+    const icon = muted
+      ? `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 10v4h3.5L14 18V6l-5.5 4H5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m16 10 5 5M21 10l-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`
+      : `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 10v4h3.5L14 18V6l-5.5 4H5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M17 9.5a4.5 4.5 0 0 1 0 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M19.2 7.5a7 7 0 0 1 0 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`;
+    return `<button class="${cls}" type="button" data-act="mute" aria-pressed="${muted}" aria-label="${label}" title="${label}">${icon}</button>`;
+  }
+
+  function statPills() {
+    const xp = window.MutqinExperience ? MutqinExperience.getXp() : 0;
+    const streak = window.MutqinExperience ? MutqinExperience.getStreak() : 0;
+    return `<div class="hero-stats">
+      <span class="stat-pill" title="${t("streakLabel")}">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3c3 4 1.6 6.6 1.6 9a4.4 4.4 0 1 1-8.8 0c0-3.6 2.6-6 7.2-9Z" fill="#14B8A6"/><path d="M10.4 16.2c.4 1.5 1.5 2.3 2.5 2.3" stroke="#FEF3C7" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span class="lbl">${t("streakLabel")}</span> ${t("dayStreak", streak)}
+      </span>
+      <span class="stat-pill" title="${t("xpLabel")}">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5 14.6 9l6 .6-4.5 4 1.3 5.9L12 16.8 6.6 19.5 7.9 13.6 3.4 9.6l6-.6L12 3.5Z" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2" stroke-linejoin="round"/></svg>
+        <span class="lbl">${t("xpLabel")}</span> ${xp}
+      </span>
+    </div>`;
+  }
+
+  function heroArt() {
+    return `<svg class="hero-art" viewBox="0 0 280 200" fill="none" aria-hidden="true">
+      <circle cx="200" cy="90" r="72" stroke="#14B8A6" stroke-opacity="0.35" stroke-width="2"/>
+      <circle cx="200" cy="90" r="48" stroke="#14B8A6" stroke-opacity="0.25" stroke-width="2"/>
+      <path d="M40 150c30-40 70-44 110-18" stroke="#1D4ED8" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="86" cy="108" r="5" fill="#14B8A6"/>
+      <circle cx="148" cy="126" r="4" fill="#FEF3C7"/>
+      <circle cx="230" cy="48" r="6" fill="#14B8A6" fill-opacity="0.7"/>
+    </svg>`;
+  }
+
+  function subjectIcon(subject) {
+    const icons = {
+      diagnostic: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="#fff" stroke-width="1.8"/><path d="m16 16 4 4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><circle cx="11" cy="11" r="2" fill="#fff"/></svg>`,
+      math: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19V6M5 19h14" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/><path d="M7 15c2.2-6 5.2-8 10-10" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><circle cx="15.2" cy="7.2" r="1.3" fill="#fff"/></svg>`,
+      science: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 3h6M10 3v5.2L5.8 18a3.2 3.2 0 0 0 2.8 4.6h6.8a3.2 3.2 0 0 0 2.8-4.6L14 8.2V3" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 14h7" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+      arabic: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19V6.5A2.5 2.5 0 0 1 7.5 4H19v12.5A2.5 2.5 0 0 1 16.5 19H5Z" stroke="#fff" stroke-width="1.8"/><path d="M9 9.5h6M9 13h4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+      english: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 7.5h9a3 3 0 0 1 3 3V16H8a3 3 0 0 1-3-3V7.5Z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 19h9a0 0 0 0 0 0 0v-6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><circle cx="9.5" cy="11.5" r="1" fill="#fff"/><circle cx="12.5" cy="11.5" r="1" fill="#fff"/></svg>`,
+    };
+    const key = icons[subject] ? subject : "diagnostic";
+    return `<span class="subject-icon ${key}">${icons[key]}</span>`;
+  }
+
+  function progressRing(pct, label, size, radius, track, fgClass) {
+    const s = size || 48;
+    const r = radius || 18;
+    const c = 2 * Math.PI * r;
+    const offset = c - (Math.max(0, Math.min(100, pct)) / 100) * c;
+    const mid = s / 2;
+    return `<div class="progress-ring" style="width:${s}px;height:${s}px">
+      <svg width="${s}" height="${s}" viewBox="0 0 ${s} ${s}" aria-hidden="true">
+        <circle cx="${mid}" cy="${mid}" r="${r}" fill="none" stroke="${track || "rgba(255,255,255,0.2)"}" stroke-width="${s > 80 ? 10 : 5}"/>
+        <circle class="${fgClass || "ring-fg"}" cx="${mid}" cy="${mid}" r="${r}" fill="none" stroke-width="${s > 80 ? 10 : 5}" stroke-linecap="round"
+          stroke-dasharray="${c}" stroke-dashoffset="${offset}" transform="rotate(-90 ${mid} ${mid})"/>
+      </svg>
+      <span class="ring-label">${label}</span>
+    </div>`;
+  }
+
   function svgMark() {
     return `<img class="mark" src="brand/mark.svg" width="36" height="36" alt="">`;
   }
@@ -195,14 +333,12 @@
     return `
       <header class="topbar">
         <button class="brand" type="button" data-act="home">${svgMark()}
-          <span><span class="brand-name">${t("brand")}</span><span class="brand-sub">${t("brandSub")}</span></span>
+          <span><span class="brand-name">${t("brand")}</span></span>
         </button>
+        ${extra || ""}
         <div class="top-actions">
-          ${extra}
-          <div class="lang-toggle" role="group" aria-label="Language">
-            <button type="button" data-lang="ar" aria-pressed="${state.lang === "ar"}">${t("langAr")}</button>
-            <button type="button" data-lang="en" aria-pressed="${state.lang === "en"}">${t("langEn")}</button>
-          </div>
+          ${muteButton(true)}
+          ${langToggle()}
         </div>
       </header>`;
   }
@@ -253,17 +389,24 @@
   }
 
   function startQuiz() {
+    if (window.MutqinTelemetry && state.view === "quiz") {
+      MutqinTelemetry.quizDropoff(state.index);
+    }
     state.view = "quiz";
     state.index = 0;
     state.answers = {};
     state.hintLevel = 0;
     state.showSolution = false;
     state.graded = false;
+    state.leadUnlocked = false;
+    state.leadError = "";
+    state.leadResent = false;
     state.startedAt = Date.now();
     const total = (state.bank.settings && state.bank.settings.timedDefaultSeconds) || 480;
     state.remaining = state.mode === "timed" ? total : null;
     if (state.mode === "timed") startTimer();
     else stopTimer();
+    if (window.MutqinTelemetry) MutqinTelemetry.quizStart(state.bank && state.bank.bankId);
     render();
   }
 
@@ -289,6 +432,18 @@
     rec.revealedSolution = state.showSolution;
     state.graded = true;
     if (state.mode === "practice") state.showSolution = true;
+    if (window.MutqinTelemetry) {
+      MutqinTelemetry.questionAnswered(state.index, q.id, rec.correct);
+    }
+    if (window.MutqinExperience) {
+      if (rec.correct) {
+        MutqinExperience.play("correct");
+        state.bonusXp = (state.bonusXp || 0) + 5;
+        MutqinExperience.addXp(5);
+      } else {
+        MutqinExperience.play("wrong");
+      }
+    }
     render();
   }
 
@@ -323,6 +478,20 @@
     });
     state.timedOut = fromTimer;
     state.view = "results";
+    const { got, total, percent } = score();
+    let bonus = got * 10;
+    if (percent >= 80) bonus += 25;
+    if (percent === 100) bonus += 25;
+    state.bonusXp = (state.bonusXp || 0) + bonus;
+    state.celebrate = percent >= 80;
+    if (window.MutqinExperience) {
+      MutqinExperience.addXp(bonus);
+      MutqinExperience.checkInStreak();
+      MutqinExperience.play("complete");
+    }
+    if (window.MutqinTelemetry) {
+      MutqinTelemetry.quizComplete(Math.max(0, questions().length - 1));
+    }
     render();
   }
 
@@ -416,6 +585,7 @@
     const res = await fetch(entry.file);
     if (!res.ok) throw new Error(res.status);
     state.bank = await res.json();
+    if (window.MutqinTelemetry) MutqinTelemetry.setBank(state.bank.bankId || entry.id);
     state.view = "home";
     state.index = 0;
     state.answers = {};
@@ -439,15 +609,20 @@
       .map((b) => {
         const on = b.id === state.selectedBankId;
         const free = b.free ? `<span class="free-badge">${t("freeBadge")}</span>` : "";
-        const count = b.questionCount ? `<span class="pick-count">${b.questionCount}</span>` : "";
-        return `<button type="button" class="pick subject-pick" data-bank="${b.id}" aria-pressed="${on}"><span>${bi(b.label)}${free}</span>${count}</button>`;
+        const count = b.questionCount || 0;
+        const featured = b.free || b.subject === "diagnostic" ? " is-featured" : "";
+        return `<button type="button" class="subject-card${featured}" data-bank="${b.id}" aria-pressed="${on}">
+          ${subjectIcon(b.subject)}
+          <span class="subject-copy"><strong>${bi(b.label)}</strong>${free}<span class="subject-meta">${t("questionsLabel", count)}</span></span>
+          <span class="pick-count">${count}</span>
+        </button>`;
       })
       .join("");
     const note = grade && grade.available === false && grade.note ? `<p class="picker-note">${bi(grade.note)}</p>` : "";
     return `
       <div class="picker">
         <p class="picker-label">${t("chooseGrade")}</p>
-        <div class="pick-row">${gradeBtns}</div>
+        <div class="pick-row grades">${gradeBtns}</div>
         <p class="picker-label">${t("chooseSubject")}</p>
         <div class="pick-row subjects">${bankBtns || note}</div>
         ${note && banks.length ? note : ""}
@@ -458,29 +633,40 @@
     const m = state.bank.meta;
     app.innerHTML = `
       <div class="app-shell">
-        ${topbar()}
-        <main class="main">
-          <section class="hero">
-            <p class="eyebrow">${t("brand")}</p>
-            <h1>${bi(m.title)}</h1>
-            <p class="lede">${bi(m.description || m.subtitle)}</p>
-            ${renderPicker()}
-            <div class="mode-grid">
-              <button class="mode" type="button" data-mode="practice" aria-pressed="${state.mode === "practice"}">
-                <strong>${t("practice")}</strong><span>${t("practiceHint")}</span>
-              </button>
-              <button class="mode" type="button" data-mode="timed" aria-pressed="${state.mode === "timed"}">
-                <strong>${t("timed")}</strong><span>${t("timedHint")}</span>
-              </button>
+        <header class="hero-header">
+          <div class="hero-top">
+            <button class="brand" type="button" data-act="home">${svgMark()}
+              <span><span class="brand-name">${t("brand")}</span><span class="brand-sub">${t("brandSub")}</span></span>
+            </button>
+            <div class="top-actions">
+              ${muteButton(true)}
+              ${langToggle()}
             </div>
-            <button class="primary-btn" type="button" data-act="start">${t("start")}</button>
-            <div class="meta-row">
-              <span class="chip">${bi(m.gradeLabel)}</span>
-              <span class="chip">${bi(m.subjectLabel)}</span>
-              <span class="chip year-chip" dir="ltr">${t("yearChip")}</span>
-              <span class="chip">${questions().length} ${state.lang === "ar" ? "أسئلة" : "questions"}</span>
-            </div>
-          </section>
+          </div>
+          ${statPills()}
+          <p class="hero-tagline">${t("brandSub")}</p>
+          ${heroArt()}
+        </header>
+        <main class="main is-home">
+          <p class="eyebrow">${t("brand")}</p>
+          <h1 class="screen-title">${bi(m.title)}</h1>
+          <p class="lede">${bi(m.description || m.subtitle)}</p>
+          ${renderPicker()}
+          <div class="mode-grid">
+            <button class="mode" type="button" data-mode="practice" aria-pressed="${state.mode === "practice"}">
+              <strong>${t("practice")}</strong><span>${t("practiceHint")}</span>
+            </button>
+            <button class="mode" type="button" data-mode="timed" aria-pressed="${state.mode === "timed"}">
+              <strong>${t("timed")}</strong><span>${t("timedHint")}</span>
+            </button>
+          </div>
+          <button class="primary-btn" type="button" data-act="start">${t("start")}</button>
+          <div class="meta-row">
+            <span class="chip">${bi(m.gradeLabel)}</span>
+            <span class="chip">${bi(m.subjectLabel)}</span>
+            <span class="chip year-chip" dir="ltr">${t("yearChip")}</span>
+            <span class="chip">${t("questionsLabel", questions().length)}</span>
+          </div>
         </main>
       </div>`;
   }
@@ -554,13 +740,13 @@
       ? `<button class="primary-btn" type="button" data-act="confirm">${t("confirm")}</button>`
       : `<button class="primary-btn" type="button" data-act="next">${last ? t("seeResults") : t("next")}</button>`;
 
+    const ring = progressRing(pct, `${i}/${n}`);
     app.innerHTML = `
       <div class="app-shell">
-        ${topbar(timerHtml)}
+        ${topbar(`<div class="quiz-top">${ring}${timerHtml}</div>`)}
         <main class="main">
           <div class="progress-wrap">
             <div class="progress-top"><span>${t("questionOf", i, n)}</span></div>
-            <div class="bar" aria-hidden="true"><i style="width:${pct}%"></i></div>
           </div>
           <article class="card q-card">
             ${outcome ? `<div class="outcome-tag">${bi(outcome.label)}</div>` : ""}
@@ -581,30 +767,261 @@
         </main>
       </div>`;
     renderMath(app);
-    const lastHint = app.querySelector(".hint-panel:last-of-type");
-    if (lastHint && state.mode === "practice") {
+    if (state.mode === "practice") {
       const footer = app.querySelector(".footer-actions");
       const fh = footer ? footer.getBoundingClientRect().height : 96;
-      const r = lastHint.getBoundingClientRect();
-      const need = r.bottom - (window.innerHeight - fh - 12);
-      if (need > 0) window.scrollBy({ top: need, left: 0, behavior: "instant" });
+      const limit = window.innerHeight - fh - 12;
+      const anchor = app.querySelector(".feedback") || app.querySelector(".solution-panel") || app.querySelector(".hint-panel:last-of-type");
+      const keep = app.querySelector(".option.wrong") || app.querySelector(".trap") || app.querySelector(".option.correct") || app.querySelector(".q-card");
+      if (anchor) {
+        const need = anchor.getBoundingClientRect().bottom - limit;
+        if (need > 0) {
+          let dy = need;
+          if (keep) {
+            const topbar = app.querySelector(".topbar");
+            const minTop = (topbar ? topbar.getBoundingClientRect().bottom : 56) + 8;
+            dy = Math.min(dy, Math.max(0, keep.getBoundingClientRect().top - minTop));
+          }
+          if (dy > 0) window.scrollBy({ top: dy, left: 0, behavior: "instant" });
+        }
+      }
     }
   }
 
+  const CITIES = [
+    { id: "riyadh", ar: "الرياض", en: "Riyadh" },
+    { id: "jeddah", ar: "جدة", en: "Jeddah" },
+    { id: "makkah", ar: "مكة المكرمة", en: "Makkah" },
+    { id: "madinah", ar: "المدينة المنورة", en: "Madinah" },
+    { id: "dammam", ar: "الدمام", en: "Dammam" },
+    { id: "khobar", ar: "الخبر", en: "Khobar" },
+    { id: "dhahran", ar: "الظهران", en: "Dhahran" },
+    { id: "ahsa", ar: "الأحساء", en: "Al-Ahsa" },
+    { id: "taif", ar: "الطائف", en: "Taif" },
+    { id: "abha", ar: "أبها", en: "Abha" },
+    { id: "khamis", ar: "خميس مشيط", en: "Khamis Mushait" },
+    { id: "tabuk", ar: "تبوك", en: "Tabuk" },
+    { id: "hail", ar: "حائل", en: "Hail" },
+    { id: "buraydah", ar: "بريدة", en: "Buraydah" },
+    { id: "unayzah", ar: "عنيزة", en: "Unayzah" },
+    { id: "najran", ar: "نجران", en: "Najran" },
+    { id: "jazan", ar: "جازان", en: "Jazan" },
+    { id: "yanbu", ar: "ينبع", en: "Yanbu" },
+    { id: "jubail", ar: "الجبيل", en: "Jubail" },
+    { id: "qatif", ar: "القطيف", en: "Qatif" },
+    { id: "sakaka", ar: "سكاكا", en: "Sakaka" },
+    { id: "arar", ar: "عرعر", en: "Arar" },
+    { id: "other", ar: "أخرى", en: "Other" },
+  ];
+
+  const GRADE_OPTIONS = [
+    { id: "3", ar: "الصف الثالث الابتدائي", en: "Grade 3" },
+    { id: "4", ar: "الصف الرابع الابتدائي", en: "Grade 4" },
+    { id: "5", ar: "الصف الخامس الابتدائي", en: "Grade 5" },
+    { id: "6", ar: "الصف السادس الابتدائي", en: "Grade 6" },
+    { id: "7", ar: "الصف الأول المتوسط", en: "Grade 7 (1st Intermediate)" },
+    { id: "8", ar: "الصف الثاني المتوسط", en: "Grade 8 (2nd Intermediate)" },
+    { id: "9", ar: "الصف الثالث المتوسط", en: "Grade 9 (3rd Intermediate)" },
+  ];
+
+  function isDiagnosticBank() {
+    const bank = state.bank || {};
+    const id = bank.bankId || "";
+    const subject = (bank.meta && bank.meta.subject) || "";
+    return subject === "diagnostic" || /diagnostic/i.test(id);
+  }
+
+  function normalizeWhatsapp(raw) {
+    const digits = String(raw || "").replace(/[^\d]/g, "");
+    let rest = digits;
+    if (rest.startsWith("00966")) rest = rest.slice(5);
+    else if (rest.startsWith("966")) rest = rest.slice(3);
+    if (rest.startsWith("0")) rest = rest.slice(1);
+    return rest;
+  }
+
+  function formatWhatsapp(rest) {
+    return "+966" + rest;
+  }
+
+  function validateLead(fields) {
+    if (!fields.parent_name || fields.parent_name.trim().length < 2) return t("leadErrName");
+    const phone = normalizeWhatsapp(fields.whatsapp_local);
+    if (!/^5\d{8}$/.test(phone)) return t("leadErrPhone");
+    if (!fields.grade) return t("leadErrGrade");
+    if (!fields.city) return t("leadErrCity");
+    if (fields.city_id === "other") {
+      if (!fields.city_other || !fields.city_other.trim()) return t("leadErrCity");
+    }
+    if (fields.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.email.trim())) return t("leadErrEmail");
+    if (!fields.consent) return t("leadErrConsent");
+    return "";
+  }
+
+  function cityLabel(id) {
+    const row = CITIES.find((c) => c.id === id);
+    return row ? (state.lang === "ar" ? row.ar : row.en) : id;
+  }
+
+  function leadSnapshot() {
+    const { got, total, percent } = score();
+    const gaps = scorecard();
+    const strong_ar = gaps.filter((g) => g.correct === g.total).map((g) => g.outcome.label.ar);
+    const strong_en = gaps.filter((g) => g.correct === g.total).map((g) => g.outcome.label.en);
+    const weak_ar = gaps.filter((g) => g.correct < g.total).map((g) => g.outcome.label.ar);
+    const weak_en = gaps.filter((g) => g.correct < g.total).map((g) => g.outcome.label.en);
+    return {
+      bank_id: (state.bank && state.bank.bankId) || "",
+      score: got,
+      total,
+      percent,
+      strong_skills_ar: strong_ar,
+      strong_skills_en: strong_en,
+      weak_skills_ar: weak_ar,
+      weak_skills_en: weak_en,
+      lang: state.lang,
+    };
+  }
+
+  function maybeResendSavedLead() {
+    if (!isDiagnosticBank() || state.leadResent || !window.MutqinTelemetry) return;
+    const saved = MutqinTelemetry.savedLead();
+    if (!saved) return;
+    state.leadResent = true;
+    state.leadUnlocked = true;
+    MutqinTelemetry.submitLead(Object.assign({}, saved, leadSnapshot(), { consent: true }));
+  }
+
+  function readLeadForm() {
+    const root = document.getElementById("lead-form");
+    if (!root) return null;
+    const val = (name) => {
+      const el = root.querySelector(`[name="${name}"]`);
+      if (!el) return "";
+      if (el.type === "checkbox") return el.checked;
+      return el.value;
+    };
+    return {
+      parent_name: val("parent_name"),
+      whatsapp_local: val("whatsapp_local"),
+      email: val("email"),
+      grade: val("grade"),
+      city: val("city"),
+      city_id: val("city"),
+      city_other: val("city_other"),
+      consent: !!val("consent"),
+    };
+  }
+
+  function submitLeadForm() {
+    const fields = readLeadForm();
+    if (!fields) return;
+    const err = validateLead(fields);
+    if (err) {
+      state.leadError = err;
+      state.leadCityOther = (fields.city_id === "other") ? fields.city_other : "";
+      render();
+      return;
+    }
+    const phone = formatWhatsapp(normalizeWhatsapp(fields.whatsapp_local));
+    const cityRow = CITIES.find((c) => c.id === fields.city_id);
+    const city = fields.city_id === "other" ? fields.city_other.trim() : (cityRow ? cityRow.ar : fields.city_id);
+    const payload = Object.assign(leadSnapshot(), {
+      parent_name: fields.parent_name.trim(),
+      whatsapp: phone,
+      email: (fields.email || "").trim(),
+      grade: fields.grade,
+      city,
+      consent: true,
+    });
+    state.leadSending = true;
+    state.leadError = "";
+    render();
+    if (window.MutqinTelemetry) MutqinTelemetry.submitLead(payload);
+    state.leadSending = false;
+    state.leadUnlocked = true;
+    state.leadResent = true;
+    render();
+    const report = document.getElementById("detailed-report");
+    if (report) report.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function escapeAttr(s) {
+    return String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+  }
+
+  function leadFormHtml() {
+    const saved = window.MutqinTelemetry ? MutqinTelemetry.savedLead() : null;
+    const defaultGrade = String(state.selectedGrade || 6);
+    const gradeOpts = GRADE_OPTIONS.map((g) => {
+      const label = state.lang === "ar" ? g.ar : g.en;
+      const sel = g.id === defaultGrade ? " selected" : "";
+      return `<option value="${g.id}"${sel}>${label}</option>`;
+    }).join("");
+    const cityOpts = [`<option value="">${t("leadCity")}</option>`]
+      .concat(CITIES.map((c) => `<option value="${c.id}">${state.lang === "ar" ? c.ar : c.en}</option>`))
+      .join("");
+    const otherOpen = state.leadCityOther ? "block" : "none";
+    const err = state.leadError ? `<p class="form-error" role="alert">${state.leadError}</p>` : "";
+    const nameVal = saved && saved.parent_name ? saved.parent_name : "";
+    const phoneVal = saved && saved.whatsapp ? normalizeWhatsapp(saved.whatsapp) : "";
+    const emailVal = saved && saved.email ? saved.email : "";
+    return `<form class="card lead-card" id="lead-form" novalidate>
+      <h3>${t("leadTitle")}</h3>
+      <p class="lede">${t("leadIntro")}</p>
+      ${err}
+      <label class="field">
+        <span>${t("leadName")}</span>
+        <input type="text" name="parent_name" autocomplete="name" value="${escapeAttr(nameVal)}">
+      </label>
+      <label class="field">
+        <span>${t("leadWhatsapp")}</span>
+        <div class="phone-row">
+          <span class="phone-prefix" dir="ltr">+966</span>
+          <input type="tel" name="whatsapp_local" inputmode="numeric" autocomplete="tel-national" placeholder="5xxxxxxxx" dir="ltr" value="${escapeAttr(phoneVal)}">
+        </div>
+        <small class="field-hint">${t("leadWhatsappHint")}</small>
+      </label>
+      <label class="field">
+        <span>${t("leadGrade")}</span>
+        <select name="grade">${gradeOpts}</select>
+      </label>
+      <label class="field">
+        <span>${t("leadCity")}</span>
+        <select name="city">${cityOpts}</select>
+      </label>
+      <label class="field city-other" style="display:${otherOpen}">
+        <span>${t("leadCityOther")}</span>
+        <input type="text" name="city_other" value="${escapeAttr(state.leadCityOther || "")}">
+      </label>
+      <label class="field">
+        <span>${t("leadEmail")}</span>
+        <input type="email" name="email" autocomplete="email" dir="ltr" value="${escapeAttr(emailVal)}">
+      </label>
+      <label class="consent">
+        <input type="checkbox" name="consent">
+        <span>${t("leadConsent")}</span>
+      </label>
+      <p class="privacy-note">${t("leadPrivacy")}</p>
+      <button class="primary-btn" type="submit"${state.leadSending ? " disabled" : ""}>${state.leadSending ? t("leadSending") : t("leadSubmit")}</button>
+    </form>`;
+  }
+
   function renderResults() {
+    maybeResendSavedLead();
     const { got, total, percent } = score();
     const gaps = scorecard();
     const summary = parentSummary();
-    const size = 118;
-    const r = 52;
-    const c = 2 * Math.PI * r;
-    const offset = c - (percent / 100) * c;
+    const diagnostic = isDiagnosticBank();
+    const unlocked = !diagnostic || state.leadUnlocked || !!(window.MutqinTelemetry && MutqinTelemetry.savedLead());
     const gapHtml = gaps
       .map((g) => {
         const mastered = g.correct === g.total;
+        const barPct = g.total ? Math.round((g.correct / g.total) * 100) : 0;
         return `<div class="gap ${mastered ? "mastered" : "practice"}">
           <div><strong>${bi(g.outcome.label)}</strong><div class="sub">${g.outcome.chapter ? bi(g.outcome.chapter) : ""}</div></div>
           <div>${g.correct}/${g.total}<div class="sub">${mastered ? t("mastered") : t("needsPractice")}</div></div>
+          <div class="gap-bar" style="--p:${barPct}%"><i></i></div>
         </div>`;
       })
       .join("");
@@ -633,24 +1050,30 @@
     const waText = encodeURIComponent(`مُتقِن / Mutqin\nرفيق التدريب الذكي والتشخيص التفاعلي للاختبارات\nYour smart practice companion and interactive exam diagnostic\n\n${summary.ar}\n\n${summary.en}`);
     const waHref = `https://wa.me/?text=${waText}`;
 
+    const kicker = percent === 100 ? t("celebratePerfect") : percent >= 80 ? t("celebrateGood") : t("celebrateTitle");
+    const ring = progressRing(percent, `${percent}%`, 132, 54, "rgba(255,255,255,0.2)");
     app.innerHTML = `
       <div class="app-shell">
-        ${topbar()}
-        <main class="main">
-          ${state.timedOut ? `<p class="feedback no">${t("timeUp")}</p>` : ""}
-          <section class="card score-hero">
-            <div class="ring-wrap">
-              <svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" role="img" aria-label="${t("percent", percent)}">
-                <circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="#E2E8F0" stroke-width="10"/>
-                <circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="#0F766E" stroke-width="10"
-                  stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${offset}"
-                  transform="rotate(-90 ${size / 2} ${size / 2})"/>
-                <text x="50%" y="54%" text-anchor="middle" font-size="22" font-weight="800" fill="#14221f" font-family="Cairo, sans-serif">${percent}%</text>
-              </svg>
+        <header class="results-hero">
+          <div class="hero-top">
+            <button class="brand" type="button" data-act="home">${svgMark()}
+              <span><span class="brand-name">${t("brand")}</span></span>
+            </button>
+            <div class="top-actions">
+              ${muteButton(true)}
+              ${langToggle()}
             </div>
-            <h2>${t("resultsTitle")}</h2>
-            <p class="muted">${t("ofPoints", got, total)}</p>
-          </section>
+          </div>
+          ${state.timedOut ? `<p class="feedback no">${t("timeUp")}</p>` : ""}
+          <span class="celebrate-kicker">${kicker}</span>
+          <div class="ring-wrap" role="img" aria-label="${t("percent", percent)}">${ring}</div>
+          <h2>${t("resultsTitle")}</h2>
+          <p class="muted">${t("ofPoints", got, total)}</p>
+        </header>
+        <main class="main">
+          ${diagnostic && !unlocked ? leadFormHtml() : ""}
+          ${unlocked ? `
+          <div id="detailed-report">
           <h3 class="screen-title" style="margin-top:22px">${t("scorecard")}</h3>
           <div class="gaps">${gapHtml}</div>
           <section class="parent-card">
@@ -666,9 +1089,29 @@
             <h3>${t("review")}</h3>
             ${reviewHtml}
           </div>
+          </div>` : `<div class="actions-row"><button class="ghost-btn" type="button" data-act="retry">${t("tryAgain")}</button></div>`}
         </main>
       </div>`;
     renderMath(app);
+  }
+
+  function afterPaint() {
+    const shell = app.querySelector(".app-shell") || app;
+    shell.classList.add("screen-enter");
+    const viewChanged = state.lastView !== state.view;
+    if (viewChanged) window.scrollTo(0, 0);
+    if (window.MutqinExperience) {
+      MutqinExperience.enterScreen(shell, viewChanged);
+      if (state.view === "results" && state.celebrate) {
+        MutqinExperience.confetti(app.querySelector(".results-hero") || shell);
+        state.celebrate = false;
+      }
+      if (state.bonusXp) {
+        MutqinExperience.toastXp(state.bonusXp);
+        state.bonusXp = 0;
+      }
+    }
+    state.lastView = state.view;
   }
 
   function render() {
@@ -680,6 +1123,7 @@
     if (state.view === "home") renderHome();
     else if (state.view === "quiz") renderQuiz();
     else renderResults();
+    afterPaint();
   }
 
   app.addEventListener("click", (e) => {
@@ -721,7 +1165,13 @@
     const act = e.target.closest("[data-act]");
     if (act) {
       const a = act.getAttribute("data-act");
-      if (a === "home") {
+      if (a === "mute") {
+        if (window.MutqinExperience) MutqinExperience.toggleMute();
+        render();
+      } else if (a === "home") {
+        if (window.MutqinTelemetry && state.view === "quiz") {
+          MutqinTelemetry.quizDropoff(state.index);
+        }
         stopTimer();
         state.view = "home";
         render();
@@ -744,6 +1194,7 @@
       if (state.mode === "practice" && state.graded) return;
       if (!state.answers[q.id]) state.answers[q.id] = {};
       state.answers[q.id].optionId = opt.getAttribute("data-option");
+      if (window.MutqinExperience) MutqinExperience.play("tap");
       render();
       return;
     }
@@ -751,7 +1202,23 @@
     if (hint) {
       const level = Number(hint.getAttribute("data-hint"));
       state.hintLevel = Math.max(state.hintLevel, level);
+      if (window.MutqinExperience) MutqinExperience.play("hint");
       render();
+    }
+  });
+
+  app.addEventListener("change", (e) => {
+    const city = e.target.closest('select[name="city"]');
+    if (city) {
+      const other = document.querySelector(".city-other");
+      if (other) other.style.display = city.value === "other" ? "block" : "none";
+    }
+  });
+
+  app.addEventListener("submit", (e) => {
+    if (e.target && e.target.id === "lead-form") {
+      e.preventDefault();
+      submitLeadForm();
     }
   });
 
