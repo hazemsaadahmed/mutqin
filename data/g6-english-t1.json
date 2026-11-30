@@ -1,0 +1,2622 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g6-english-t1",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "الإنجليزية للسادس — Top Goal 3 (وحدات ١–٤)",
+      "en": "Grade 6 English — Top Goal 3 (Units 1–4)"
+    },
+    "subtitle": {
+      "ar": "ثلاثون سؤالًا أصليًا للفصل الأول (افتراض وحدات ١–٤)",
+      "en": "Thirty original Term 1 questions (Units 1–4 assumed)"
+    },
+    "grade": 6,
+    "gradeLabel": {
+      "ar": "الصف السادس الابتدائي",
+      "en": "Grade 6"
+    },
+    "stage": "elementary",
+    "subject": "english",
+    "subjectLabel": {
+      "ar": "الإنجليزية",
+      "en": "English"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "تدريب على التحية، المبني للمجهول في المضارع، جمل where، الشرط الصفري والأول، a few/a little، المضارع التام مع since/for/just، الماضي المستمر مقابل البسيط، وجمل الصلة. حدّ الفصل (وحدات ١–٤) يحتاج تأكيد المعلم.",
+      "en": "Practice on greetings, present passive, where-clauses, zero and first conditionals, a few/a little, present perfect with since/for/just, past progressive versus simple past, and relative clauses. The Term 1 cut (Units 1–4) needs teacher confirmation."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 2700,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G6E-T1-WELCOME",
+      "label": {
+        "ar": "التحية والمعلومات الشخصية",
+        "en": "Greetings and personal information"
+      },
+      "chapter": {
+        "ar": "Welcome",
+        "en": "Welcome"
+      }
+    },
+    {
+      "id": "G6E-T1-PASSIVE",
+      "label": {
+        "ar": "المبني للمجهول في المضارع",
+        "en": "Present simple passive"
+      },
+      "chapter": {
+        "ar": "Unit 1: Living Things",
+        "en": "Unit 1: Living Things"
+      }
+    },
+    {
+      "id": "G6E-T1-WHERE",
+      "label": {
+        "ar": "جمل where",
+        "en": "Where-clauses"
+      },
+      "chapter": {
+        "ar": "Unit 1: Living Things",
+        "en": "Unit 1: Living Things"
+      }
+    },
+    {
+      "id": "G6E-T1-CONDITIONAL",
+      "label": {
+        "ar": "الشرط الصفري والشرط الأول",
+        "en": "Zero and first conditionals"
+      },
+      "chapter": {
+        "ar": "Unit 2: Lifestyles",
+        "en": "Unit 2: Lifestyles"
+      }
+    },
+    {
+      "id": "G6E-T1-QUANTITY",
+      "label": {
+        "ar": "a few و a little",
+        "en": "A few and a little"
+      },
+      "chapter": {
+        "ar": "Unit 2: Lifestyles",
+        "en": "Unit 2: Lifestyles"
+      }
+    },
+    {
+      "id": "G6E-T1-PRES-PERF",
+      "label": {
+        "ar": "المضارع التام: الأسئلة و since / for / just",
+        "en": "Present perfect: questions, since, for, just"
+      },
+      "chapter": {
+        "ar": "Unit 3: Interests",
+        "en": "Unit 3: Interests"
+      }
+    },
+    {
+      "id": "G6E-T1-PAST-PROG",
+      "label": {
+        "ar": "الماضي البسيط والماضي المستمر",
+        "en": "Simple past vs past progressive"
+      },
+      "chapter": {
+        "ar": "Unit 4: Professions",
+        "en": "Unit 4: Professions"
+      }
+    },
+    {
+      "id": "G6E-T1-RELATIVE",
+      "label": {
+        "ar": "جمل الصلة المحددة",
+        "en": "Restrictive relative clauses"
+      },
+      "chapter": {
+        "ar": "Unit 4: Professions",
+        "en": "Unit 4: Professions"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G6E-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6E-T1-WELCOME"
+      ],
+      "stem": {
+        "ar": "اختر الإكمال الصحيح: “______ your name?” — “My name is Reem.”",
+        "en": "Choose the correct completion: “______ your name?” — “My name is Reem.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "What is",
+            "en": "What is"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "Where are",
+            "en": "Where are"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "Where are تسأل عن المكان، لا عن الاسم.",
+            "en": "Where are asks about place, not about a name."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "How many",
+            "en": "How many"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "How many تسأل عن العدد.",
+            "en": "How many asks about number."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "Who am",
+            "en": "Who am"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "Who am لا تناسب السؤال عن اسم المخاطب. الصيغة الشائعة: What is your name?",
+            "en": "Who am does not fit a question about the listener’s name. The usual form is What is your name?"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "السؤال عن الاسم يستخدم what مع is في الصيغة الشائعة.",
+            "en": "The usual question about a name uses what with is."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الإجابة My name is… تناسب What is your name?",
+            "en": "The answer My name is… matches What is your name?"
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصيغة الصحيحة الشائعة: What is your name? Where للمكان، وHow many للعدد.",
+        "en": "The usual correct form is What is your name? Where is for place, and How many is for number."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6E-T1-WELCOME"
+      ],
+      "stem": {
+        "ar": "أحمد يعرّف بنفسه. أي الجمل أصح؟",
+        "en": "Ahmad is introducing himself. Which sentence is correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "I am from Riyadh, and I am twelve years old.",
+            "en": "I am from Riyadh, and I am twelve years old."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "I is from Riyadh, and I is twelve years old.",
+            "en": "I is from Riyadh, and I is twelve years old."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع الضمير I نستعمل am لا is.",
+            "en": "With the pronoun I we use am, not is."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "I are from Riyadh, and I are twelve.",
+            "en": "I are from Riyadh, and I are twelve."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "are تُستخدم مع you/we/they، لا مع I.",
+            "en": "Are is used with you/we/they, not with I."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "I am from Riyadh, and I has twelve years.",
+            "en": "I am from Riyadh, and I has twelve years."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "العمر يُعبَّر عنه بـ I am twelve years old، لا I has twelve years.",
+            "en": "Age is expressed as I am twelve years old, not I has twelve years."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فعل be مع I هو am.",
+            "en": "The verb be with I is am."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "للعمر: I am + رقم + years old.",
+            "en": "For age: I am + number + years old."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصحيح: I am from Riyadh, and I am twelve years old. لا تُستخدم is أو are مع I، ولا has للتعبير عن العمر بهذه الصورة.",
+        "en": "The correct sentence is I am from Riyadh, and I am twelve years old. Do not use is or are with I, and do not use has to express age in this way."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6E-T1-PASSIVE"
+      ],
+      "stem": {
+        "ar": "أكمل بالمبني للمجهول في المضارع: “Paper ______ from trees.”",
+        "en": "Complete with the present simple passive: “Paper ______ from trees.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "is made",
+            "en": "is made"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "are made",
+            "en": "are made"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "Paper اسم مفرد غير معدود هنا، فيحتاج is لا are.",
+            "en": "Paper is singular (uncountable) here, so it takes is, not are."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "is making",
+            "en": "is making"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "is making مبني للمعلوم في المضارع المستمر، لا مبني للمجهول.",
+            "en": "Is making is active present progressive, not passive."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "made",
+            "en": "made"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "made وحدها ماضٍ أو اسم مفعول من غير فعل مساعد. المبني للمجهول في المضارع: am/is/are + past participle.",
+            "en": "Made alone is a past form or a participle without an auxiliary. The present passive is am/is/are + past participle."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المبني للمجهول في المضارع: am/is/are + التصريف الثالث.",
+            "en": "Present simple passive: am/is/are + past participle."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الفاعل غير مذكور أو غير مهم؛ الاهتمام بالورق لا بمن صنعه.",
+            "en": "The doer is unmentioned or unimportant; the focus is on the paper, not on who made it."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Paper is made from trees. لأن paper مفرد، نستخدم is + made.",
+        "en": "Paper is made from trees. Because paper is singular, we use is + made."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-PASSIVE"
+      ],
+      "stem": {
+        "ar": "أي الجمل في المبني للمجهول في المضارع؟",
+        "en": "Which sentence is in the present simple passive?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "Olives are grown in many farms.",
+            "en": "Olives are grown in many farms."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "Farmers grow olives in many farms.",
+            "en": "Farmers grow olives in many farms."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه جملة مبنية للمعلوم: الفاعل farmers هو من يقوم بالفعل.",
+            "en": "This is active: the subject farmers performs the action."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "Farmers are growing olives now.",
+            "en": "Farmers are growing olives now."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه مضارع مستمر مبني للمعلوم.",
+            "en": "This is active present progressive."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "Farmers grew olives last year.",
+            "en": "Farmers grew olives last year."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ماضٍ بسيط مبني للمعلوم.",
+            "en": "This is active simple past."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ابحث عن am/is/are متبوعة بتصريف ثالث (grown, made, found…).",
+            "en": "Look for am/is/are followed by a past participle (grown, made, found…)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الفاعل في المبني للمجهول هو ما يقع عليه الفعل (olives).",
+            "en": "In the passive, the subject is what the action happens to (olives)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Olives are grown… مبني للمجهول في المضارع (are + grown). الجمل الأخرى مبنية للمعلوم.",
+        "en": "Olives are grown… is present simple passive (are + grown). The other sentences are active."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-PASSIVE"
+      ],
+      "stem": {
+        "ar": "حوّل إلى المبني للمجهول في المضارع: “People speak Arabic in many countries.”",
+        "en": "Change into the present simple passive: “People speak Arabic in many countries.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "Arabic is spoken in many countries.",
+            "en": "Arabic is spoken in many countries."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "Arabic are spoken in many countries.",
+            "en": "Arabic are spoken in many countries."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "Arabic مفرد، فيحتاج is لا are.",
+            "en": "Arabic is singular, so it takes is, not are."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "Arabic is speak in many countries.",
+            "en": "Arabic is speak in many countries."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد is نحتاج التصريف الثالث spoken لا speak.",
+            "en": "After is we need the past participle spoken, not speak."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "Arabic spoken is in many countries.",
+            "en": "Arabic spoken is in many countries."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ترتيب الجملة غير صحيح. الصيغة: Arabic is spoken…",
+            "en": "The word order is wrong. The form is Arabic is spoken…"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المفعول به في الجملة الأصلية يصبح المبتدأ في المبني للمجهول.",
+            "en": "The object of the active sentence becomes the subject of the passive."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "speak → spoken، وArabic مفرد فتستخدم is.",
+            "en": "Speak → spoken, and Arabic is singular, so use is."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Arabic (المفعول) + is + spoken + بقية الجملة. لا نحتاج إلى people في الصيغة المختصرة.",
+        "en": "Arabic (the object) + is + spoken + the rest of the sentence. People is not needed in this short passive."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-PASSIVE"
+      ],
+      "stem": {
+        "ar": "أكمل: “These dates ______ in Al-Ahsa.”",
+        "en": "Complete: “These dates ______ in Al-Ahsa.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "is grown",
+            "en": "is grown"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "These dates جمع، فيحتاج are لا is.",
+            "en": "These dates is plural, so it takes are, not is."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "are grown",
+            "en": "are grown"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "are grow",
+            "en": "are grow"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد are في المبني للمجهول نستخدم grown (التصريف الثالث).",
+            "en": "After are in the passive we use grown (the past participle)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "growing",
+            "en": "growing"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "growing لا تكوّن وحدها مبنيًا للمجهول في المضارع.",
+            "en": "Growing alone does not form a present simple passive."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انظر إلى these dates: أهي مفرد أم جمع؟",
+            "en": "Look at these dates: is the subject singular or plural?"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الجمع مع المبني للمجهول في المضارع يأخذ are + past participle.",
+            "en": "A plural subject in the present passive takes are + past participle."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "These dates are grown in Al-Ahsa. Dates جمع، لذلك are grown.",
+        "en": "These dates are grown in Al-Ahsa. Dates is plural, so we use are grown."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6E-T1-PASSIVE"
+      ],
+      "stem": {
+        "ar": "أي الخيارات يصحح الخطأ في: “The museum are visited by many families.”؟",
+        "en": "Which option corrects the error in: “The museum are visited by many families.”?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "The museum is visited by many families.",
+            "en": "The museum is visited by many families."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "The museum are visit by many families.",
+            "en": "The museum are visit by many families."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يبقى الخطأ في are مع المفرد، وvisit ليست تصريفًا ثالثًا.",
+            "en": "Are is still wrong with a singular subject, and visit is not a past participle."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "The museum is visit by many families.",
+            "en": "The museum is visit by many families."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد is نحتاج visited لا visit.",
+            "en": "After is we need visited, not visit."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "The museum were visited by many families every week now.",
+            "en": "The museum were visited by many families every week now."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "were للماضي، والجملة عن عادة في المضارع، والمبتدأ مفرد.",
+            "en": "Were is past, but the sentence is about a present habit, and the subject is singular."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "The museum مفرد، فيحتاج is.",
+            "en": "The museum is singular, so it needs is."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "التصريف الثالث من visit هو visited.",
+            "en": "The past participle of visit is visited."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التصحيح: The museum is visited by many families.",
+        "en": "The correction is: The museum is visited by many families."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q08",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6E-T1-WHERE"
+      ],
+      "stem": {
+        "ar": "أكمل: “A habitat is a place ______ an animal lives.”",
+        "en": "Complete: “A habitat is a place ______ an animal lives.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "where",
+            "en": "where"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "who",
+            "en": "who"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "who تُستخدم للأشخاص لا للأماكن.",
+            "en": "Who is used for people, not for places."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "when",
+            "en": "when"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "when تُستخدم للوقت.",
+            "en": "When is used for time."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "why",
+            "en": "why"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "why تُستخدم للسبب.",
+            "en": "Why is used for reason."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الجملة تصف مكانًا (a place).",
+            "en": "The sentence describes a place."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "للمكان نصل بـ where.",
+            "en": "For a place, we link with where."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "A habitat is a place where an animal lives. where تربط المكان بالجملة التي تصفه.",
+        "en": "A habitat is a place where an animal lives. Where links the place to the clause that describes it."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q09",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-WHERE"
+      ],
+      "stem": {
+        "ar": "أي الجمل تستخدم where استخدامًا صحيحًا؟",
+        "en": "Which sentence uses where correctly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "This is the park where we play football.",
+            "en": "This is the park where we play football."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "This is the player where scored the goal.",
+            "en": "This is the player where scored the goal."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "player شخص، فنستخدم who أو that لا where.",
+            "en": "A player is a person, so we use who or that, not where."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "This is the year where I learned to swim. (بقصد الزمن فقط)",
+            "en": "This is the year where I learned to swim. (meant as time only)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "للزمن نستخدم when: the year when I learned…",
+            "en": "For time we use when: the year when I learned…"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "This is the book where is interesting.",
+            "en": "This is the book where is interesting."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الكتاب ليس مكانًا هنا، والصياغة غير صحيحة. نقول a book that/which is interesting.",
+            "en": "The book is not a place here, and the wording is broken. We say a book that/which is interesting."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "where تعود إلى مكان.",
+            "en": "Where refers back to a place."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "park مكان مناسب لـ where.",
+            "en": "Park is a suitable place word for where."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجملة الصحيحة: This is the park where we play football. الأشخاص بـ who، والزمن بـ when، والأشياء بـ which/that.",
+        "en": "The correct sentence is This is the park where we play football. People take who, time takes when, and things take which/that."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q10",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-WHERE"
+      ],
+      "stem": {
+        "ar": "ادمج الجملتين: “This is the reef. Coral grows there.”",
+        "en": "Join the sentences: “This is the reef. Coral grows there.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "This is the reef where coral grows.",
+            "en": "This is the reef where coral grows."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "This is the reef who coral grows.",
+            "en": "This is the reef who coral grows."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "who للعاقل، والشعاب مكان/شيء.",
+            "en": "Who is for people; a reef is a place or thing."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "This is the reef where coral grows there.",
+            "en": "This is the reef where coral grows there."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "there تكرار لمعنى where، فلا تُذكر معها عادة.",
+            "en": "There repeats the meaning of where, so it is not usually kept with it."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "This is the reef grows where coral.",
+            "en": "This is the reef grows where coral."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ترتيب الكلمات غير صحيح.",
+            "en": "The word order is incorrect."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "هناك (there) تشير إلى مكان، فيمكن استبدالها بـ where.",
+            "en": "There points to a place, so it can be replaced by where."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الصيغة: المكان + where + جملة.",
+            "en": "The pattern is: place + where + clause."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "This is the reef where coral grows. لا نضع who، ولا نكرر there بعد where.",
+        "en": "This is the reef where coral grows. Do not use who, and do not repeat there after where."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q11",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6E-T1-CONDITIONAL"
+      ],
+      "stem": {
+        "ar": "الشرط الصفري (zero conditional) يُستخدم عادة للحقائق العامة. أي الجمل تمثّله؟",
+        "en": "The zero conditional is usually used for general facts. Which sentence is an example?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "If you heat ice, it melts.",
+            "en": "If you heat ice, it melts."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "If you heat ice, it will maybe built a house.",
+            "en": "If you heat ice, it will maybe built a house."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست حقيقة عامة، وفيها أخطاء فعلية.",
+            "en": "This is not a general fact, and the verb forms are wrong."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "If you heated ice tomorrow, it melted yesterday.",
+            "en": "If you heated ice tomorrow, it melted yesterday."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "خلط في الأزمنة لا يناسب الشرط الصفري.",
+            "en": "The tenses are mixed and do not fit the zero conditional."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "If you will heat ice, it melt.",
+            "en": "If you will heat ice, it melt."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "في الشرط الصفري (والأول أيضًا) لا نضع will في جملة if.",
+            "en": "In the zero (and first) conditional, we do not put will in the if-clause."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الشرط الصفري: If + مضارع، مضارع.",
+            "en": "Zero conditional: If + present, present."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يُستخدم لما يحدث دائمًا أو عادة.",
+            "en": "It is used for what always or usually happens."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "If you heat ice, it melts: مضارع في الشرط وفي الجواب، وهي حقيقة عامة.",
+        "en": "If you heat ice, it melts: present in both clauses, and it is a general fact."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q12",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6E-T1-CONDITIONAL"
+      ],
+      "stem": {
+        "ar": "أكمل الشرط الأول: “If it rains tomorrow, we ______ at home.”",
+        "en": "Complete the first conditional: “If it rains tomorrow, we ______ at home.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "will stay",
+            "en": "will stay"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "stays",
+            "en": "stays"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "stays لا تطابق we، والشرط الأول يحتاج will في الجواب عادة.",
+            "en": "Stays does not agree with we, and the first conditional usually needs will in the result clause."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "stayed",
+            "en": "stayed"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "stayed ماضٍ، والكلام عن الغد.",
+            "en": "Stayed is past, but the sentence is about tomorrow."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "are stay",
+            "en": "are stay"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صيغة غير صحيحة. بعد are يأتي اسم أو صفة أو -ing، لا الفعل المجرد stay.",
+            "en": "This form is broken. After are we use a noun, an adjective, or an -ing form, not the bare verb stay."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الشرط الأول: If + مضارع، will + فعل.",
+            "en": "First conditional: If + present, will + verb."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "Tomorrow يشير إلى نتيجة مستقبلية ممكنة.",
+            "en": "Tomorrow points to a possible future result."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "If it rains tomorrow, we will stay at home.",
+        "en": "If it rains tomorrow, we will stay at home."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q13",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-CONDITIONAL"
+      ],
+      "stem": {
+        "ar": "أي الجمل شرط أول صحيح؟",
+        "en": "Which sentence is a correct first conditional?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "If she studies, she will pass the quiz.",
+            "en": "If she studies, she will pass the quiz."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "If she will study, she passes the quiz.",
+            "en": "If she will study, she passes the quiz."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "will لا توضع في جملة if في الشرط الأول، والجواب يحتاج will لا passes وحدها بهذه النية المستقبلية.",
+            "en": "Will does not go in the if-clause of the first conditional, and the result usually takes will, not a plain present, for this future meaning."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "If she study, she will passes the quiz.",
+            "en": "If she study, she will passes the quiz."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع she نقول studies، وبعد will نستخدم pass لا passes.",
+            "en": "With she we say studies, and after will we use pass, not passes."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "If she studied tomorrow, she passing the quiz.",
+            "en": "If she studied tomorrow, she passing the quiz."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الأزمنة والصيغ غير مناسبة للشرط الأول.",
+            "en": "The tenses and forms do not fit the first conditional."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "If-clause: مضارع صحيح الاتفاق. الجواب: will + الفعل المجرد.",
+            "en": "If-clause: present tense with correct agreement. Result: will + base verb."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "she + studies / she will pass.",
+            "en": "She + studies / she will pass."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصحيح: If she studies, she will pass the quiz.",
+        "en": "The correct sentence is If she studies, she will pass the quiz."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q14",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-CONDITIONAL"
+      ],
+      "stem": {
+        "ar": "لماذا نختار الشرط الصفري في: “If plants do not get water, they die.”؟",
+        "en": "Why do we choose the zero conditional in: “If plants do not get water, they die.”?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لأنه يصف حقيقة عامة أو نتيجة معتادة، لا خطة لمرة واحدة في المستقبل",
+            "en": "Because it describes a general fact or usual result, not a one-time future plan"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لأنه يتحدث عن حدث انتهى في الماضي البعيد فقط",
+            "en": "Because it talks only about an event that finished in the distant past"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الأفعال هنا مضارع، وليست ماضيًا بعيدًا.",
+            "en": "The verbs here are present, not distant past."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لأن will يجب أن تظهر في جملة if",
+            "en": "Because will must appear in the if-clause"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "will لا تُستخدم في جملة if في الشرط الصفري أو الأول.",
+            "en": "Will is not used in the if-clause of the zero or first conditional."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لأن الجملة عن اسم شخص لا عن حقيقة",
+            "en": "Because the sentence is about a person’s name, not a fact"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الجملة عن النباتات والماء، وهي حقيقة عامة.",
+            "en": "The sentence is about plants and water, which is a general fact."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسأل: هل هذا يحدث عادة كلما تحقق الشرط؟",
+            "en": "Ask: does this happen usually whenever the condition is true?"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إذا كانت الإجابة نعم فالشرط الصفري أنسب من الأول.",
+            "en": "If the answer is yes, the zero conditional is more suitable than the first."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجملة حقيقة علمية عامة، لذلك If + present, present (zero conditional)، لا will.",
+        "en": "The sentence is a general scientific fact, so we use If + present, present (zero conditional), not will."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q15",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6E-T1-CONDITIONAL"
+      ],
+      "stem": {
+        "ar": "أكمل بأدق صيغة: “If he ______ well, he will win on Friday.”",
+        "en": "Complete with the most accurate form: “If he ______ well, he will win on Friday.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "play",
+            "en": "play"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع he في المضارع البسيط نضيف s: plays لا play.",
+            "en": "With he in the present simple we add s: plays, not play."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "plays",
+            "en": "plays"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "will play",
+            "en": "will play"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا نضع will في جملة if.",
+            "en": "Do not put will in the if-clause."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "playing",
+            "en": "playing"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "playing تحتاج فعلًا مساعدًا (is/are playing)، وليست صيغة الشرط هنا.",
+            "en": "Playing needs an auxiliary (is/are playing) and is not the form required here."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جملة if في الشرط الأول تأتي في المضارع البسيط.",
+            "en": "The if-clause of the first conditional is in the present simple."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مع المفرد الغائب نضيف s: he plays.",
+            "en": "With a third-person singular subject we add s: he plays."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "If he plays well, he will win on Friday. جملة if في المضارع البسيط (he plays)، وwill في الجواب فقط.",
+        "en": "If he plays well, he will win on Friday. The if-clause is present simple (he plays), and will appears only in the result."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q16",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-CONDITIONAL"
+      ],
+      "stem": {
+        "ar": "أي الخيارات يصحح: “If I will see Noura, I tell her.”؟",
+        "en": "Which option corrects: “If I will see Noura, I tell her.”?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "If I see Noura, I will tell her.",
+            "en": "If I see Noura, I will tell her."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "If I will see Noura, I will tell her.",
+            "en": "If I will see Noura, I will tell her."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ما زالت will في جملة if، وهذا غير قياسي في الشرط الأول.",
+            "en": "Will is still in the if-clause, which is not standard in the first conditional."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "If I saw Noura tomorrow, I telling her.",
+            "en": "If I saw Noura tomorrow, I telling her."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الصيغ لا تطابق الشرط الأول.",
+            "en": "The forms do not match the first conditional."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "If I see Noura, I tells her.",
+            "en": "If I see Noura, I tells her."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع I لا نقول tells، والجواب المستقبلي الأنسب will tell.",
+            "en": "We do not say tells with I, and the natural future result is will tell."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انقل will من جملة if إلى جملة الجواب.",
+            "en": "Move will out of the if-clause and into the result clause."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "If I see…, I will tell…",
+            "en": "If I see…, I will tell…"
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التصحيح القياسي: If I see Noura, I will tell her.",
+        "en": "The standard correction is If I see Noura, I will tell her."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q17",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6E-T1-QUANTITY"
+      ],
+      "stem": {
+        "ar": "أكمل: “There is ______ water in the bottle.” (مقدار صغير من اسم غير قابل للعد)",
+        "en": "Complete: “There is ______ water in the bottle.” (a small amount of an uncountable noun)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "a few",
+            "en": "a few"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "a few تُستخدم مع الجمع القابل للعد (a few dates)، لا مع water.",
+            "en": "A few is used with countable plural nouns (a few dates), not with water."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "a little",
+            "en": "a little"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "many",
+            "en": "many"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "many مع الجمع القابل للعد، والجملة تبدأ بـ There is لا There are.",
+            "en": "Many is used with countable plurals, and the sentence begins with There is, not There are."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "a few of bottles",
+            "en": "a few of bottles"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا لا يناسب water، والصياغة غير دقيقة.",
+            "en": "This does not fit water, and the wording is inaccurate."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "water غير قابل للعد.",
+            "en": "Water is uncountable."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مع غير القابل للعد نستخدم a little (وهناك is لا are).",
+            "en": "With uncountable nouns we use a little (and there is, not there are)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "There is a little water in the bottle. a few / many للجمع المعدود.",
+        "en": "There is a little water in the bottle. A few and many are for countable plurals."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q18",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6E-T1-QUANTITY"
+      ],
+      "stem": {
+        "ar": "أكمل: “We have ______ apples in the fridge.”",
+        "en": "Complete: “We have ______ apples in the fridge.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "a little",
+            "en": "a little"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "apples جمع قابل للعد، فنستخدم a few لا a little.",
+            "en": "Apples is a countable plural, so we use a few, not a little."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "a few",
+            "en": "a few"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "a little of apple",
+            "en": "a little of apple"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه الصيغة لا تطابق الجمع apples.",
+            "en": "This form does not match the plural apples."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "much",
+            "en": "much"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "much مع غير المعدود (much water)، لا مع apples.",
+            "en": "Much is used with uncountable nouns (much water), not with apples."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "apples اسم جمع يمكن عدّه.",
+            "en": "Apples is a plural countable noun."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مع المعدود في الجمع لمعنى «قليل» نستخدم a few.",
+            "en": "With countable plurals, a small number is a few."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "We have a few apples in the fridge.",
+        "en": "We have a few apples in the fridge."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q19",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-QUANTITY"
+      ],
+      "stem": {
+        "ar": "أي الجمل صحيحة؟",
+        "en": "Which sentence is correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "I need a little sugar and a few dates.",
+            "en": "I need a little sugar and a few dates."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "I need a few sugar and a little dates.",
+            "en": "I need a few sugar and a little dates."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست القاعدتان: sugar غير معدود (a little) وdates جمع معدود (a few).",
+            "en": "The rules are reversed: sugar is uncountable (a little) and dates is a countable plural (a few)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "I need a few sugar and a few sugar.",
+            "en": "I need a few sugar and a few sugar."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "sugar لا تأخذ a few.",
+            "en": "Sugar does not take a few."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "I need much dates and many sugar.",
+            "en": "I need much dates and many sugar."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "much مع غير المعدود وmany مع المعدود، وقد عُكستا هنا أيضًا.",
+            "en": "Much is for uncountable nouns and many is for countable nouns; they are reversed here too."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صنّف الاسم أولًا: أهو معدود أم لا؟",
+            "en": "First classify the noun: is it countable or not?"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "sugar → a little ؛ dates → a few.",
+            "en": "Sugar → a little; dates → a few."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصحيح: I need a little sugar and a few dates.",
+        "en": "The correct sentence is I need a little sugar and a few dates."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q20",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6E-T1-PRES-PERF"
+      ],
+      "stem": {
+        "ar": "أكمل سؤال المضارع التام: “______ you ever ______ a camel?”",
+        "en": "Complete the present perfect question: “______ you ever ______ a camel?”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "Have / ridden",
+            "en": "Have / ridden"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "Has / ridden",
+            "en": "Has / ridden"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع you نستخدم have لا has.",
+            "en": "With you we use have, not has."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "Do / ridden",
+            "en": "Do / ridden"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "Do لا تكوّن المضارع التام. المضارع التام: have/has + past participle.",
+            "en": "Do does not form the present perfect. The present perfect is have/has + past participle."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "Have / rode",
+            "en": "Have / rode"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "rode تصريف ثانٍ (ماضٍ). بعد have نحتاج ridden.",
+            "en": "Rode is the simple-past form. After have we need ridden."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تكوين السؤال: Have/Has + الفاعل + التصريف الثالث.",
+            "en": "Question form: Have/Has + subject + past participle."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "you → Have، وride → ridden.",
+            "en": "You → Have, and ride → ridden."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Have you ever ridden a camel?",
+        "en": "Have you ever ridden a camel?"
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q21",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-PRES-PERF"
+      ],
+      "stem": {
+        "ar": "اختر since أو for: “Salim has lived in Jeddah ______ 2019.”",
+        "en": "Choose since or for: “Salim has lived in Jeddah ______ 2019.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "since",
+            "en": "since"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "for",
+            "en": "for"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "for تسبق مدة (for six years)، و2019 نقطة بداية لا مدة.",
+            "en": "For comes before a duration (for six years); 2019 is a starting point, not a length of time."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "just 2019 for",
+            "en": "just 2019 for"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست صيغة صحيحة مع سنة البداية.",
+            "en": "This is not a correct form with a starting year."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ever",
+            "en": "ever"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ever تُستخدم غالبًا في الأسئلة (Have you ever…؟) وليست بديلاً عن since مع تاريخ.",
+            "en": "Ever is often used in questions (Have you ever…?) and is not a substitute for since with a date."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "since + نقطة بداية (تاريخ، يوم، ساعة).",
+            "en": "Since + a starting point (a date, a day, a time)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "for + مدة (ثلاث ساعات، أسبوعين، خمس سنوات).",
+            "en": "For + a duration (three hours, two weeks, five years)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "2019 نقطة بداية، لذلك since 2019. لو قيل six years لاخترنا for.",
+        "en": "2019 is a starting point, so we use since 2019. If the phrase were six years, we would choose for."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q22",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-PRES-PERF"
+      ],
+      "stem": {
+        "ar": "أكمل: “Noura has been at the library ______ two hours.”",
+        "en": "Complete: “Noura has been at the library ______ two hours.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "since",
+            "en": "since"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "two hours مدة، لا نقطة بداية. since تناسب since two o’clock مثلًا.",
+            "en": "Two hours is a duration, not a starting point. Since would fit since two o’clock, for example."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "for",
+            "en": "for"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "at",
+            "en": "at"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "at لا تربط المضارع التام بالمدة هنا.",
+            "en": "At does not link the present perfect to a duration here."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "on",
+            "en": "on"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "on تُستخدم مع الأيام والتواريخ، لا مع two hours في هذا السياق.",
+            "en": "On is used with days and dates, not with two hours in this context."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "two hours مقدار زمن (مدة).",
+            "en": "Two hours is a length of time (a duration)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المدة تناسب for.",
+            "en": "A duration takes for."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Noura has been at the library for two hours.",
+        "en": "Noura has been at the library for two hours."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q23",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-PRES-PERF"
+      ],
+      "stem": {
+        "ar": "معنى just في: “They have just arrived.” هو:",
+        "en": "In “They have just arrived,” the word just means:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "قبل وقت قصير / للتو",
+            "en": "A short time ago / a moment ago"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "منذ عشر سنوات بالضبط في هذه الجملة",
+            "en": "Exactly ten years ago in this sentence"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "just لا تعني عشر سنوات؛ للمدة الطويلة نستخدم for/since.",
+            "en": "Just does not mean ten years ago; long periods use for/since."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "في المستقبل البعيد",
+            "en": "In the distant future"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المضارع التام مع just يتحدث عن حدث قريب من الآن، لا عن المستقبل البعيد.",
+            "en": "The present perfect with just talks about an event close to now, not the distant future."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أن الحدث لم يحدث أبدًا",
+            "en": "That the event has never happened"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "معنى «لم يحدث أبدًا» يناسبه never، لا just.",
+            "en": "The meaning ‘never happened’ is expressed by never, not just."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "just شائع مع المضارع التام للأحداث القريبة جدًا.",
+            "en": "Just is common with the present perfect for very recent events."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مثال: She has just finished her homework.",
+            "en": "Example: She has just finished her homework."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Have just arrived تعني أنهم وصلوا للتو (قبل وقت قصير).",
+        "en": "Have just arrived means they arrived a very short time ago."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q24",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6E-T1-PRES-PERF"
+      ],
+      "stem": {
+        "ar": "أي الجمل أصح؟",
+        "en": "Which sentence is correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "Has she lived here since March?",
+            "en": "Has she lived here since March?"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "Have she lived here since March?",
+            "en": "Have she lived here since March?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع she / he / it نستخدم has لا have.",
+            "en": "With she / he / it we use has, not have."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "Has she lived here for March?",
+            "en": "Has she lived here for March?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "March نقطة بداية، فناسبها since لا for.",
+            "en": "March is a starting point, so it takes since, not for."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "Did she lived here since March?",
+            "en": "Did she lived here since March?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "Did تُستخدم مع الماضي البسيط والفعل يكون live لا lived بعد did، وsince يناسب المضارع التام.",
+            "en": "Did is used with the simple past, the verb after did is live (not lived), and since fits the present perfect."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "she تحتاج has، وMarch نقطة بداية تحتاج since.",
+            "en": "She needs has, and March as a starting point needs since."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صيغة السؤال: Has she + past participle…?",
+            "en": "Question form: Has she + past participle…?"
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصحيح: Has she lived here since March?",
+        "en": "The correct sentence is Has she lived here since March?"
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q25",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6E-T1-PAST-PROG"
+      ],
+      "stem": {
+        "ar": "أكمل: “I ______ my homework when the lights went out.”",
+        "en": "Complete: “I ______ my homework when the lights went out.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "was doing",
+            "en": "was doing"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "am doing",
+            "en": "am doing"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "am doing مضارع مستمر، والجملة عن الماضي (went).",
+            "en": "Am doing is present progressive, but the sentence is about the past (went)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "doing",
+            "en": "doing"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "doing تحتاج was/were في الماضي المستمر.",
+            "en": "Doing needs was/were for the past progressive."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "do",
+            "en": "do"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "do مضارع، ولا يصف حدثًا كان جاريًا عندما انقطع الضوء.",
+            "en": "Do is present, and it does not describe an action that was in progress when the lights went out."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حدث كان جاريًا (الماضي المستمر) قطعه حدث أقصر (الماضي البسيط).",
+            "en": "An action in progress (past progressive) was interrupted by a shorter action (simple past)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "I + was + doing.",
+            "en": "I + was + doing."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "I was doing my homework when the lights went out.",
+        "en": "I was doing my homework when the lights went out."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q26",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-PAST-PROG"
+      ],
+      "stem": {
+        "ar": "أي الجمل تصف حدثًا قطع حدثًا آخر في الماضي؟",
+        "en": "Which sentence describes one past event interrupting another?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "She was cooking when the phone rang.",
+            "en": "She was cooking when the phone rang."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "She cooks every Friday.",
+            "en": "She cooks every Friday."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه عادة في المضارع، لا حدثين في الماضي.",
+            "en": "This is a present habit, not two past events."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "She will cook tomorrow.",
+            "en": "She will cook tomorrow."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه جملة مستقبلية.",
+            "en": "This is a future sentence."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "She has just cooked.",
+            "en": "She has just cooked."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه مضارع تام لحدث قريب، لا صورة «كان يفعل حين وقع شيء».",
+            "en": "This is present perfect for a recent event, not the ‘was doing when something happened’ pattern."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ابحث عن was/were + -ing مع when + ماضٍ بسيط.",
+            "en": "Look for was/were + -ing with when + simple past."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الطبخ كان جاريًا، ورنين الهاتف قطعه.",
+            "en": "The cooking was in progress, and the phone ringing interrupted it."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "She was cooking when the phone rang هي الصورة المطلوبة.",
+        "en": "She was cooking when the phone rang is the required pattern."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q27",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-PAST-PROG"
+      ],
+      "stem": {
+        "ar": "أكمل: “While they ______ to school, they saw a rainbow.”",
+        "en": "Complete: “While they ______ to school, they saw a rainbow.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "was walking",
+            "en": "was walking"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "they تحتاج were لا was.",
+            "en": "They takes were, not was."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "were walking",
+            "en": "were walking"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "walk",
+            "en": "walk"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "walk مضارع، وwhile هنا لحدث كان مستمرًا في الماضي.",
+            "en": "Walk is present, but while here marks an action that was in progress in the past."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "are walking",
+            "en": "are walking"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "are walking مضارع، بينما saw ماضٍ.",
+            "en": "Are walking is present, but saw is past."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "they + were + -ing.",
+            "en": "They + were + -ing."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "while غالبًا مع الماضي المستمر، والحدث الأقصر saw في الماضي البسيط.",
+            "en": "While often goes with the past progressive, and the shorter event saw is simple past."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "While they were walking to school, they saw a rainbow.",
+        "en": "While they were walking to school, they saw a rainbow."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q28",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6E-T1-PAST-PROG"
+      ],
+      "stem": {
+        "ar": "أي الخيارات يصحح: “He were playing football when he fall.”؟",
+        "en": "Which option corrects: “He were playing football when he fall.”?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "He was playing football when he fell.",
+            "en": "He was playing football when he fell."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "He were playing football when he fell.",
+            "en": "He were playing football when he fell."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع he نستعمل was لا were.",
+            "en": "With he we use was, not were."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "He was play football when he fell.",
+            "en": "He was play football when he fell."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد was في الماضي المستمر نحتاج playing لا play.",
+            "en": "After was in the past progressive we need playing, not play."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "He was playing football when he falls.",
+            "en": "He was playing football when he falls."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "falls مضارع، والموقف في الماضي: fell.",
+            "en": "Falls is present, but the situation is past: fell."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "he + was + playing، والحدث القاطع في الماضي: fell.",
+            "en": "He + was + playing, and the interrupting event is past: fell."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "fall → fell في الماضي البسيط.",
+            "en": "Fall → fell in the simple past."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التصحيح: He was playing football when he fell.",
+        "en": "The correction is He was playing football when he fell."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q29",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-RELATIVE"
+      ],
+      "stem": {
+        "ar": "أكمل: “The doctor ______ helped my uncle is very kind.”",
+        "en": "Complete: “The doctor ______ helped my uncle is very kind.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "who",
+            "en": "who"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "which",
+            "en": "which"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "which تُستخدم للأشياء أو الحيوانات غالبا، والطبيب شخص.",
+            "en": "Which is used mainly for things or animals; a doctor is a person."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "where",
+            "en": "where"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "where للمكان.",
+            "en": "Where is for places."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "when",
+            "en": "when"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "when للوقت.",
+            "en": "When is for time."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جملة الصلة هنا تصف شخصًا (the doctor).",
+            "en": "The relative clause here describes a person (the doctor)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "للشخص نستخدم who أو that.",
+            "en": "For a person we use who or that."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "The doctor who helped my uncle is very kind.",
+        "en": "The doctor who helped my uncle is very kind."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6E-Q30",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-RELATIVE"
+      ],
+      "stem": {
+        "ar": "ادمج: “I have a camera. The camera takes clear photos.” باستخدام جملة صلة محددة.",
+        "en": "Join: “I have a camera. The camera takes clear photos.” using a restrictive relative clause."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "I have a camera which/that takes clear photos.",
+            "en": "I have a camera which/that takes clear photos."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "I have a camera who takes clear photos.",
+            "en": "I have a camera who takes clear photos."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "who للأشخاص، والكاميرا شيء.",
+            "en": "Who is for people, and a camera is a thing."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "I have a camera where takes clear photos.",
+            "en": "I have a camera where takes clear photos."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "where للمكان، والصياغة هنا ناقصة.",
+            "en": "Where is for places, and the wording here is incomplete."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "I have a camera takes which clear photos.",
+            "en": "I have a camera takes which clear photos."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ترتيب اسم الصلة والفعل غير صحيح.",
+            "en": "The word order of the relative pronoun and the verb is wrong."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الكاميرا شيء، فاسم الصلة which أو that.",
+            "en": "A camera is a thing, so the relative pronoun is which or that."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الصيغة: a camera which/that takes…",
+            "en": "The form is: a camera which/that takes…"
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "I have a camera which (أو that) takes clear photos. لا نستخدم who لجماد.",
+        "en": "I have a camera which (or that) takes clear photos. Do not use who for a thing."
+      },
+      "points": 1
+    }
+  ]
+}

@@ -1,0 +1,2666 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g9-science-t1",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "علوم الثالث المتوسط — الفصل الدراسي الأول",
+      "en": "Grade 9 Science — Term 1"
+    },
+    "subtitle": {
+      "ar": "ثلاثون سؤالًا أصليًا وفق خريطة منهج ١٤٤٨",
+      "en": "Thirty original questions mapped to the 1448 curriculum"
+    },
+    "grade": 9,
+    "gradeLabel": {
+      "ar": "الصف الثالث المتوسط",
+      "en": "Grade 9 (3rd Intermediate)"
+    },
+    "stage": "intermediate",
+    "subject": "science",
+    "subjectLabel": {
+      "ar": "العلوم",
+      "en": "Science"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "تدريب للفصل الأول: طبيعة العلم، الزلازل والبراكين والصفائح، أنشطة الخلية والانقسام، DNA والوراثة، وتركيب الذرة والجدول الدوري.",
+      "en": "Term 1 practice: the nature of science, earthquakes, volcanoes and plates, cell activities and division, DNA and heredity, and atomic structure and the periodic table."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 2700,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G9S-T1-METHODS",
+      "label": {
+        "ar": "الطرائق العلمية وممارسة العلم",
+        "en": "Scientific methods and doing science"
+      },
+      "chapter": {
+        "ar": "الفصل 1: طبيعة العلم",
+        "en": "Chapter 1: The nature of science"
+      }
+    },
+    {
+      "id": "G9S-T1-STS",
+      "label": {
+        "ar": "العلم والتقنية والمجتمع",
+        "en": "Science, technology, and society"
+      },
+      "chapter": {
+        "ar": "الفصل 1: طبيعة العلم",
+        "en": "Chapter 1: The nature of science"
+      }
+    },
+    {
+      "id": "G9S-T1-QUAKE-VOLCANO",
+      "label": {
+        "ar": "الزلازل والبراكين",
+        "en": "Earthquakes and volcanoes"
+      },
+      "chapter": {
+        "ar": "الفصل 2: تغيرات الأرض",
+        "en": "Chapter 2: Earth changes"
+      }
+    },
+    {
+      "id": "G9S-T1-PLATES",
+      "label": {
+        "ar": "الصفائح الأرضية",
+        "en": "Earth's plates"
+      },
+      "chapter": {
+        "ar": "الفصل 2: تغيرات الأرض",
+        "en": "Chapter 2: Earth changes"
+      }
+    },
+    {
+      "id": "G9S-T1-CELL-ACT",
+      "label": {
+        "ar": "أنشطة الخلية والنقل عبر الغشاء",
+        "en": "Cell activities and membrane transport"
+      },
+      "chapter": {
+        "ar": "الفصل 3: أنشطة الخلية وعملياتها",
+        "en": "Chapter 3: Cell activities and processes"
+      }
+    },
+    {
+      "id": "G9S-T1-MITOSIS",
+      "label": {
+        "ar": "انقسام الخلية والتكاثر",
+        "en": "Cell division and reproduction"
+      },
+      "chapter": {
+        "ar": "الفصل 3: أنشطة الخلية وعملياتها",
+        "en": "Chapter 3: Cell activities and processes"
+      }
+    },
+    {
+      "id": "G9S-T1-DNA",
+      "label": {
+        "ar": "الحمض النووي الوراثي",
+        "en": "DNA"
+      },
+      "chapter": {
+        "ar": "الفصل 4: الوراثة",
+        "en": "Chapter 4: Heredity"
+      }
+    },
+    {
+      "id": "G9S-T1-GENETICS",
+      "label": {
+        "ar": "أساسيات الوراثة",
+        "en": "Basics of genetics"
+      },
+      "chapter": {
+        "ar": "الفصل 4: الوراثة",
+        "en": "Chapter 4: Heredity"
+      }
+    },
+    {
+      "id": "G9S-T1-ATOM-MODEL",
+      "label": {
+        "ar": "نماذج الذرة",
+        "en": "Atomic models"
+      },
+      "chapter": {
+        "ar": "الفصل 5: تركيب الذرة",
+        "en": "Chapter 5: Atomic structure"
+      }
+    },
+    {
+      "id": "G9S-T1-ATOMIC-NUM",
+      "label": {
+        "ar": "النواة والعدد الذري",
+        "en": "The nucleus and atomic number"
+      },
+      "chapter": {
+        "ar": "الفصل 5: تركيب الذرة",
+        "en": "Chapter 5: Atomic structure"
+      }
+    },
+    {
+      "id": "G9S-T1-PERIODIC",
+      "label": {
+        "ar": "مقدمة الجدول الدوري",
+        "en": "Introduction to the periodic table"
+      },
+      "chapter": {
+        "ar": "الفصل 6: الجدول الدوري",
+        "en": "Chapter 6: The periodic table"
+      }
+    },
+    {
+      "id": "G9S-T1-ELEMENTS",
+      "label": {
+        "ar": "العناصر التمثيلية والانتقالية",
+        "en": "Representative and transition elements"
+      },
+      "chapter": {
+        "ar": "الفصل 6: الجدول الدوري",
+        "en": "Chapter 6: The periodic table"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G9S-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9S-T1-METHODS"
+      ],
+      "stem": {
+        "ar": "أي العبارات يصف فرضية علمية وصفًا أدق؟",
+        "en": "Which statement best describes a scientific hypothesis?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تفسير مؤقت قابل للاختبار بالتجربة أو الملاحظة",
+            "en": "A tentative explanation that can be tested by experiment or observation"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "قانون لا يمكن إعادة فحصه أبدًا",
+            "en": "A law that can never be re-examined"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حتى القوانين والنظريات تبقى قابلة للاختبار عند ظهور أدلة جديدة. الفرضية ليست قانونًا نهائيًا.",
+            "en": "Even laws and theories remain open to test when new evidence appears. A hypothesis is not a final law."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "رأي شخصي لا يحتاج إلى بيانات",
+            "en": "A personal opinion that needs no data"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفرضية تُختبر ببيانات، وليست مجرد رأي.",
+            "en": "A hypothesis is tested with data; it is not merely an opinion."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أداة مخبرية تُستخدم للقياس فقط",
+            "en": "A lab tool used only for measurement"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفرضية فكرة قابلة للاختبار، لا أداة قياس.",
+            "en": "A hypothesis is a testable idea, not a measuring tool."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الفرضية تُصاغ قبل جمع النتائج النهائية، وتكون قابلة للدعم أو الرفض.",
+            "en": "A hypothesis is written before the final results are in, and it can be supported or rejected."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اسأل: هل يمكن تصميم ملاحظة أو تجربة لاختبار العبارة؟",
+            "en": "Ask: can an observation or experiment be designed to test the statement?"
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الفرضية تفسير مؤقت لسؤال علمي، يجب أن تكون قابلة للاختبار. ليست قانونًا مغلقًا ولا رأيًا بلا دليل ولا أداة.",
+        "en": "A hypothesis is a tentative explanation of a scientific question and must be testable. It is not a closed law, an opinion without evidence, or a tool."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q02",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-METHODS"
+      ],
+      "stem": {
+        "ar": "في تجربة تدرس أثر درجة الحرارة في سرعة ذوبان مادة، تكون درجة الحرارة:",
+        "en": "In an experiment on how temperature affects the melting rate of a substance, temperature is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "المتغير المستقل الذي يغيّره الباحث عمدًا",
+            "en": "The independent variable that the investigator changes on purpose"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "المتغير التابع الذي يُقاس بوصفه نتيجة",
+            "en": "The dependent variable that is measured as the outcome"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التابع هنا هو سرعة الذوبان (ما يُقاس)، أما درجة الحرارة فهي ما يُغيَّر.",
+            "en": "The dependent variable here is the melting rate (what is measured); temperature is what is changed."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الاستنتاج الذي يُكتب قبل بدء التجربة",
+            "en": "The conclusion written before the experiment starts"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الاستنتاج يأتي بعد البيانات، ودرجة الحرارة عامل في التصميم لا استنتاج.",
+            "en": "The conclusion comes after the data; temperature is a design factor, not a conclusion."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "نظرية علمية مكتملة",
+            "en": "A complete scientific theory"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النظرية تفسير واسع مدعوم بأدلة كثيرة، وليست عاملًا في تجربة واحدة.",
+            "en": "A theory is a broad, well-supported explanation, not a factor in a single experiment."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المستقل: ما يغيّره الباحث. التابع: ما يقيسه.",
+            "en": "Independent: what the investigator changes. Dependent: what is measured."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هنا يغيّر الباحث درجة الحرارة ويقيس سرعة الذوبان.",
+            "en": "Here the investigator changes the temperature and measures the melting rate."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "درجة الحرارة هي المتغير المستقل. سرعة الذوبان متغير تابع، وتُضبط بقية العوامل (مثل كمية المادة ونوع الإناء) لتكون المقارنة عادلة.",
+        "en": "Temperature is the independent variable. The melting rate is the dependent variable, and other factors (such as the amount of substance and the type of container) are held constant so the comparison is fair."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-METHODS"
+      ],
+      "stem": {
+        "ar": "الفرق الأدق بين الفرضية والنظرية العلمية هو أن النظرية:",
+        "en": "The most accurate difference between a hypothesis and a scientific theory is that a theory:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تفسير أوسع مدعوم بأدلة متكررة من تجارب وملاحظات كثيرة",
+            "en": "A broader explanation supported by repeated evidence from many tests and observations"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مجرد تخمين أضعف من الفرضية دائمًا",
+            "en": "Always just a weaker guess than a hypothesis"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النظرية أقوى دعمًا من الفرضية الواحدة، لا أضعف.",
+            "en": "A theory is more strongly supported than a single hypothesis, not weaker."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لا ترتبط بأي أدلة تجريبية",
+            "en": "Is not linked to any experimental evidence"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النظرية تُبنى على أدلة وتتعدل إن ظهرت أدلة جديدة.",
+            "en": "A theory is built on evidence and can be revised if new evidence appears."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "جهاز يُشغَّل في المختبر فقط",
+            "en": "A device that is only operated in a laboratory"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النظرية مفهوم علمي، لا جهاز.",
+            "en": "A theory is a scientific idea, not a device."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الفرضية اختبار موضعي لفكرة. النظرية إطار تفسيري أوسع.",
+            "en": "A hypothesis is a local test of an idea. A theory is a broader explanatory framework."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "النظرية لا تعني «مجرد تخمين» في لغة العلم.",
+            "en": "In science, ‘theory’ does not mean ‘just a guess’."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "النظرية العلمية تفسير واسع مدعوم بأدلة متراكمة. الفرضية خطوة أضيق قابلة للاختبار، وقد تسهم أدلتها لاحقًا في بناء نظرية أو تعديلها.",
+        "en": "A scientific theory is a broad explanation supported by accumulated evidence. A hypothesis is a narrower, testable step, and its evidence may later help build or revise a theory."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q04",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9S-T1-STS"
+      ],
+      "stem": {
+        "ar": "أي الأمثلة يربط تقنية بأثر علمي أو مجتمعي بشكل أوضح؟",
+        "en": "Which example most clearly links a technology to a scientific or social effect?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "أجهزة رصد الزلازل تساعد على الإنذار المبكر وتقليل الأضرار",
+            "en": "Earthquake-monitoring instruments help with early warning and reducing harm"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الرصد الزلزالي لا علاقة له بحياة الناس أبدًا",
+            "en": "Seismic monitoring has no connection at all to people’s lives"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "للرصد أثر مباشر في السلامة والتخطيط العمراني.",
+            "en": "Monitoring has a direct effect on safety and on how cities are planned."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "التقنية تعني إيقاف العلم عن طرح أسئلة جديدة",
+            "en": "Technology means science must stop asking new questions"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التقنية والعلم يتفاعلان: أسئلة جديدة تظهر مع كل أداة.",
+            "en": "Technology and science interact: new tools raise new questions."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لا يمكن استعمال أي أداة علمية خارج المختبر",
+            "en": "No scientific tool can ever be used outside a laboratory"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كثير من التقنيات تُستخدم في الميدان والمجتمع، مثل أجهزة الرصد.",
+            "en": "Many technologies are used in the field and in society, such as monitoring instruments."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ابحث عن رابط واضح بين أداة أو تقنية ونتيجة على الناس أو على فهم الطبيعة.",
+            "en": "Look for a clear link between a tool or technology and an effect on people or on our understanding of nature."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الإنذار المبكر مثال على أثر مجتمعي للعلم التطبيقي.",
+            "en": "Early warning is an example of a social effect of applied science."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "أجهزة رصد الزلازل تقنية ناتجة عن فهم الموجات الزلزالية، وأثرها المجتمعي الإنذار والتخطيط لتقليل الضرر.",
+        "en": "Earthquake-monitoring instruments are a technology that comes from understanding seismic waves, and their social effect is warning and planning to reduce harm."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-STS"
+      ],
+      "stem": {
+        "ar": "أي العبارات عن العلاقة بين العلم والتقنية أدق؟",
+        "en": "Which statement about the relationship between science and technology is most accurate?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "العلم يقدّم فهمًا للطبيعة، والتقنية توظّف هذا الفهم في أدوات وحلول، وكلاهما يؤثر في المجتمع",
+            "en": "Science offers an understanding of nature, technology applies that understanding in tools and solutions, and both affect society"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "التقنية تلغي الحاجة إلى أي تفسير علمي",
+            "en": "Technology removes any need for a scientific explanation"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تصميم التقنية يعتمد على فهم علمي، ويطرح أسئلة جديدة.",
+            "en": "The design of technology depends on scientific understanding and raises new questions."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "العلم والمجتمع لا يتأثر أحدهما بالآخر",
+            "en": "Science and society have no effect on each other"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حاجات المجتمع توجّه أسئلة البحث، ونتائج العلم تغيّر الحياة اليومية.",
+            "en": "Society’s needs steer research questions, and scientific results change everyday life."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "كل اكتشاف علمي يُستخدم للضرر فقط",
+            "en": "Every scientific discovery is used only for harm"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الاستخدام مسؤولية مجتمعية؛ للعلم منافع ومخاطر معًا بحسب التوظيف.",
+            "en": "Use is a social responsibility; science can bring benefits or risks depending on how it is applied."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فكّر في دورة: سؤال علمي → فهم → أداة → أثر على الناس → أسئلة جديدة.",
+            "en": "Think of a cycle: a scientific question → understanding → a tool → an effect on people → new questions."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لا تُختزل العلاقة في إلغاء العلم أو في الضرر وحده.",
+            "en": "The relationship is not ‘technology replaces science’ or ‘science only causes harm’."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "العلم يفسّر، والتقنية تطبّق، والمجتمع يتأثر ويؤثر في توجهات البحث والاستخدام.",
+        "en": "Science explains, technology applies, and society is affected by — and also shapes — the directions of research and use."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q06",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9S-T1-QUAKE-VOLCANO"
+      ],
+      "stem": {
+        "ar": "المركز السطحي للزلزال هو:",
+        "en": "The epicenter of an earthquake is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "النقطة على سطح الأرض فوق البؤرة",
+            "en": "The point on Earth’s surface above the focus"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "أعماق النواة الخارجية فقط",
+            "en": "Only the depths of the outer core"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "البؤرة تكون في القشرة أو الستار العلوي عادة، والمركز السطحي فوقها على السطح.",
+            "en": "The focus is usually in the crust or upper mantle; the epicenter is the point on the surface above it."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "فوهة بركان هامد دائمًا",
+            "en": "Always the crater of an extinct volcano"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المركز السطحي مفهوم زلزالي، وليس بالضرورة فوهة بركان.",
+            "en": "The epicenter is a seismic idea; it is not necessarily a volcano’s crater."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "اتجاه الرياح فوق المحيط",
+            "en": "The wind direction over the ocean"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الرياح ليست تعريف المركز السطحي.",
+            "en": "Wind is not the definition of the epicenter."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "البؤرة موضع انطلاق الزلزال في باطن الأرض.",
+            "en": "The focus is the place in Earth’s interior where the earthquake starts."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المركز السطحي إسقاط تلك النقطة على السطح.",
+            "en": "The epicenter is the projection of that point onto the surface."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "البؤرة (التركيز) تحت السطح، والمركز السطحي النقطة التي تعلوها على سطح الأرض. غالبًا يكون أشد الإحساس قرب المركز السطحي.",
+        "en": "The focus is below the surface, and the epicenter is the point on Earth’s surface above it. Shaking is often strongest near the epicenter."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q07",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-QUAKE-VOLCANO"
+      ],
+      "stem": {
+        "ar": "لماذا تُستخدم عدة محطات رصد للموجات الزلزالية لتحديد موضع الزلزال؟",
+        "en": "Why are several seismic stations used to locate an earthquake?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لأن بيانات محطة واحدة لا تكفي لتحديد نقطة واحدة على سطح الأرض بدقة",
+            "en": "Because data from one station are not enough to pinpoint a single location on Earth’s surface"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لأن الزلزال لا يولد أي موجات يمكن قياسها",
+            "en": "Because an earthquake does not generate any measurable waves"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الزلزال يولد موجات زلزالية تسجّلها المحطات.",
+            "en": "An earthquake generates seismic waves that stations record."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لأن المحطات تقيس درجة الحرارة فقط",
+            "en": "Because the stations measure only temperature"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "محطات الرصد الزلزالي تسجّل اهتزازات الأرض (الموجات).",
+            "en": "Seismic stations record ground shaking (waves)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لأن الموجات لا تنتقل إلا في الهواء",
+            "en": "Because the waves travel only through air"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الموجات الزلزالية تنتقل في الأرض.",
+            "en": "Seismic waves travel through the Earth."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "محطة واحدة تعطي تقديرًا للمسافة عن البؤرة (دائرة من الممكنات).",
+            "en": "One station gives an estimate of the distance from the focus (a circle of possible locations)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تقاطع معلومات عدة محطات يضيّق الموقع إلى نقطة.",
+            "en": "The intersection of information from several stations narrows the location to a point."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "كل محطة تساعد على تقدير بُعد الزلزال. محطة واحدة تترك دائرة من المواقع الممكنة، أما عدة محطات فتحدد المركز السطحي بتقاطع تلك التقديرات.",
+        "en": "Each station helps estimate the earthquake’s distance. One station leaves a circle of possible locations; several stations fix the epicenter where those estimates intersect."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q08",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-QUAKE-VOLCANO"
+      ],
+      "stem": {
+        "ar": "أي الظروف يرتبط غالبًا بتكوّن بركان عند حدود صفائح؟",
+        "en": "Which condition is most often linked to a volcano forming at a plate boundary?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "صعود صهارة من مناطق ذوبان في الستار أو على حدود متقاربة أو متباعدة",
+            "en": "Rising magma from melting regions in the mantle, or at convergent or divergent boundaries"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "هدوء تام للصفائح دون أي حركة عبر الأزمنة الجيولوجية",
+            "en": "The plates remaining completely still through geologic time"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "البراكين النشطة ترتبط بحركة الصفائح وذوبان الصخور، لا بالثبات التام.",
+            "en": "Active volcanoes are linked to plate motion and rock melting, not to total stillness."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تجمّد الأنهار فقط على سطح القمر",
+            "en": "Rivers freezing only on the surface of the Moon"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا لا يفسّر براكين الأرض.",
+            "en": "That does not explain volcanoes on Earth."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "توقف الموجات الزلزالية عن الوجود",
+            "en": "Seismic waves ceasing to exist"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النشاط البركاني والزلزالي كثيرًا ما يترافقان عند الحدود النشطة.",
+            "en": "Volcanic and seismic activity often occur together at active boundaries."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "البركان يحتاج إلى صهارة تصل إلى السطح أو قربه.",
+            "en": "A volcano needs magma that reaches the surface or near it."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الذوبان شائع عند التباعد (صعود الستار) أو التقارب (غوص صفيحة).",
+            "en": "Melting is common at divergence (upwelling mantle) or convergence (a plate descending)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "معظم البراكين ترتبط بحدود صفائح يتوافر فيها ذوبان وصعود صهارة، خاصة المتباعدة والمتقاربة. الهدوء التام لا يفسّر نشاطًا بركانيًا.",
+        "en": "Most volcanoes are linked to plate boundaries where melting and rising magma occur, especially divergent and convergent boundaries. Complete stillness does not explain volcanic activity."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q09",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9S-T1-PLATES"
+      ],
+      "stem": {
+        "ar": "عند حدود متباعدة بين صفيحتين، الصفائح:",
+        "en": "At a divergent boundary between two plates, the plates:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تبتعد إحداهما عن الأخرى",
+            "en": "Move away from each other"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "تصطدم وتتقارب",
+            "en": "Collide and move toward each other"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التقارب هو حدود متقاربة لا متباعدة.",
+            "en": "Moving together is a convergent boundary, not a divergent one."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تنزلق أفقياً جنبًا إلى جنب فقط دون ابتعاد أو تقارب (حدود محوّلة)",
+            "en": "Slide horizontally past each other with no moving apart or together (a transform boundary)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الانزلاق الأفقي صفة الحدود المحوّلة.",
+            "en": "Horizontal sliding is the feature of a transform boundary."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تتوقف عن الحركة إلى الأبد",
+            "en": "Stop moving forever"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حركة الصفائح مستمرة على المقياس الجيولوجي.",
+            "en": "Plate motion continues on a geologic timescale."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "«متباعدة» تعني يزداد البعد بين الصفيحتين.",
+            "en": "‘Divergent’ means the distance between the plates increases."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مثال شائع: ظهور قشرة جديدة عند حيود وسط المحيط.",
+            "en": "A common example is new crust forming at a mid-ocean ridge."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الحدود المتباعدة: الصفائح تتباعد. المتقاربة تتقارب، والمحوّلة تنزلق جنبًا إلى جنب.",
+        "en": "At a divergent boundary the plates move apart. At a convergent boundary they move together, and at a transform boundary they slide past each other."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q10",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-PLATES"
+      ],
+      "stem": {
+        "ar": "أي أنواع الحدود يرتبط غالبًا بزلازل ضحلة قوية دون سلسلة براكين مستمرة على طول الحد، بسبب انزلاق أفقي؟",
+        "en": "Which type of boundary is most often linked to strong shallow earthquakes without a continuous volcanic chain along the boundary, because of horizontal sliding?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "حدود محوّلة (انزلاقية)",
+            "en": "A transform (sliding) boundary"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "حدود متباعدة في وسط محيط هادئ دائمًا بلا أي اهتزاز",
+            "en": "A divergent boundary in a mid-ocean that is always quiet, with no shaking at all"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التباعد قد يصاحبه نشاط بركاني وزلازل، وليس انزلاقًا أفقيًا صرفًا.",
+            "en": "Divergence may be accompanied by volcanism and earthquakes; it is not purely horizontal sliding."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "نواة الأرض الداخلية بوصفها حدًا بين صفائح",
+            "en": "Earth’s inner core described as a plate boundary"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النواة ليست حد صفيحة على السطح.",
+            "en": "The core is not a plate boundary at the surface."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "طبقة الأوزون",
+            "en": "The ozone layer"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الأوزون في الغلاف الجوي، لا في حدود الصفائح.",
+            "en": "Ozone is in the atmosphere, not at plate boundaries."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ثلاثة أنواع: تباعد، تقارب، تحوّل (انزلاق).",
+            "en": "Three types: diverge, converge, transform (slide)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الانزلاق الأفقي يولّد إجهادًا زلزاليًا، ولا يفتح مسارًا دائمًا لصعود صهارة على طول الحد نفسه كما في التباعد.",
+            "en": "Horizontal sliding builds seismic stress and does not open a persistent path for magma along the boundary the way divergence can."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الحدود المحوّلة تنزلق فيها الصفائح أفقياً، فتكثر الزلازل، ولا تتكون عادة سلسلة براكين مستمرة على طول الحد كما في كثير من حدود التباعد أو بعض حدود التقارب.",
+        "en": "At a transform boundary the plates slide horizontally, so earthquakes are common, and a continuous volcanic chain usually does not form along the boundary as it often does at many divergent or some convergent boundaries."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q11",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-PLATES"
+      ],
+      "stem": {
+        "ar": "عند حدود متقاربة قد يحدث:",
+        "en": "At a convergent boundary, what may happen is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "غوص صفيحة تحت أخرى أو تصادم قارتين وتكوّن جبال",
+            "en": "One plate descending beneath another, or two continents colliding and building mountains"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "تكوّن قشرة محيطية جديدة فقط كما في حيود التباعد",
+            "en": "Only the creation of new oceanic crust, as at a divergent ridge"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تكوّن قشرة جديدة شائع عند التباعد لا عند التقارب (حيث قد تُستهلك قشرة بالغوص).",
+            "en": "New crust commonly forms at divergence, not at convergence (where crust may be consumed by descent)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "توقف تام لحركة الستار",
+            "en": "The mantle coming to a complete stop"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حركة الستار تستمر وترتبط بحركة الصفائح.",
+            "en": "Mantle motion continues and is linked to plate motion."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "اختفاء الغلاف الجوي فورًا",
+            "en": "The atmosphere disappearing at once"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تقارب الصفائح لا يُزيل الغلاف الجوي.",
+            "en": "Plate convergence does not remove the atmosphere."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التقارب يعني اقتراب الصفيحتين.",
+            "en": "Convergence means the two plates move toward each other."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إذا غاصت محيطية تحت أخرى ظهرت خنادق وبراكين قوسية. وإذا تصادمت قارتان ارتفعت جبال.",
+            "en": "If oceanic lithosphere descends, trenches and arc volcanoes may form. If two continents collide, mountains may rise."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الحدود المتقاربة: غوص أو تصادم قاري وتكوّن جبال. تكوّن قشرة جديدة يميز التباعد أكثر مما يميز التقارب.",
+        "en": "At a convergent boundary, one plate may descend or two continents may collide and build mountains. The formation of new crust is more typical of divergence than of convergence."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q12",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9S-T1-CELL-ACT"
+      ],
+      "stem": {
+        "ar": "الوظيفة الرئيسة للميتوكوندريا في الخلية هي:",
+        "en": "The main job of the mitochondria in a cell is to:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "إطلاق طاقة قابلة للاستعمال من الغذاء (التنفس الخلوي)",
+            "en": "Release usable energy from food (cellular respiration)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "تخزين المادة الوراثية بدل النواة في الخلايا الحقيقية النواة",
+            "en": "Store the genetic material in place of the nucleus in eukaryotic cells"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المادة الوراثية الرئيسة في هذه الخلايا تكون في النواة (وللميتوكوندريا DNA خاص محدود).",
+            "en": "The main genetic material in these cells is in the nucleus (mitochondria have only a limited amount of their own DNA)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "صنع الغذاء بالضوء في الخلية الحيوانية",
+            "en": "Make food using light in an animal cell"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صنع الغذاء بالضوء يتم في البلاستيدات الخضراء في خلايا النبات لا في ميتوكوندريا الحيوان.",
+            "en": "Food-making with light happens in chloroplasts in plant cells, not in the mitochondria of an animal cell."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "منع أي نقل عبر الغشاء",
+            "en": "Block all transport across the membrane"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النقل عبر الغشاء وظيفة الغشاء البلازمي، لا إيقافه تمامًا.",
+            "en": "Transport across the membrane is the job of the cell membrane, not a total shutdown of transport."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الميتوكوندريا تُعرف بـ«محطات الطاقة» في كثير من الكتب المدرسية.",
+            "en": "Mitochondria are often called the cell’s ‘power stations’ in school books."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "التنفس الخلوي يفكك الغذاء ليطلق طاقة.",
+            "en": "Cellular respiration breaks down food to release energy."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الميتوكوندريا موقع رئيس للتنفس الخلوي الذي يطلق طاقة من الغذاء. النواة تحمل المادة الوراثية الرئيسة، والبناء الضوئي للبلاستيدة.",
+        "en": "Mitochondria are a main site of cellular respiration, which releases energy from food. The nucleus holds the main genetic material, and photosynthesis belongs to the chloroplast."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q13",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-CELL-ACT"
+      ],
+      "stem": {
+        "ar": "الانتشار عملية نقل:",
+        "en": "Diffusion is a transport process in which:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تنتقل الجسيمات من منطقة التركيز المرتفع إلى التركيز المنخفض",
+            "en": "Particles move from a region of higher concentration to a region of lower concentration"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "تنتقل الجسيمات دائمًا من التركيز المنخفض إلى المرتفع من غير طاقة",
+            "en": "Particles always move from lower to higher concentration with no energy involved"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا عكس اتجاه الانتشار التلقائي. النقل ضد التدرج يحتاج عادة إلى طاقة (نقل نشط).",
+            "en": "That is the opposite of spontaneous diffusion. Movement against the gradient usually needs energy (active transport)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "يتوقف الغشاء عن أن يكون منفذًا لأي شيء",
+            "en": "The membrane stops being permeable to anything"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الانتشار يحدث عبر غشاء شبه منفذ لجسيمات معينة أو في وسط مفتوح.",
+            "en": "Diffusion happens across a semipermeable membrane for certain particles, or in an open medium."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تُنقل الصخور فقط عبر الصفائح",
+            "en": "Only rocks are moved across plates"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الانتشار مفهوم في حركة الجسيمات في الأوساط، لا صفائح الأرض.",
+            "en": "Diffusion is about particle movement in media, not Earth’s plates."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الجسيمات تتحرك تلقائيًا مع تدرج التركيز في الانتشار.",
+            "en": "In diffusion, particles move spontaneously with the concentration gradient."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "من مرتفع إلى منخفض حتى يقترب التوزيع من التوازن.",
+            "en": "From higher to lower until the distribution approaches equilibrium."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الانتشار: حركة صافية من التركيز المرتفع إلى المنخفض. الاتجاه المعاكس ضد التدرج ليس انتشارًا بسيطًا.",
+        "en": "Diffusion is net movement from higher to lower concentration. The opposite direction, against the gradient, is not simple diffusion."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q14",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-CELL-ACT"
+      ],
+      "stem": {
+        "ar": "الأسموزية حالة خاصة من الانتشار تتعلق بـ:",
+        "en": "Osmosis is a special case of diffusion that involves:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "انتقال الماء عبر غشاء شبه منفذ",
+            "en": "The movement of water across a semipermeable membrane"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "انتقال الرمل عبر الصفائح فقط",
+            "en": "The movement of sand across plates only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الأسموزية عملية خلوية/غشائية للماء، لا لحركة الرمال التكتونية.",
+            "en": "Osmosis is a cellular/membrane process for water, not tectonic sand movement."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "إطلاق ضوء من النواة",
+            "en": "The nucleus emitting light"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النواة لا تُعرَّف بهذا في الأسموزية.",
+            "en": "The nucleus is not defined that way in osmosis."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مضاعفة عدد الكروموسومات في الأسموزية نفسها",
+            "en": "Doubling the chromosome number in osmosis itself"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مضاعفة الكروموسومات ترتبط بدورة الخلية والانقسام، لا بالأسموزية.",
+            "en": "Doubling chromosomes is linked to the cell cycle and division, not to osmosis."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الأسموزية تخص الماء (أو المذيب) عبر غشاء يمرر بعض المواد دون غيرها.",
+            "en": "Osmosis concerns water (or the solvent) across a membrane that lets some substances through and not others."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اتجاه الماء يكون نحو الجانب الأعلى تركيزًا للمذاب عادة.",
+            "en": "Water usually moves toward the side with the higher solute concentration."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الأسموزية انتشار الماء عبر غشاء شبه منفذ، من الجانب الأقل مذابًا إلى الأعلى مذابًا في الحالات الشائعة.",
+        "en": "Osmosis is the diffusion of water across a semipermeable membrane, typically from the side with lower solute concentration toward the side with higher solute concentration."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q15",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9S-T1-MITOSIS"
+      ],
+      "stem": {
+        "ar": "الانقسام المتساوي (الميتوزي) ينتج خلايا:",
+        "en": "Mitosis produces cells that:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تحافظ على العدد نفسه من الكروموسومات كالخلية الأم (للنمو والتعويض)",
+            "en": "Keep the same chromosome number as the parent cell (for growth and repair)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "تنصّف عدد الكروموسومات دائمًا لتكوين الأمشاج فقط",
+            "en": "Always halve the chromosome number only to make gametes"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تنصيف العدد للأمشاج صفة الانقسام الاختزالي (الميوزي).",
+            "en": "Halving the number for gametes is the role of meiosis."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تلغي النواة من الخلية الناتجة دائمًا",
+            "en": "Always eliminate the nucleus from the resulting cell"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الخلايا الناتجة في هذا السياق تحتفظ بنواة ومادة وراثية كاملة العدد.",
+            "en": "The resulting cells in this context keep a nucleus and a full set of genetic material."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تحوّل الخلية إلى ذرة",
+            "en": "Turn the cell into an atom"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الانقسام عملية حيوية، لا تحويلًا إلى ذرة.",
+            "en": "Division is a life process, not a conversion into an atom."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسأل: هل العدد الكروموسومي يبقى أم يُنصَّف؟",
+            "en": "Ask: does the chromosome number stay the same or is it halved?"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "النمو والتئام الجروح يحتاجان خلايا مماثلة في العدد.",
+            "en": "Growth and wound repair need cells with the same chromosome number."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الميتوز يحفظ عدد الكروموسومات ويُستخدم في النمو والتعويض. الميوز ينصّف العدد ويرتبط بتكوين الأمشاج.",
+        "en": "Mitosis keeps the chromosome number the same and is used in growth and repair. Meiosis halves the number and is linked to forming gametes."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q16",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-MITOSIS"
+      ],
+      "stem": {
+        "ar": "أي العبارات عن الانقسام الاختزالي (الميوزي) أدق؟",
+        "en": "Which statement about meiosis is most accurate?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "يُنتج خلايا جنسية (أمشاجًا) بنصف عدد كروموسومات الخلية الجسمية عادة",
+            "en": "It produces sex cells (gametes) with, typically, half the chromosome number of a body cell"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "يزيد عدد الكروموسومات إلى الضعف في كل مشيج",
+            "en": "It doubles the chromosome number in every gamete"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الميوز يقلل العدد إلى النصف، ثم يعود العدد كاملًا عند الإخصاب.",
+            "en": "Meiosis reduces the number by half; the full number is restored at fertilization."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لا يحدث إلا في الميتوكوندريا",
+            "en": "It occurs only inside mitochondria"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الميوز انقسام للنواة في خلايا تكاثرية، لا عملية ميتوكوندرية.",
+            "en": "Meiosis is nuclear division in reproductive cells, not a mitochondrial process."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "يمنع أي تكاثر في المخلوقات الحية",
+            "en": "It prevents all reproduction in living things"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الميوز جزء من التكاثر الجنسي لا منعه.",
+            "en": "Meiosis is part of sexual reproduction, not a block on it."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فكر في التقاء مشيجين: كل منهما يحمل نصف المجموعة.",
+            "en": "Think of two gametes meeting: each carries half the set."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إن لم يُنصَّف العدد لتضاعف في كل جيل.",
+            "en": "If the number were not halved, it would double every generation."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الميوز ينصّف عدد الكروموسومات لتكوين الأمشاج، فيحفظ العدد عبر الأجيال بعد الإخصاب.",
+        "en": "Meiosis halves the chromosome number to form gametes, so the number is preserved across generations after fertilization."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q17",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-MITOSIS"
+      ],
+      "stem": {
+        "ar": "إذا كانت خلية جسمية في مخلوق تحتوي \\( 16 \\) كروموسومًا، فكم كروموسومًا يُتوقع في مشيج ناتج عن انقسام اختزالي طبيعي؟",
+        "en": "If a body cell in an organism contains \\( 16 \\) chromosomes, how many chromosomes are expected in a gamete produced by normal meiosis?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 16 \\)",
+            "en": "\\( 16 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 16 \\) هو عدد الخلية الجسمية (وما يحفظه الميتوز)، لا المشيج بعد الميوز.",
+            "en": "\\( 16 \\) is the body-cell number (which mitosis keeps), not the gamete number after meiosis."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 32 \\)",
+            "en": "\\( 32 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ضعف العدد، وهو ما يحدث إن لم يُنصَّف قبل الإخصاب ثم أُضيف مجموعة كاملة.",
+            "en": "That is a doubling, which would happen if the number were not halved before fertilization and then a full set were added."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 0 \\)",
+            "en": "\\( 0 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المشيج يحمل مادة وراثية، لا صفر كروموسومات.",
+            "en": "A gamete carries genetic material, not zero chromosomes."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الميوز ينصّف العدد.",
+            "en": "Meiosis halves the number."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 16 \\div 2 = 8 \\).",
+            "en": "\\( 16 \\div 2 = 8 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المشيج الطبيعي يحمل نصف عدد كروموسومات الخلية الجسمية: \\( 8 \\). بعد الإخصاب يعود العدد إلى \\( 16 \\).",
+        "en": "A normal gamete carries half the chromosome number of a body cell: 8. After fertilization the number returns to 16."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q18",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9S-T1-DNA"
+      ],
+      "stem": {
+        "ar": "بحسب قاعدة ازدواج القواعد في DNA، الأدينين (A) يقابل:",
+        "en": "According to the base-pairing rule in DNA, adenine (A) pairs with:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الثايمين (T)",
+            "en": "Thymine (T)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الجوانين (G)",
+            "en": "Guanine (G)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الجوانين يقابل السايتوسين (C)، لا الأدينين.",
+            "en": "Guanine pairs with cytosine (C), not with adenine."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "السايتوسين (C)",
+            "en": "Cytosine (C)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السايتوسين يقابل الجوانين.",
+            "en": "Cytosine pairs with guanine."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أدينينًا آخر فقط في السلسلة المقابلة",
+            "en": "Only another adenine on the opposite strand"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا يزدوج الأدينين مع أدينين في القاعدة المعتادة لـ DNA.",
+            "en": "Adenine does not pair with adenine in the usual DNA pairing rule."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "زوجان ثابتان: A مع T، وG مع C.",
+            "en": "Two fixed pairs: A with T, and G with C."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عدد الروابط يختلف، لكن الاقتران complementary هو المطلوب هنا.",
+            "en": "The number of bonds differs, but complementary pairing is what is required here."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في DNA: الأدينين يقابل الثايمين، والجوانين يقابل السايتوسين.",
+        "en": "In DNA, adenine pairs with thymine, and guanine pairs with cytosine."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q19",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-DNA"
+      ],
+      "stem": {
+        "ar": "أي الأوصاف يناسب تركيب جزيء DNA المدرسي الشائع؟",
+        "en": "Which description fits the familiar school-level structure of a DNA molecule?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "سلسلتان ملتفتان (حلزون مزدوج) ترتبطان بقواعد متقابلة",
+            "en": "Two strands wound together (a double helix) joined by complementary bases"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "كرة مصمتة من حديد في السيتوبلازم فقط",
+            "en": "A solid iron ball found only in the cytoplasm"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "DNA مادة وراثية ذات تركيب حلزوني مزدوج، لا كرة حديدية.",
+            "en": "DNA is genetic material with a double-helix structure, not an iron ball."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "سلسلة واحدة من سكر فقط بلا قواعد",
+            "en": "A single chain of sugar only, with no bases"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السكر والفوسفات عمود، والقواعد تحمل الشفرة وتزدوج.",
+            "en": "Sugar and phosphate form the backbone; the bases carry the code and pair up."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "جدار خلوي في الخلية الحيوانية",
+            "en": "A cell wall in an animal cell"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الخلية الحيوانية ليس لها جدار خلوي، وDNA ليس جدارًا.",
+            "en": "An animal cell has no cell wall, and DNA is not a wall."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تذكر صورة الحلزون المزدوج.",
+            "en": "Recall the picture of the double helix."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "القواعد في الداخل تزدوج، والعمود من سكر وفوسفات.",
+            "en": "The bases pair on the inside; the backbone is sugar and phosphate."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "DNA حلزون مزدوج: سلسلتان ترتهما قواعد متقابلة (A-T وG-C).",
+        "en": "DNA is a double helix: two strands joined by complementary bases (A-T and G-C)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q20",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-DNA"
+      ],
+      "stem": {
+        "ar": "إذا كانت إحدى سلسلتي DNA تحتوي التتابع A-G-C-T، فإن التتابع المتقابل الأنسب هو:",
+        "en": "If one DNA strand has the sequence A-G-C-T, the most appropriate complementary sequence is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "T-C-G-A",
+            "en": "T-C-G-A"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "A-G-C-T",
+            "en": "A-G-C-T"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه إعادة للسلسلة نفسها لا التكميل. A تقابل T لا A.",
+            "en": "This repeats the same strand rather than complementing it. A pairs with T, not with A."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "U-C-G-A",
+            "en": "U-C-G-A"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اليوراسيل (U) يظهر في RNA لا في DNA (حيث الثايمين T).",
+            "en": "Uracil (U) appears in RNA, not in DNA (where thymine, T, is used)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "C-T-A-G",
+            "en": "C-T-A-G"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الترتيب لا يتبع أزواج A-T وG-C بالترتيب المعطى.",
+            "en": "The order does not follow A-T and G-C pairing in the given sequence."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قابل كل قاعدة بزوجها: A↔T وG↔C.",
+            "en": "Match each base to its partner: A↔T and G↔C."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "A→T، G→C، C→G، T→A.",
+            "en": "A→T, G→C, C→G, T→A."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "A-G-C-T يقابل T-C-G-A. لا يُستخدم U في DNA.",
+        "en": "A-G-C-T is complemented by T-C-G-A. U is not used in DNA."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q21",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9S-T1-GENETICS"
+      ],
+      "stem": {
+        "ar": "الصفة السائدة هي الصفة التي:",
+        "en": "A dominant trait is a trait that:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تظهر في الطراز الشكلي إذا وُجد أليلها ولو مرة واحدة في الزوج",
+            "en": "Appears in the phenotype if its allele is present even once in the pair"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لا تظهر إلا إذا اجتمع أليلاها المتنحيان معًا فقط وبلا استثناء لكل الصفات في الطبيعة",
+            "en": "Never appears except when two recessive alleles are together, with no exceptions for any trait in nature"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يقترب من تعريف المتنحي لا السائد، وصيغته مطلقة أكثر مما يلزم.",
+            "en": "That is closer to the definition of recessive, and it is worded more absolutely than needed."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تُكتسب بالتمرين اليومي فقط ولا تُورَّث",
+            "en": "Is gained only by daily practice and is never inherited"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الكلام هنا عن وراثة الأليلات، لا عن مهارة مكتسبة.",
+            "en": "This is about inheritance of alleles, not about a practiced skill."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تختفي دائمًا في وجود أي أليل آخر",
+            "en": "Always disappears in the presence of any other allele"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الذي يُحجب غالبًا في الإرث البسيط هو المتنحي لا السائد.",
+            "en": "In simple inheritance it is the recessive that is typically hidden, not the dominant."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "في التوارث البسيط: حرف كبير للأليل السائد.",
+            "en": "In simple inheritance: a capital letter for the dominant allele."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الطراز Aa يُظهر عادة صفة السائد.",
+            "en": "The genotype Aa usually shows the dominant trait."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في النموذج البسيط لمندل، الأليل السائد يظهر أثره في الشكل إذا وُجد مرة (AA أو Aa). المتنحي يظهر عندما يكون الزوج aa.",
+        "en": "In a simple Mendelian model, the dominant allele shows its effect in the appearance if it is present once (AA or Aa). The recessive trait appears when the pair is aa."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q22",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-GENETICS"
+      ],
+      "stem": {
+        "ar": "في تزاوج بين فردين كلاهما مختلط الطراز \\( Aa \\) (A سائد)، احتمال ظهور الطراز الشكلي السائد في النسل — وفق مربع بانيت البسيط — هو:",
+        "en": "In a cross of two heterozygous \\( Aa \\) individuals (A dominant), the probability of a dominant phenotype in the offspring — according to a simple Punnett square — is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 3/4 \\)",
+            "en": "\\( 3/4 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 1/4 \\)",
+            "en": "\\( 1/4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 1/4 \\) هو احتمال الطراز المتنحي aa (أو احتمال AA فقط)، لا مجموع ما يظهر بصفة سائدة.",
+            "en": "\\( 1/4 \\) is the probability of the recessive genotype aa (or of AA alone), not the total that shows the dominant trait."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 1/2 \\)",
+            "en": "\\( 1/2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 1/2 \\) هو احتمال Aa فقط، أما السائد الشكلي فيشمل AA وAa.",
+            "en": "\\( 1/2 \\) is the probability of Aa alone; the dominant phenotype includes both AA and Aa."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 0 \\)",
+            "en": "\\( 0 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النسل يمكن أن يرث A، فالصفة السائدة ليست معدومة.",
+            "en": "Offspring can inherit A, so the dominant trait is not absent."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مربع بانيت لتزاوج Aa × Aa يعطي: AA، Aa، Aa، aa.",
+            "en": "A Punnett square for Aa × Aa gives: AA, Aa, Aa, aa."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ثلاثة من أربعة طرز جينية تظهر بصفة سائدة.",
+            "en": "Three of the four genotypes show the dominant trait."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الناتج: \\( 1/4 \\,AA + 1/2 \\,Aa + 1/4 \\,aa \\). الطراز الشكلي السائد في AA وAa معًا = \\( 3/4 \\).",
+        "en": "The result is 1/4 AA + 1/2 Aa + 1/4 aa. The dominant phenotype, AA and Aa together, is 3/4."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q23",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-GENETICS"
+      ],
+      "stem": {
+        "ar": "الطراز الجيني المتنحي المتماثل في نظام أليلين (A سائد، a متنحٍ) يُكتب:",
+        "en": "The homozygous recessive genotype in a two-allele system (A dominant, a recessive) is written:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( aa \\)",
+            "en": "\\( aa \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( AA \\)",
+            "en": "\\( AA \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "AA متماثل سائد، ويُظهر الصفة السائدة.",
+            "en": "AA is homozygous dominant and shows the dominant trait."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( Aa \\)",
+            "en": "\\( Aa \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "Aa مختلط (غير متماثل)، ويُظهر عادة الصفة السائدة.",
+            "en": "Aa is heterozygous and usually shows the dominant trait."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( A \\) فقط من غير زوج",
+            "en": "\\( A \\) alone, with no pair"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الطراز الجيني لهذا النظام زوج من الأليلات.",
+            "en": "The genotype in this system is a pair of alleles."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "متماثل يعني الأليلان متشابهان.",
+            "en": "Homozygous means the two alleles are the same."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المتنحي لا يظهر في الشكل إلا إذا كان الزوج متنحيًا بالكامل.",
+            "en": "The recessive trait appears in the phenotype only if the pair is fully recessive."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المتنحي المتماثل هو aa. AA متماثل سائد، وAa غير متماثل.",
+        "en": "The homozygous recessive genotype is aa. AA is homozygous dominant, and Aa is heterozygous."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q24",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-ATOM-MODEL"
+      ],
+      "stem": {
+        "ar": "أي الترتيبات يوافق تطور نماذج الذرة ترتيبًا زمنيًا مبسّطًا صحيحًا؟",
+        "en": "Which order correctly matches a simplified historical sequence of atomic models?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ذرات صلبة غير قابلة للقسمة (دالتون) → نموذج يشبه الكعكة/الزبيب (طومسون) → نواة كثيفة وإلكترونات حولها (رذرفورد) → مستويات طاقة (بور)",
+            "en": "Indivisible solid atoms (Dalton) → a ‘plum-pudding’ style model (Thomson) → a dense nucleus with electrons around it (Rutherford) → energy levels (Bohr)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "بور ثم رذرفورد ثم دالتون فقط عكس كل التاريخ",
+            "en": "Bohr, then Rutherford, then Dalton only, reversing the whole history"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا عكس التسلسل التاريخي المبسط.",
+            "en": "This reverses the simplified historical sequence."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "رذرفورد قبل أي فكرة عن الذرة بقرون من دون تجارب",
+            "en": "Rutherford centuries before any idea of the atom and without experiments"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "نماذج رذرفورد وبور جاءت بعد تجارب على الإشعاع والجسيمات.",
+            "en": "The Rutherford and Bohr models came after experiments on radiation and particles."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لا يوجد أي نموذج للذرة في تاريخ العلم",
+            "en": "There has never been a model of the atom in the history of science"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النماذج تطورت عبر تجارب ونقاش علمي.",
+            "en": "Models developed through experiments and scientific debate."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ابدأ بفكرة الذرة غير القابلة للقسمة، ثم اكتشاف الإلكترون، ثم النواة، ثم المستويات.",
+            "en": "Start with indivisible atoms, then the discovery of the electron, then the nucleus, then energy levels."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تجربة رقائق الذهب دعمت وجود نواة صغيرة كثيفة.",
+            "en": "The gold-foil experiment supported a small, dense nucleus."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التسلسل المدرسي الشائع: دالتون ثم طومسون ثم رذرفورد ثم بور. كل نموذج عُدّل ببيانات جديدة.",
+        "en": "The familiar school sequence is Dalton, then Thomson, then Rutherford, then Bohr. Each model was revised with new data."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q25",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9S-T1-ATOM-MODEL"
+      ],
+      "stem": {
+        "ar": "في النموذج النووي للذرة، البروتونات والنيوترونات تقع أساسًا في:",
+        "en": "In the nuclear model of the atom, protons and neutrons are located mainly in the:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "النواة",
+            "en": "Nucleus"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "سحابة خارج النواة فقط كالإلكترونات",
+            "en": "A cloud outside the nucleus only, like the electrons"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الإلكترونات هي التي تكون خارج النواة. البروتونات والنيوترونات في النواة.",
+            "en": "It is the electrons that are outside the nucleus. Protons and neutrons are in the nucleus."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الغلاف الجوي للكوكب",
+            "en": "The planet’s atmosphere"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السؤال عن تركيب الذرة لا عن الغلاف الجوي.",
+            "en": "The question is about atomic structure, not the atmosphere."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "المركز السطحي للزلزال",
+            "en": "The epicenter of an earthquake"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المركز السطحي مفهوم زلزالي، لا موقع جسيمات الذرة.",
+            "en": "The epicenter is a seismic idea, not the location of atomic particles."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "النواة صغيرة كثيفة في مركز الذرة.",
+            "en": "The nucleus is small and dense at the centre of the atom."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الإلكترونات تحمل شحنة سالبة وتوجد خارج النواة.",
+            "en": "Electrons have a negative charge and are found outside the nucleus."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "البروتونات (موجبة) والنيوترونات (متعادلة) في النواة، والإلكترونات خارجها.",
+        "en": "Protons (positive) and neutrons (neutral) are in the nucleus, and electrons are outside it."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q26",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9S-T1-ATOMIC-NUM"
+      ],
+      "stem": {
+        "ar": "العدد الذري لعنصر يساوي:",
+        "en": "The atomic number of an element equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "عدد البروتونات في نواة الذرة",
+            "en": "The number of protons in the nucleus of the atom"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "عدد النيوترونات فقط",
+            "en": "The number of neutrons only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عدد النيوترونات ليس هو العدد الذري. العدد الكتلي = بروتونات + نيوترونات.",
+            "en": "The neutron number is not the atomic number. Mass number = protons + neutrons."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "عدد الإلكترونات في أيون موجب دائمًا فقط",
+            "en": "The number of electrons in a positive ion only, always"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "في الذرة المتعادلة عدد الإلكترونات يساوي العدد الذري، أما الأيون فيختلف. التعريف الأساس هو عدد البروتونات.",
+            "en": "In a neutral atom the number of electrons equals the atomic number, but an ion differs. The basic definition is the number of protons."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مجموع البروتونات والنيوترونات",
+            "en": "The sum of protons and neutrons"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو العدد الكتلي لا الذري.",
+            "en": "That is the mass number, not the atomic number."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "العدد الذري يحدّد هوية العنصر.",
+            "en": "The atomic number identifies the element."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لا يتغير عدد البروتونات بين نظائر العنصر نفسه.",
+            "en": "The number of protons does not change among isotopes of the same element."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "العدد الذري = عدد البروتونات. العدد الكتلي = بروتونات + نيوترونات.",
+        "en": "Atomic number = number of protons. Mass number = protons + neutrons."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q27",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-ATOMIC-NUM"
+      ],
+      "stem": {
+        "ar": "نظيران لعنصر واحد يتفقان في عدد البروتونات ويختلفان في:",
+        "en": "Two isotopes of the same element have the same number of protons and differ in:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "عدد النيوترونات (ومن ثم العدد الكتلي)",
+            "en": "The number of neutrons (and therefore the mass number)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "عدد البروتونات فقط مع بقاء النيوترونات حتمًا متساوية",
+            "en": "The number of protons only, with the neutron numbers necessarily equal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إن تغيّر عدد البروتونات تغيّر العنصر نفسه، فلا يعودان نظيرين لعنصر واحد.",
+            "en": "If the proton number changes, the element itself changes, so they are no longer isotopes of one element."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "نوع الشحنة الأساسية للبروتون",
+            "en": "The fundamental charge type of the proton"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "شحنة البروتون لا تتبدل بين النظائر.",
+            "en": "The proton’s charge does not change from one isotope to another."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تحويل النواة إلى إلكترون",
+            "en": "Turning the nucleus into an electron"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النظائر نوى لنفس العنصر تختلف في النيوترونات.",
+            "en": "Isotopes are nuclei of the same element that differ in neutrons."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "النظائر: العنصر نفسه (العدد الذري نفسه) وكتل مختلفة.",
+            "en": "Isotopes: the same element (same atomic number) and different masses."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الكتلة تختلف لأن عدد النيوترونات يختلف.",
+            "en": "The mass differs because the number of neutrons differs."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "النظائر تتفق في عدد البروتونات وتختلف في عدد النيوترونات، فيختلف العدد الكتلي.",
+        "en": "Isotopes have the same number of protons and different numbers of neutrons, so the mass number differs."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q28",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-ATOMIC-NUM"
+      ],
+      "stem": {
+        "ar": "ذرة عددها الذري \\( 6 \\) وعددها الكتلي \\( 14 \\). عدد النيوترونات فيها هو:",
+        "en": "An atom has atomic number \\( 6 \\) and mass number \\( 14 \\). The number of neutrons in it is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 6 \\)",
+            "en": "\\( 6 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 6 \\) هو عدد البروتونات (العدد الذري)، لا النيوترونات.",
+            "en": "\\( 6 \\) is the number of protons (the atomic number), not the neutrons."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 14 \\)",
+            "en": "\\( 14 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 14 \\) هو العدد الكتلي (بروتونات+نيوترونات).",
+            "en": "\\( 14 \\) is the mass number (protons + neutrons)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 20 \\)",
+            "en": "\\( 20 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج جمع \\( 6+14 \\) بدل الطرح.",
+            "en": "This adds \\( 6+14 \\) instead of subtracting."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عدد النيوترونات = العدد الكتلي − العدد الذري.",
+            "en": "Number of neutrons = mass number − atomic number."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "احسب \\( 14 - 6 \\).",
+            "en": "Compute \\( 14 - 6 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 14 - 6 = 8 \\) نيوترونات. (هذه ذرة نظير للكربون-14 مثلًا، دون الحاجة إلى حفظ الاسم.)",
+        "en": "14 − 6 = 8 neutrons. (This is an atom of an isotope such as carbon-14, without any need to memorise the name.)"
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q29",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9S-T1-PERIODIC"
+      ],
+      "stem": {
+        "ar": "في الجدول الدوري الحديث، الدورة تشير إلى:",
+        "en": "In the modern periodic table, a period refers to:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "صفًا أفقيًا يتزايد فيه العدد الذري من اليسار إلى اليمين عادة",
+            "en": "A horizontal row in which the atomic number typically increases from left to right"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "عمودًا رأسيًا للعناصر المتشابهة في عدد إلكترونات التكافؤ غالبًا (وهذا يُسمى مجموعة)",
+            "en": "A vertical column of elements that often share a valence-electron count (this is called a group)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "العمود الرأسي هو المجموعة لا الدورة.",
+            "en": "A vertical column is a group, not a period."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "نواة الذرة فقط خارج الجدول",
+            "en": "Only the atomic nucleus, outside the table"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الدورة تنظيم في الجدول لا النواة ذاتها.",
+            "en": "A period is an arrangement in the table, not the nucleus itself."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "نوعًا من الزلازل",
+            "en": "A type of earthquake"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السؤال عن تنظيم العناصر لا عن الزلازل.",
+            "en": "The question is about the arrangement of the elements, not about earthquakes."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الجدول: صفوف أفقية = دورات، وأعمدة = مجموعات.",
+            "en": "In the table: horizontal rows = periods, and columns = groups."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المجموعة تجمع عناصر متشابهة كيميائيًا في كثير من الحالات.",
+            "en": "A group collects elements that are often chemically similar."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الدورة صف أفقي. المجموعة عمود رأسي، وفيها غالبًا تشابه في خصائص التكافؤ.",
+        "en": "A period is a horizontal row. A group is a vertical column, and it often has similar valence properties."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9S-Q30",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-ELEMENTS"
+      ],
+      "stem": {
+        "ar": "أي التصنيفات أدق لعنصر في المجموعة 1 (مثل الصوديوم) مقابل عنصر انتقالي في وسط الجدول (مثل الحديد)؟",
+        "en": "Which classification is more accurate for a Group 1 element (such as sodium) versus a transition element in the middle of the table (such as iron)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الصوديوم عنصر تمثيلي (رئيسي) عالي النشاط الفلزي، والحديد عنصر انتقالي شائع في وسط الجدول",
+            "en": "Sodium is a reactive representative (main-group) metal, and iron is a typical transition element in the middle of the table"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "كلاهما غاز نبيل في المجموعة 18 حتمًا",
+            "en": "Both are definitely noble gases in Group 18"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الغازات النبيلة في المجموعة 18 (مثل النيون)، وليست الصوديوم أو الحديد.",
+            "en": "The noble gases are in Group 18 (for example neon), not sodium or iron."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الحديد لا فلز في المجموعة 17 كالهالوجينات",
+            "en": "Iron is a Group 17 nonmetal like the halogens"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحديد فلز انتقالي، والهالوجينات لا فلزات في المجموعة 17.",
+            "en": "Iron is a transition metal; the halogens are nonmetals in Group 17."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "العناصر التمثيلية توجد فقط في النواة الداخلية للأرض ولا تُدرج في الجدول",
+            "en": "Representative elements occur only in Earth’s inner core and are not listed in the table"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "العناصر التمثيلية (الرئيسة) ظاهرة في الجدول في المجموعات 1–2 و13–18.",
+            "en": "The representative (main-group) elements are visible in the table in Groups 1–2 and 13–18."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "العناصر التمثيلية (الرئيسة) في جانبي الجدول. الانتقالية في الكتلة الوسطى.",
+            "en": "Representative (main-group) elements sit at the sides of the table. Transition elements occupy the middle block."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المجموعة 1 فلزات قلوية نشيطة. الحديد مثال شائع لفلز انتقالي.",
+            "en": "Group 1 contains reactive alkali metals. Iron is a familiar transition metal."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصوديوم تمثيلي من المجموعة 1. الحديد انتقالي في وسط الجدول. ليسا غازين نبيلين ولا هالوجينات.",
+        "en": "Sodium is a representative Group 1 element. Iron is a transition element in the middle of the table. They are neither noble gases nor halogens."
+      },
+      "points": 1
+    }
+  ]
+}

@@ -1,0 +1,2721 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g9-math-t1",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "رياضيات الثالث المتوسط — الفصل الدراسي الأول",
+      "en": "Grade 9 Mathematics — Term 1"
+    },
+    "subtitle": {
+      "ar": "ثلاثون سؤالًا أصليًا وفق خريطة منهج ١٤٤٨",
+      "en": "Thirty original questions mapped to the 1448 curriculum"
+    },
+    "grade": 9,
+    "gradeLabel": {
+      "ar": "الصف الثالث المتوسط",
+      "en": "Grade 9 (3rd Intermediate)"
+    },
+    "stage": "intermediate",
+    "subject": "math",
+    "subjectLabel": {
+      "ar": "الرياضيات",
+      "en": "Mathematics"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "تدريب للفصل الأول: المعادلات الخطية، العلاقات والميل والمتتاليات، صور الدالة الخطية، المتباينات، وأنظمة المعادلات.",
+      "en": "Term 1 practice: linear equations, relations, slope and sequences, forms of a linear function, inequalities, and systems of equations."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 2700,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G9M-T1-ONE-STEP",
+      "label": {
+        "ar": "حل المعادلات بخطوة واحدة",
+        "en": "Solve one-step equations"
+      },
+      "chapter": {
+        "ar": "الفصل 1: المعادلات الخطية",
+        "en": "Chapter 1: Linear equations"
+      }
+    },
+    {
+      "id": "G9M-T1-MULTI-STEP",
+      "label": {
+        "ar": "حل المعادلات متعددة الخطوات",
+        "en": "Solve multi-step equations"
+      },
+      "chapter": {
+        "ar": "الفصل 1: المعادلات الخطية",
+        "en": "Chapter 1: Linear equations"
+      }
+    },
+    {
+      "id": "G9M-T1-BOTH-SIDES",
+      "label": {
+        "ar": "متغيرات في الطرفين",
+        "en": "Variables on both sides"
+      },
+      "chapter": {
+        "ar": "الفصل 1: المعادلات الخطية",
+        "en": "Chapter 1: Linear equations"
+      }
+    },
+    {
+      "id": "G9M-T1-ABS-EQ",
+      "label": {
+        "ar": "معادلات القيمة المطلقة",
+        "en": "Absolute-value equations"
+      },
+      "chapter": {
+        "ar": "الفصل 1: المعادلات الخطية",
+        "en": "Chapter 1: Linear equations"
+      }
+    },
+    {
+      "id": "G9M-T1-RELATIONS",
+      "label": {
+        "ar": "التمثيل البياني للعلاقات والدوال",
+        "en": "Graphs of relations and functions"
+      },
+      "chapter": {
+        "ar": "الفصل 2: العلاقات والدوال الخطية",
+        "en": "Chapter 2: Relations and linear functions"
+      }
+    },
+    {
+      "id": "G9M-T1-SLOPE",
+      "label": {
+        "ar": "الميل ومعدل التغير",
+        "en": "Slope and rate of change"
+      },
+      "chapter": {
+        "ar": "الفصل 2: العلاقات والدوال الخطية",
+        "en": "Chapter 2: Relations and linear functions"
+      }
+    },
+    {
+      "id": "G9M-T1-ARITH-SEQ",
+      "label": {
+        "ar": "المتتاليات الحسابية دوال خطية",
+        "en": "Arithmetic sequences as linear functions"
+      },
+      "chapter": {
+        "ar": "الفصل 2: العلاقات والدوال الخطية",
+        "en": "Chapter 2: Relations and linear functions"
+      }
+    },
+    {
+      "id": "G9M-T1-SLOPE-INT",
+      "label": {
+        "ar": "صورة الميل والمقطع",
+        "en": "Slope-intercept form"
+      },
+      "chapter": {
+        "ar": "الفصل 3: الدوال الخطية",
+        "en": "Chapter 3: Linear functions"
+      }
+    },
+    {
+      "id": "G9M-T1-POINT-SLOPE",
+      "label": {
+        "ar": "صورة النقطة والميل",
+        "en": "Point-slope form"
+      },
+      "chapter": {
+        "ar": "الفصل 3: الدوال الخطية",
+        "en": "Chapter 3: Linear functions"
+      }
+    },
+    {
+      "id": "G9M-T1-PARALLEL",
+      "label": {
+        "ar": "التوازي والتعامد",
+        "en": "Parallel and perpendicular lines"
+      },
+      "chapter": {
+        "ar": "الفصل 3: الدوال الخطية",
+        "en": "Chapter 3: Linear functions"
+      }
+    },
+    {
+      "id": "G9M-T1-INEQ-OPS",
+      "label": {
+        "ar": "حل المتباينات بالعمليات",
+        "en": "Solve inequalities by operations"
+      },
+      "chapter": {
+        "ar": "الفصل 4: المتباينات الخطية",
+        "en": "Chapter 4: Linear inequalities"
+      }
+    },
+    {
+      "id": "G9M-T1-COMPOUND",
+      "label": {
+        "ar": "المتباينات متعددة الخطوات والمركبة",
+        "en": "Multi-step and compound inequalities"
+      },
+      "chapter": {
+        "ar": "الفصل 4: المتباينات الخطية",
+        "en": "Chapter 4: Linear inequalities"
+      }
+    },
+    {
+      "id": "G9M-T1-ABS-INEQ",
+      "label": {
+        "ar": "متباينات القيمة المطلقة",
+        "en": "Absolute-value inequalities"
+      },
+      "chapter": {
+        "ar": "الفصل 4: المتباينات الخطية",
+        "en": "Chapter 4: Linear inequalities"
+      }
+    },
+    {
+      "id": "G9M-T1-SYS-GRAPH",
+      "label": {
+        "ar": "حل النظام بالرسم البياني",
+        "en": "Solve a system by graphing"
+      },
+      "chapter": {
+        "ar": "الفصل 5: أنظمة المعادلات الخطية",
+        "en": "Chapter 5: Systems of linear equations"
+      }
+    },
+    {
+      "id": "G9M-T1-SYS-SUB",
+      "label": {
+        "ar": "حل النظام بالتعويض",
+        "en": "Solve a system by substitution"
+      },
+      "chapter": {
+        "ar": "الفصل 5: أنظمة المعادلات الخطية",
+        "en": "Chapter 5: Systems of linear equations"
+      }
+    },
+    {
+      "id": "G9M-T1-SYS-ELIM",
+      "label": {
+        "ar": "حل النظام بالحذف",
+        "en": "Solve a system by elimination"
+      },
+      "chapter": {
+        "ar": "الفصل 5: أنظمة المعادلات الخطية",
+        "en": "Chapter 5: Systems of linear equations"
+      }
+    },
+    {
+      "id": "G9M-T1-SYS-APP",
+      "label": {
+        "ar": "تطبيقات الأنظمة",
+        "en": "Applications of systems"
+      },
+      "chapter": {
+        "ar": "الفصل 5: أنظمة المعادلات الخطية",
+        "en": "Chapter 5: Systems of linear equations"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G9M-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-ONE-STEP"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( x + 7 = 15 \\) هو:",
+        "en": "The solution of \\( x + 7 = 15 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x = 8 \\)",
+            "en": "\\( x = 8 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x = 22 \\)",
+            "en": "\\( x = 22 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج جمع \\( 15 + 7 \\). العملية العكسية للجمع هي الطرح.",
+            "en": "This adds \\( 15 + 7 \\). The inverse of addition is subtraction."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x = 15 \\)",
+            "en": "\\( x = 15 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو الطرف الأيمن دون طرح \\( 7 \\).",
+            "en": "This is the right-hand side without subtracting \\( 7 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x = -8 \\)",
+            "en": "\\( x = -8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرح \\( 15 \\) من \\( 7 \\) أو غُيّرت الإشارة خطأ.",
+            "en": "This subtracts in the wrong order or flips the sign by mistake."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اطرح \\( 7 \\) من الطرفين.",
+            "en": "Subtract \\( 7 \\) from both sides."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x = 15 - 7 \\).",
+            "en": "\\( x = 15 - 7 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x = 15 - 7 = 8 \\). والتحقق: \\( 8 + 7 = 15 \\).",
+        "en": "\\( x = 15 - 7 = 8 \\). Check: \\( 8 + 7 = 15 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-ONE-STEP"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 5x = -20 \\) هو:",
+        "en": "The solution of \\( 5x = -20 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x = 4 \\)",
+            "en": "\\( x = 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُهملت الإشارة السالبة في \\( -20 \\). \\( 5 \\times 4 = 20 \\) لا \\( -20 \\).",
+            "en": "The negative sign on \\( -20 \\) was dropped. \\( 5 \\times 4 = 20 \\), not \\( -20 \\)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x = -4 \\)",
+            "en": "\\( x = -4 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x = -25 \\)",
+            "en": "\\( x = -25 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الطرح \\( -20 - 5 \\). العملية العكسية للضرب هي القسمة.",
+            "en": "This is \\( -20 - 5 \\). The inverse of multiplication is division."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x = -15 \\)",
+            "en": "\\( x = -15 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج جمع أو طرح المعامل مع الثابت.",
+            "en": "This combines the coefficient and the constant by addition or subtraction."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اقسم الطرفين على معامل \\( x \\).",
+            "en": "Divide both sides by the coefficient of \\( x \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x = -20 \\div 5 \\).",
+            "en": "\\( x = -20 \\div 5 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x = -20 \\div 5 = -4 \\). والتحقق: \\( 5 \\times (-4) = -20 \\).",
+        "en": "\\( x = -20 \\div 5 = -4 \\). Check: \\( 5 \\times (-4) = -20 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-MULTI-STEP"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 3(x + 2) = 21 \\) هو:",
+        "en": "The solution of \\( 3(x + 2) = 21 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x = 5 \\)",
+            "en": "\\( x = 5 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x = 7 \\)",
+            "en": "\\( x = 7 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم \\( 21 \\) على \\( 3 \\) ثم نُسي طرح \\( 2 \\)، أو عُدّ الناتج هو \\( x \\) نفسه.",
+            "en": "\\( 21 \\) was divided by \\( 3 \\) and the \\( + 2 \\) was not undone, so \\( 7 \\) was taken as \\( x \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x = 19 \\)",
+            "en": "\\( x = 19 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرح \\( 2 \\) من \\( 21 \\) دون توزيع أو قسمة على \\( 3 \\).",
+            "en": "This subtracts \\( 2 \\) from \\( 21 \\) without dividing by \\( 3 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x = 9 \\)",
+            "en": "\\( x = 9 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وُزّع خطأ: \\( 3x + 2 = 21 \\) ثم \\( 3x = 19 \\)، أو جُمع \\( 2 \\) بعد القسمة.",
+            "en": "A distribution error such as treating the equation as \\( 3x + 2 = 21 \\), or adding \\( 2 \\) after dividing."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "يمكن قسمة الطرفين على \\( 3 \\) أولًا، أو توزيع \\( 3 \\).",
+            "en": "You can first divide both sides by \\( 3 \\), or distribute the \\( 3 \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بعد القسمة: \\( x + 2 = 7 \\).",
+            "en": "After dividing: \\( x + 2 = 7 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "نقسم الطرفين على \\( 3 \\): \\( x + 2 = 7 \\)، إذن \\( x = 5 \\). أو: \\( 3x + 6 = 21 \\)، \\( 3x = 15 \\)، \\( x = 5 \\). التحقق: \\( 3(5+2)=21 \\).",
+        "en": "Divide both sides by \\( 3 \\): \\( x + 2 = 7 \\), so \\( x = 5 \\). Or: \\( 3x + 6 = 21 \\), \\( 3x = 15 \\), \\( x = 5 \\). Check: \\( 3(5+2)=21 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-MULTI-STEP"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 2x + 5 = 17 \\) هو:",
+        "en": "The solution of \\( 2x + 5 = 17 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x = 11 \\)",
+            "en": "\\( x = 11 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرح \\( 5 \\) ثم نُسي القسمة على \\( 2 \\): \\( 17-5=12 \\) لا \\( 11 \\)، أو طُرح \\( 6 \\).",
+            "en": "This looks like a slip after subtracting \\( 5 \\). After \\( 17-5=12 \\), you still need to divide by \\( 2 \\)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x = 6 \\)",
+            "en": "\\( x = 6 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x = 12 \\)",
+            "en": "\\( x = 12 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 17-5 \\) دون قسمة على \\( 2 \\).",
+            "en": "This is \\( 17-5 \\) without dividing by \\( 2 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x = 22 \\)",
+            "en": "\\( x = 22 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "جُمع \\( 5 \\) بدل طرحه: \\( 17+5 \\).",
+            "en": "This adds \\( 5 \\) instead of subtracting: \\( 17+5 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اطرح \\( 5 \\) من الطرفين أولًا.",
+            "en": "First subtract \\( 5 \\) from both sides."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ثم اقسم على \\( 2 \\): \\( 2x = 12 \\).",
+            "en": "Then divide by \\( 2 \\): \\( 2x = 12 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 2x = 17 - 5 = 12 \\)، إذن \\( x = 6 \\). التحقق: \\( 2\\times 6 + 5 = 17 \\).",
+        "en": "\\( 2x = 17 - 5 = 12 \\), so \\( x = 6 \\). Check: \\( 2\\times 6 + 5 = 17 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-BOTH-SIDES"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 5x + 3 = 2x + 18 \\) هو:",
+        "en": "The solution of \\( 5x + 3 = 2x + 18 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x = 5 \\)",
+            "en": "\\( x = 5 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x = 3 \\)",
+            "en": "\\( x = 3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرحت الحدود الثابتة فقط أو قُسم على مجموع المعاملات خطأ.",
+            "en": "Only the constants were handled, or the coefficients were added instead of subtracted."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x = 7 \\)",
+            "en": "\\( x = 7 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 18-3-8 \\) أو نقل بخطأ في الإشارة: \\( 5x-2x = 21 \\).",
+            "en": "A sign error when collecting terms, such as \\( 5x-2x = 21 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x = 15 \\)",
+            "en": "\\( x = 15 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 18-3 \\) دون قسمة على \\( 3 \\).",
+            "en": "This is \\( 18-3 \\) without dividing by \\( 3 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انقل حدود \\( x \\) إلى طرف، والثوابت إلى الطرف الآخر.",
+            "en": "Move the \\( x \\)-terms to one side and the constants to the other."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اطرح \\( 2x \\) من الطرفين، ثم اطرح \\( 3 \\).",
+            "en": "Subtract \\( 2x \\) from both sides, then subtract \\( 3 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 5x - 2x = 18 - 3 \\)، إذن \\( 3x = 15 \\)، \\( x = 5 \\). التحقق: \\( 5(5)+3=28 \\) و\\( 2(5)+18=28 \\).",
+        "en": "\\( 5x - 2x = 18 - 3 \\), so \\( 3x = 15 \\) and \\( x = 5 \\). Check: \\( 5(5)+3=28 \\) and \\( 2(5)+18=28 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-BOTH-SIDES"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 4x - 7 = 2x + 9 \\) هو:",
+        "en": "The solution of \\( 4x - 7 = 2x + 9 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x = 1 \\)",
+            "en": "\\( x = 1 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرح \\( 9 \\) و\\( 7 \\) في الاتجاه نفسه أو قُسم على \\( 16 \\).",
+            "en": "The constants were moved with a sign error, or the wrong coefficient was used."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x = 8 \\)",
+            "en": "\\( x = 8 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x = 16 \\)",
+            "en": "\\( x = 16 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 9+7 \\) دون قسمة على \\( 2 \\).",
+            "en": "This is \\( 9+7 \\) without dividing by \\( 2 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x = 2 \\)",
+            "en": "\\( x = 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم \\( 16 \\) على \\( 4-2+4 \\) أو على \\( 8 \\).",
+            "en": "This divides \\( 16 \\) by the wrong number, such as \\( 8 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اجمع حدود \\( x \\) في طرف والثوابت في الآخر.",
+            "en": "Collect the \\( x \\)-terms on one side and the constants on the other."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اطرح \\( 2x \\) ثم اجمع \\( 7 \\): \\( 2x = 16 \\).",
+            "en": "Subtract \\( 2x \\) then add \\( 7 \\): \\( 2x = 16 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 4x - 2x = 9 + 7 \\)، إذن \\( 2x = 16 \\)، \\( x = 8 \\). التحقق: \\( 4(8)-7=25 \\) و\\( 2(8)+9=25 \\).",
+        "en": "\\( 4x - 2x = 9 + 7 \\), so \\( 2x = 16 \\) and \\( x = 8 \\). Check: \\( 4(8)-7=25 \\) and \\( 2(8)+9=25 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q07",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-ABS-EQ"
+      ],
+      "stem": {
+        "ar": "مجموعة حل المعادلة \\( |x - 3| = 5 \\) هي:",
+        "en": "The solution set of \\( |x - 3| = 5 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\{8, -2\\} \\)",
+            "en": "\\( \\{8, -2\\} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\{8, 2\\} \\)",
+            "en": "\\( \\{8, 2\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحالة الثانية \\( x-3=-5 \\) تعطي \\( x=-2 \\) لا \\( x=2 \\).",
+            "en": "The second case \\( x-3=-5 \\) gives \\( x=-2 \\), not \\( x=2 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( \\{5, -5\\} \\)",
+            "en": "\\( \\{5, -5\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه حلول \\( |x|=5 \\)، وقد نُسي الإزاحة \\( -3 \\).",
+            "en": "These are the solutions of \\( |x|=5 \\); the shift of \\( 3 \\) was ignored."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( \\{8\\} \\)",
+            "en": "\\( \\{8\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُلّت حالة واحدة فقط: \\( x-3=5 \\). للقيمة المطلقة حالتان عندما يكون الطرف الأيمن موجبًا.",
+            "en": "Only one case was solved: \\( x-3=5 \\). An absolute-value equation with a positive right-hand side has two cases."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إذا كان \\( |أ| = ب \\) و\\( ب>0 \\) فإن \\( أ=ب \\) أو \\( أ=-ب \\).",
+            "en": "If \\( |A| = B \\) and \\( B>0 \\), then \\( A=B \\) or \\( A=-B \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اكتب: \\( x-3=5 \\) أو \\( x-3=-5 \\).",
+            "en": "Write: \\( x-3=5 \\) or \\( x-3=-5 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x-3=5 \\Rightarrow x=8 \\)، و\\( x-3=-5 \\Rightarrow x=-2 \\). فالمجموعة \\( \\{8,-2\\} \\). والتحقق: \\( |8-3|=5 \\) و\\( |-2-3|=5 \\).",
+        "en": "\\( x-3=5 \\Rightarrow x=8 \\), and \\( x-3=-5 \\Rightarrow x=-2 \\). The set is \\( \\{8,-2\\} \\). Check: \\( |8-3|=5 \\) and \\( |-2-3|=5 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q08",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-RELATIONS"
+      ],
+      "stem": {
+        "ar": "أي المجموعات الآتية تمثّل دالة (لكل مدخل مخرج واحد فقط)؟",
+        "en": "Which of the following sets represents a function (each input has exactly one output)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\{(1,2),\\ (1,3),\\ (2,4)\\} \\)",
+            "en": "\\( \\{(1,2),\\ (1,3),\\ (2,4)\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المدخل \\( 1 \\) يرتبط بمخرجين \\( 2 \\) و\\( 3 \\)، فهذه علاقة ليست دالة.",
+            "en": "The input \\( 1 \\) is paired with two outputs, \\( 2 \\) and \\( 3 \\), so this relation is not a function."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\{(2,5),\\ (3,5),\\ (4,7)\\} \\)",
+            "en": "\\( \\{(2,5),\\ (3,5),\\ (4,7)\\} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( \\{(0,1),\\ (0,-1),\\ (5,2)\\} \\)",
+            "en": "\\( \\{(0,1),\\ (0,-1),\\ (5,2)\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المدخل \\( 0 \\) له مخرجان، فليست دالة.",
+            "en": "The input \\( 0 \\) has two outputs, so it is not a function."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( \\{(6,1),\\ (6,2),\\ (6,3)\\} \\)",
+            "en": "\\( \\{(6,1),\\ (6,2),\\ (6,3)\\} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المدخل نفسه \\( 6 \\) تكرر بثلاثة مخارج.",
+            "en": "The same input \\( 6 \\) is repeated with three outputs."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تكون العلاقة دالة إذا لم يتكرر أي مدخل مع مخرج مختلف.",
+            "en": "A relation is a function if no input is paired with two different outputs."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يُسمح أن يشترك مدخلان مختلفان في المخرج نفسه.",
+            "en": "Two different inputs may share the same output."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في الخيار ب كل مدخل يظهر مرة واحدة. اشتراك \\( 2 \\) و\\( 3 \\) في المخرج \\( 5 \\) لا يمنع أن تكون دالة. الخيارات الأخرى تكرر المدخل مع مخارج مختلفة.",
+        "en": "In option B each input appears once. Sharing the output \\( 5 \\) between \\( 2 \\) and \\( 3 \\) is allowed. The other options repeat an input with different outputs."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q09",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-RELATIONS"
+      ],
+      "stem": {
+        "ar": "عند اختبار الخط الرأسي على تمثيل بياني، إذا قطع الخط الرأسي المنحنى في أكثر من نقطة فإن العلاقة:",
+        "en": "On a graph, if a vertical line meets the curve at more than one point, the relation:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تكون دالة حتمًا",
+            "en": "Is definitely a function"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قطع الخط الرأسي أكثر من نقطة يعني أن للمدخل الواحد أكثر من مخرج، فليست دالة.",
+            "en": "A vertical line meeting the graph more than once means one input has more than one output, so it is not a function."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ليست دالة",
+            "en": "Is not a function"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لها ميل سالب دائمًا",
+            "en": "Always has a negative slope"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اختبار الخط الرأسي لا يحدّد إشارة الميل.",
+            "en": "The vertical-line test does not determine the sign of the slope."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "يجب أن تكون خطًا أفقيًا",
+            "en": "Must be a horizontal line"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الخط الأفقي دالة (يقطع أي خط رأسي مرة واحدة). الاختبار الفاشل يحدث مثلًا في منحنى يلتف يمينًا ويسارًا أو في خط رأسي.",
+            "en": "A horizontal line is a function (any vertical line hits it once). A failed test happens, for example, on a curve that folds back or on a vertical line."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الخط الرأسي يمثّل مدخلًا واحدًا (قيمة س ثابتة).",
+            "en": "A vertical line represents a single input (a fixed x-value)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إذا قابله أكثر من نقطة فالمدخل له أكثر من مخرج.",
+            "en": "If it meets more than one point, that input has more than one output."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "اختبار الخط الرأسي: إذا قطع التمثيل في نقطتين أو أكثر فالعلاقة ليست دالة.",
+        "en": "Vertical-line test: if the graph is met at two or more points, the relation is not a function."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q10",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-SLOPE"
+      ],
+      "stem": {
+        "ar": "ميل الخط المار بالنقطتين \\( (2, 3) \\) و\\( (6, 11) \\) يساوي:",
+        "en": "The slope of the line through \\( (2, 3) \\) and \\( (6, 11) \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\dfrac{1}{2} \\)",
+            "en": "\\( \\dfrac{1}{2} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكس الكسر: قُسم التغير في س على التغير في ص.",
+            "en": "The fraction was inverted: the change in x was divided by the change in y."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو التغير في ص فقط: \\( 11-3=8 \\)، دون القسمة على \\( 6-2 \\).",
+            "en": "This is only the change in y: \\( 11-3=8 \\), not divided by \\( 6-2 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 4 \\)",
+            "en": "\\( 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو التغير في س، أو ناتج قسمة خاطئة.",
+            "en": "This is the change in x, or an incorrect quotient."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الميل \\( m = \\dfrac{y_2-y_1}{x_2-x_1} \\).",
+            "en": "Slope is \\( m = \\dfrac{y_2-y_1}{x_2-x_1} \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "احسب \\( \\dfrac{11-3}{6-2} \\).",
+            "en": "Compute \\( \\dfrac{11-3}{6-2} \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( m = \\dfrac{11-3}{6-2} = \\dfrac{8}{4} = 2 \\).",
+        "en": "\\( m = \\dfrac{11-3}{6-2} = \\dfrac{8}{4} = 2 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q11",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SLOPE"
+      ],
+      "stem": {
+        "ar": "ميل الخط المار بالنقطتين \\( (1, 5) \\) و\\( (1, 8) \\) هو:",
+        "en": "The slope of the line through \\( (1, 5) \\) and \\( (1, 8) \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 0 \\)",
+            "en": "\\( 0 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الميل صفر يكون للخط الأفقي (ص ثابتة). هنا س ثابتة، فالخط رأسي.",
+            "en": "Slope \\( 0 \\) is for a horizontal line (constant y). Here x is constant, so the line is vertical."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 3 \\)",
+            "en": "\\( 3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا التغير في ص \\( 8-5=3 \\)، لكن المقام \\( 1-1=0 \\) والقسمة على صفر غير معرّفة.",
+            "en": "This is the change in y, \\( 8-5=3 \\), but the denominator is \\( 1-1=0 \\) and division by zero is undefined."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "غير معرّف (خط رأسي)",
+            "en": "Undefined (vertical line)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 1 \\)",
+            "en": "\\( 1 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليست هذه قسمة التغيرين؛ المقام صفر.",
+            "en": "This is not a valid quotient of the changes; the denominator is zero."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انظر إلى الإحداثي س في النقطتين.",
+            "en": "Look at the x-coordinates of the two points."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إذا كان \\( x_1=x_2 \\) فالمقام صفر والخط رأسي وميله غير معرّف.",
+            "en": "If \\( x_1=x_2 \\), the denominator is zero, the line is vertical, and the slope is undefined."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( m=\\dfrac{8-5}{1-1} \\) والقسمة على صفر غير معرّفة. النقطتان على خط رأسي \\( x=1 \\).",
+        "en": "\\( m=\\dfrac{8-5}{1-1} \\) is division by zero, which is undefined. The points lie on the vertical line \\( x=1 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q12",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-ARITH-SEQ"
+      ],
+      "stem": {
+        "ar": "في المتتالية الحسابية \\( 3, 7, 11, 15, \\ldots \\) الحد العاشر يساوي:",
+        "en": "In the arithmetic sequence \\( 3, 7, 11, 15, \\ldots \\) the tenth term equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 39 \\)",
+            "en": "\\( 39 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 43 \\)",
+            "en": "\\( 43 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "استُعمل \\( a_n=a_1+nd \\) بدل \\( a_1+(n-1)d \\): \\( 3+10\\times 4=43 \\).",
+            "en": "The formula \\( a_n=a_1+nd \\) was used instead of \\( a_1+(n-1)d \\): \\( 3+10\\times 4=43 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 35 \\)",
+            "en": "\\( 35 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 3+8\\times 4 \\) كأنه الحد التاسع أو أُسقط حد.",
+            "en": "This is \\( 3+8\\times 4 \\), as if finding the ninth term or dropping a step."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 40 \\)",
+            "en": "\\( 40 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُرب أو جُمع الفرق عشرة مرات مع إضافة زائدة.",
+            "en": "An off-by-one or extra addition of the common difference."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الفرق المشترك \\( d = 7-3 = 4 \\).",
+            "en": "The common difference is \\( d = 7-3 = 4 \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الحد النوني: \\( a_n = a_1 + (n-1)d \\).",
+            "en": "The nth term is \\( a_n = a_1 + (n-1)d \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( a_{10} = 3 + (10-1)\\times 4 = 3 + 36 = 39 \\).",
+        "en": "\\( a_{10} = 3 + (10-1)\\times 4 = 3 + 36 = 39 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q13",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-ARITH-SEQ"
+      ],
+      "stem": {
+        "ar": "إذا كان الحد النوني لمتتالية حسابية \\( a_n = 2n + 1 \\)، فإن \\( a_6 \\) يساوي:",
+        "en": "If the nth term of an arithmetic sequence is \\( a_n = 2n + 1 \\), then \\( a_6 \\) equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 13 \\)",
+            "en": "\\( 13 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 12 \\)",
+            "en": "\\( 12 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 2\\times 6 \\) دون جمع \\( 1 \\).",
+            "en": "This is \\( 2\\times 6 \\) without adding \\( 1 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 11 \\)",
+            "en": "\\( 11 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُوّض \\( n=5 \\): \\( 2\\times 5+1=11 \\).",
+            "en": "This substitutes \\( n=5 \\): \\( 2\\times 5+1=11 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 15 \\)",
+            "en": "\\( 15 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُوّض \\( n=7 \\) أو جُمع \\( 2+1 \\) ثم ضُرب في \\( 6 \\) خطأ.",
+            "en": "This substitutes \\( n=7 \\), or wrongly computes \\( (2+1)\\times 6 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عوّض رقم الحد في القاعدة.",
+            "en": "Substitute the term number into the rule."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "احسب \\( 2\\times 6 + 1 \\).",
+            "en": "Compute \\( 2\\times 6 + 1 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( a_6 = 2(6)+1=12+1=13 \\).",
+        "en": "\\( a_6 = 2(6)+1=12+1=13 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q14",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-SLOPE-INT"
+      ],
+      "stem": {
+        "ar": "في المعادلة \\( y = 3x + 2 \\) ميل الخط ومقطع الصادات هما:",
+        "en": "In the equation \\( y = 3x + 2 \\), the slope and the y-intercept are:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الميل \\( 3 \\) ومقطع ص \\( 2 \\)",
+            "en": "slope \\( 3 \\), y-intercept \\( 2 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الميل \\( 2 \\) ومقطع ص \\( 3 \\)",
+            "en": "slope \\( 2 \\), y-intercept \\( 3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست القيمتان. في \\( y=mx+b \\) الميل هو معامل س، والمقطع هو الحد الثابت.",
+            "en": "The two numbers were swapped. In \\( y=mx+b \\) the slope is the coefficient of x and the intercept is the constant."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الميل \\( -3 \\) ومقطع ص \\( 2 \\)",
+            "en": "slope \\( -3 \\), y-intercept \\( 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إشارة الميل موجبة هنا، ليست سالبة.",
+            "en": "The slope is positive here, not negative."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الميل \\( 3 \\) ومقطع ص \\( -2 \\)",
+            "en": "slope \\( 3 \\), y-intercept \\( -2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المقطع هو \\( +2 \\) لا \\( -2 \\).",
+            "en": "The intercept is \\( +2 \\), not \\( -2 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الصورة \\( y = mx + b \\): \\( m \\) الميل و\\( b \\) مقطع الصادات.",
+            "en": "In \\( y = mx + b \\), \\( m \\) is the slope and \\( b \\) is the y-intercept."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "معامل \\( x \\) هو \\( 3 \\)، والثابت \\( 2 \\).",
+            "en": "The coefficient of \\( x \\) is \\( 3 \\), and the constant is \\( 2 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "بالمقارنة مع \\( y=mx+b \\): \\( m=3 \\) و\\( b=2 \\).",
+        "en": "Comparing with \\( y=mx+b \\): \\( m=3 \\) and \\( b=2 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q15",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SLOPE-INT"
+      ],
+      "stem": {
+        "ar": "معادلة الخط الذي ميله \\( 2 \\) ويقطع محور الصادات في \\( -4 \\) هي:",
+        "en": "The equation of the line with slope \\( 2 \\) and y-intercept \\( -4 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( y = 2x - 4 \\)",
+            "en": "\\( y = 2x - 4 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( y = -4x + 2 \\)",
+            "en": "\\( y = -4x + 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكس الميل والمقطع.",
+            "en": "The slope and intercept were swapped."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( y = 2x + 4 \\)",
+            "en": "\\( y = 2x + 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إشارة المقطع عُكست: المطلوب \\( -4 \\) لا \\( +4 \\).",
+            "en": "The intercept sign was flipped: the value needed is \\( -4 \\), not \\( +4 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( y = -2x - 4 \\)",
+            "en": "\\( y = -2x - 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إشارة الميل عُكست.",
+            "en": "The slope sign was flipped."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضع الميل مكان \\( m \\) والمقطع مكان \\( b \\) في \\( y=mx+b \\).",
+            "en": "Put the slope in place of \\( m \\) and the intercept in place of \\( b \\) in \\( y=mx+b \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( m=2 \\) و\\( b=-4 \\).",
+            "en": "\\( m=2 \\) and \\( b=-4 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( y = 2x + (-4) = 2x - 4 \\).",
+        "en": "\\( y = 2x + (-4) = 2x - 4 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q16",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-POINT-SLOPE"
+      ],
+      "stem": {
+        "ar": "معادلة الخط الذي ميله \\( 3 \\) ويمر بالنقطة \\( (2, 1) \\) في صورة النقطة والميل هي:",
+        "en": "The point-slope equation of the line with slope \\( 3 \\) that passes through \\( (2, 1) \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( y - 1 = 3(x - 2) \\)",
+            "en": "\\( y - 1 = 3(x - 2) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( y - 2 = 3(x - 1) \\)",
+            "en": "\\( y - 2 = 3(x - 1) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست إحداثيات النقطة: س=2، ص=1.",
+            "en": "The coordinates were swapped: x=2 and y=1."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( y + 1 = 3(x + 2) \\)",
+            "en": "\\( y + 1 = 3(x + 2) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الصورة هي \\( y-y_1=m(x-x_1) \\) بطرح الإحداثيات لا جمعها.",
+            "en": "The form is \\( y-y_1=m(x-x_1) \\), subtracting the coordinates, not adding them."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( y - 1 = 2(x - 3) \\)",
+            "en": "\\( y - 1 = 2(x - 3) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وُضع الإحداثي أو الميل في غير موضعه.",
+            "en": "A coordinate or the slope was placed in the wrong position."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صورة النقطة والميل: \\( y-y_1=m(x-x_1) \\).",
+            "en": "Point-slope form: \\( y-y_1=m(x-x_1) \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هنا \\( m=3 \\) و\\( (x_1,y_1)=(2,1) \\).",
+            "en": "Here \\( m=3 \\) and \\( (x_1,y_1)=(2,1) \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( y-1=3(x-2) \\). (يمكن فكّها لاحقًا إلى \\( y=3x-5 \\)، لكن المطلوب صورة النقطة والميل.)",
+        "en": "\\( y-1=3(x-2) \\). (It can later be expanded to \\( y=3x-5 \\), but the question asks for point-slope form.)"
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q17",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-PARALLEL"
+      ],
+      "stem": {
+        "ar": "أي الخطوط الآتية يوازي الخط \\( y = 2x + 1 \\)؟",
+        "en": "Which of the following lines is parallel to \\( y = 2x + 1 \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( y = 2x - 5 \\)",
+            "en": "\\( y = 2x - 5 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( y = -2x + 1 \\)",
+            "en": "\\( y = -2x + 1 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الميل \\( -2 \\) ليس مساويًا لميل \\( 2 \\). هذا ليس توازيًا (ولا تعامدًا، لأن سالب المقلوب هو \\( -1/2 \\)).",
+            "en": "The slope \\( -2 \\) is not equal to \\( 2 \\). This is not parallel (and not perpendicular either, since the negative reciprocal is \\( -1/2 \\))."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( y = \\dfrac{1}{2}x + 1 \\)",
+            "en": "\\( y = \\dfrac{1}{2}x + 1 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الميل \\( 1/2 \\) هو المقلوب لا نفس الميل.",
+            "en": "The slope \\( 1/2 \\) is the reciprocal, not the same slope."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( y = -\\dfrac{1}{2}x + 4 \\)",
+            "en": "\\( y = -\\dfrac{1}{2}x + 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا الميل سالب مقلوب \\( 2 \\)، فالخطان متعامدان لا متوازيان.",
+            "en": "This slope is the negative reciprocal of \\( 2 \\), so the lines are perpendicular, not parallel."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الخطان المتوازيان لهما الميل نفسه، ويختلفان في المقطع إن لم ينطبقا.",
+            "en": "Parallel lines have the same slope and, if they are not the same line, different intercepts."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ميل المعطى \\( 2 \\). ابحث عن ميل \\( 2 \\) ومقطع مختلف.",
+            "en": "The given slope is \\( 2 \\). Look for slope \\( 2 \\) and a different intercept."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( y=2x-5 \\) ميله \\( 2 \\) كمكتوب في \\( y=2x+1 \\)، ومقطعه مختلف، فهما متوازيان.",
+        "en": "\\( y=2x-5 \\) has slope \\( 2 \\), the same as \\( y=2x+1 \\), and a different intercept, so the lines are parallel."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q18",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-PARALLEL"
+      ],
+      "stem": {
+        "ar": "ميل خط يعامد الخط \\( y = 2x + 1 \\) هو:",
+        "en": "The slope of a line perpendicular to \\( y = 2x + 1 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ميل المستقيم نفسه (توازٍ لا تعامد).",
+            "en": "This is the slope of the given line (parallel, not perpendicular)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( -2 \\)",
+            "en": "\\( -2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عكس الإشارة فقط لا يكفي. المطلوب سالب المقلوب.",
+            "en": "Only flipping the sign is not enough. You need the negative reciprocal."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( -\\dfrac{1}{2} \\)",
+            "en": "\\( -\\dfrac{1}{2} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( \\dfrac{1}{2} \\)",
+            "en": "\\( \\dfrac{1}{2} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو المقلوب دون الإشارة السالبة.",
+            "en": "This is the reciprocal without the negative sign."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ميل المتعامد = سالب مقلوب الميل الأصلي.",
+            "en": "The perpendicular slope is the negative reciprocal of the original slope."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مقلوب \\( 2 \\) هو \\( 1/2 \\)، ثم غيّر الإشارة.",
+            "en": "The reciprocal of \\( 2 \\) is \\( 1/2 \\), then change the sign."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "سالب مقلوب \\( 2 \\) يساوي \\( -\\dfrac{1}{2} \\). والتحقق: \\( 2 \\times \\left(-\\dfrac{1}{2}\\right) = -1 \\).",
+        "en": "The negative reciprocal of \\( 2 \\) is \\( -\\dfrac{1}{2} \\). Check: \\( 2 \\times \\left(-\\dfrac{1}{2}\\right) = -1 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q19",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-INEQ-OPS"
+      ],
+      "stem": {
+        "ar": "حل المتباينة \\( x + 5 > 12 \\) هو:",
+        "en": "The solution of the inequality \\( x + 5 > 12 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x > 7 \\)",
+            "en": "\\( x > 7 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x < 7 \\)",
+            "en": "\\( x < 7 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست إشارة المتباينة دون مبرر (لم يحدث ضرب أو قسمة على سالب).",
+            "en": "The inequality sign was flipped without a reason (there was no multiplication or division by a negative)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x > 17 \\)",
+            "en": "\\( x > 17 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "جُمع \\( 5 \\) بدل طرحه.",
+            "en": "\\( 5 \\) was added instead of subtracted."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x = 7 \\)",
+            "en": "\\( x = 7 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المتباينة صارمة (\\( > \\)) فلا تدخل المساواة في الحل.",
+            "en": "The inequality is strict (\\( > \\)), so equality is not included in the solution."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اطرح \\( 5 \\) من الطرفين. الجمع والطرح لا يعكسان الإشارة.",
+            "en": "Subtract \\( 5 \\) from both sides. Adding or subtracting does not flip the sign."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x > 12-5 \\).",
+            "en": "\\( x > 12-5 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x > 12-5 \\)، إذن \\( x > 7 \\).",
+        "en": "\\( x > 12-5 \\), so \\( x > 7 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q20",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-INEQ-OPS"
+      ],
+      "stem": {
+        "ar": "حل المتباينة \\( -3x < 12 \\) هو:",
+        "en": "The solution of the inequality \\( -3x < 12 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x < -4 \\)",
+            "en": "\\( x < -4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم على \\( -3 \\) دون عكس إشارة المتباينة.",
+            "en": "Both sides were divided by \\( -3 \\) without flipping the inequality sign."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x > -4 \\)",
+            "en": "\\( x > -4 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x > 4 \\)",
+            "en": "\\( x > 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست الإشارة وفُقدت إشارة الناتج: \\( 12\\div(-3)=-4 \\) لا \\( 4 \\).",
+            "en": "The sign was flipped but the quotient sign was lost: \\( 12\\div(-3)=-4 \\), not \\( 4 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x < 4 \\)",
+            "en": "\\( x < 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُهملت إشارة المعامل السالب في القسمة وفي عكس المتباينة.",
+            "en": "The negative coefficient was ignored both in the division and in the flip."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عند القسمة (أو الضرب) على عدد سالب تُعكس إشارة المتباينة.",
+            "en": "When you divide (or multiply) by a negative number, flip the inequality sign."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اقسم على \\( -3 \\): \\( x > 12\\div(-3) \\).",
+            "en": "Divide by \\( -3 \\): \\( x > 12\\div(-3) \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "نقسم على \\( -3 \\) ونعكس الإشارة: \\( x > -4 \\). تحقق بقيمة مثل \\( x=0 \\): \\( 0<12 \\) صحيحة، و\\( 0>-4 \\).",
+        "en": "Divide by \\( -3 \\) and flip the sign: \\( x > -4 \\). Check with a value such as \\( x=0 \\): \\( 0<12 \\) is true, and \\( 0>-4 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q21",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-COMPOUND"
+      ],
+      "stem": {
+        "ar": "حل المتباينة \\( 2x + 3 \\le 11 \\) هو:",
+        "en": "The solution of the inequality \\( 2x + 3 \\le 11 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x \\le 4 \\)",
+            "en": "\\( x \\le 4 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x \\ge 4 \\)",
+            "en": "\\( x \\ge 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست الإشارة دون قسمة على سالب.",
+            "en": "The sign was flipped even though there was no division by a negative."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x \\le 7 \\)",
+            "en": "\\( x \\le 7 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 11-3+\\ldots \\) أو \\( (11-3)/1 \\) دون القسمة على \\( 2 \\) خطأً، أو \\( 14/2 \\).",
+            "en": "A slip such as forgetting to divide by \\( 2 \\) after subtracting \\( 3 \\), or using the wrong dividend."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x < 4 \\)",
+            "en": "\\( x < 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المتباينة \\( \\le \\) فالقيمة \\( 4 \\) من الحل.",
+            "en": "The inequality is \\( \\le \\), so the value \\( 4 \\) is included."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اطرح \\( 3 \\) ثم اقسم على \\( 2 \\) (موجب، فلا عكس).",
+            "en": "Subtract \\( 3 \\), then divide by \\( 2 \\) (positive, so do not flip)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 2x \\le 8 \\).",
+            "en": "\\( 2x \\le 8 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 2x \\le 8 \\)، إذن \\( x \\le 4 \\). التحقق عند \\( x=4 \\): \\( 8+3=11 \\).",
+        "en": "\\( 2x \\le 8 \\), so \\( x \\le 4 \\). Check at \\( x=4 \\): \\( 8+3=11 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q22",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-COMPOUND"
+      ],
+      "stem": {
+        "ar": "حل المتباينة المركبة \\( 3 < x + 1 < 7 \\) هو:",
+        "en": "The solution of the compound inequality \\( 3 < x + 1 < 7 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 2 < x < 6 \\)",
+            "en": "\\( 2 < x < 6 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 4 < x < 8 \\)",
+            "en": "\\( 4 < x < 8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "جُمع \\( 1 \\) إلى الطرفين بدل طرحه.",
+            "en": "\\( 1 \\) was added to both ends instead of subtracted."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 3 < x < 7 \\)",
+            "en": "\\( 3 < x < 7 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "نُقلت المتباينة كما هي دون عزل \\( x \\).",
+            "en": "The inequality was copied without isolating \\( x \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x < 2 \\) أو \\( x > 6 \\)",
+            "en": "\\( x < 2 \\) or \\( x > 6 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه صيغة «أو» لخارج الفترة. المتباينة المعطاة من نوع «و» (بين عددين).",
+            "en": "This is an ‘or’ statement for the outside of an interval. The given inequality is an ‘and’ (between two numbers)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اطرح \\( 1 \\) من الأطراف الثلاثة معًا.",
+            "en": "Subtract \\( 1 \\) from all three parts together."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 3-1 < x < 7-1 \\).",
+            "en": "\\( 3-1 < x < 7-1 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 2 < x < 6 \\). هذه متباينة مركبة من نوع «و»: \\( x \\) أكبر من \\( 2 \\) وأصغر من \\( 6 \\) في الوقت نفسه.",
+        "en": "\\( 2 < x < 6 \\). This is an ‘and’ compound inequality: \\( x \\) is greater than \\( 2 \\) and less than \\( 6 \\) at the same time."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q23",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-ABS-INEQ"
+      ],
+      "stem": {
+        "ar": "المتباينة \\( |x| < 3 \\) تكافئ:",
+        "en": "The inequality \\( |x| < 3 \\) is equivalent to:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( -3 < x < 3 \\)",
+            "en": "\\( -3 < x < 3 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x < -3 \\) أو \\( x > 3 \\)",
+            "en": "\\( x < -3 \\) or \\( x > 3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه مكافئة لـ \\( |x| > 3 \\) (خارج الفترة)، لا لـ \\( |x|<3 \\).",
+            "en": "This is equivalent to \\( |x| > 3 \\) (outside the interval), not to \\( |x|<3 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x < 3 \\) فقط",
+            "en": "\\( x < 3 \\) only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يغفل الشرط \\( x>-3 \\). القيمة \\( -10 \\) تحقق \\( x<3 \\) لكن \\( |-10|=10>3 \\).",
+            "en": "This drops the condition \\( x>-3 \\). The value \\( -10 \\) satisfies \\( x<3 \\) but \\( |-10|=10>3 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x > 3 \\)",
+            "en": "\\( x > 3 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا جزء من خارج الفترة.",
+            "en": "This is only one side of the outside of the interval."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( |x|<أ \\) (أ>0) تعني أن س تقع بين \\( -أ \\) و\\( أ \\).",
+            "en": "\\( |x|<a \\) (with \\( a>0 \\)) means x lies between \\( -a \\) and \\( a \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اكتبها متباينة مركبة من نوع «و».",
+            "en": "Write it as an ‘and’ compound inequality."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( |x|<3 \\) تعني أن بُعد س عن الصفر أقل من \\( 3 \\)، أي \\( -3<x<3 \\).",
+        "en": "\\( |x|<3 \\) means the distance from x to 0 is less than \\( 3 \\), so \\( -3<x<3 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q24",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-ABS-INEQ"
+      ],
+      "stem": {
+        "ar": "المتباينة \\( |x| \\ge 4 \\) تكافئ:",
+        "en": "The inequality \\( |x| \\ge 4 \\) is equivalent to:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( -4 \\le x \\le 4 \\)",
+            "en": "\\( -4 \\le x \\le 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه مكافئة لـ \\( |x|\\le 4 \\) (داخل الفترة)، لا لـ \\( |x|\\ge 4 \\).",
+            "en": "This is equivalent to \\( |x|\\le 4 \\) (inside the interval), not to \\( |x|\\ge 4 \\)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x \\le -4 \\) أو \\( x \\ge 4 \\)",
+            "en": "\\( x \\le -4 \\) or \\( x \\ge 4 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x \\ge 4 \\) فقط",
+            "en": "\\( x \\ge 4 \\) only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أُهمل الفرع السالب: القيم مثل \\( -5 \\) تحقق \\( |-5|=5\\ge 4 \\).",
+            "en": "The negative branch was dropped: values such as \\( -5 \\) satisfy \\( |-5|=5\\ge 4 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x \\le 4 \\)",
+            "en": "\\( x \\le 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يشمل أعدادًا داخل الفترة مثل \\( 0 \\)، و\\( |0|=0 \\) ليست \\( \\ge 4 \\).",
+            "en": "This includes numbers inside the interval such as \\( 0 \\), and \\( |0|=0 \\) is not \\( \\ge 4 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( |x|\\ge أ \\) (أ>0) تعني س على الطرفين: أصغر من أو تساوي \\( -أ \\) أو أكبر من أو تساوي \\( أ \\).",
+            "en": "\\( |x|\\ge a \\) (with \\( a>0 \\)) means x is on either side: less than or equal to \\( -a \\), or greater than or equal to \\( a \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هذه متباينة من نوع «أو» لا «و».",
+            "en": "This is an ‘or’ inequality, not an ‘and’."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( |x|\\ge 4 \\) تعني بُعد س عن الصفر لا يقل عن \\( 4 \\): \\( x\\le -4 \\) أو \\( x\\ge 4 \\).",
+        "en": "\\( |x|\\ge 4 \\) means the distance from x to 0 is at least \\( 4 \\): \\( x\\le -4 \\) or \\( x\\ge 4 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q25",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SYS-GRAPH"
+      ],
+      "stem": {
+        "ar": "نقطة تقاطع الخطين \\( y = x + 1 \\) و\\( y = -x + 5 \\) — وهي حل النظام — هي:",
+        "en": "The intersection of the lines \\( y = x + 1 \\) and \\( y = -x + 5 \\) — which is the solution of the system — is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (2, 3) \\)",
+            "en": "\\( (2, 3) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (3, 2) \\)",
+            "en": "\\( (3, 2) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست الإحداثيتان. عوّض للتحقق: إذا س=3 فإن \\( y=4 \\) في الأولى و\\( y=2 \\) في الثانية.",
+            "en": "The coordinates were swapped. Check by substituting: if x=3 then y=4 on the first line and y=2 on the second."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (1, 5) \\)",
+            "en": "\\( (1, 5) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه مقطع الثانية أو نقطة على أحد الخطين لا تقاطعها.",
+            "en": "This is the intercept of the second line, or a point on only one of the lines, not the intersection."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (0, 1) \\)",
+            "en": "\\( (0, 1) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه مقطع الأولى، ولا تقع على الثانية: \\( 1 \\neq 5 \\).",
+            "en": "This is the intercept of the first line, and it does not lie on the second: \\( 1 \\neq 5 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عند التقاطع يتساوى التعبيران عن ص.",
+            "en": "At the intersection the two expressions for y are equal."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حلّ \\( x+1=-x+5 \\).",
+            "en": "Solve \\( x+1=-x+5 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x+1=-x+5 \\Rightarrow 2x=4 \\Rightarrow x=2 \\)، و\\( y=2+1=3 \\). التحقق في الثانية: \\( y=-2+5=3 \\). فالنقطة \\( (2,3) \\).",
+        "en": "\\( x+1=-x+5 \\Rightarrow 2x=4 \\Rightarrow x=2 \\), and \\( y=2+1=3 \\). Check on the second line: \\( y=-2+5=3 \\). The point is \\( (2,3) \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q26",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SYS-SUB"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( y = 2x \\) و\\( x + y = 12 \\) هو:",
+        "en": "The solution of the system \\( y = 2x \\) and \\( x + y = 12 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (4, 8) \\)",
+            "en": "\\( (4, 8) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (8, 4) \\)",
+            "en": "\\( (8, 4) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست قيمتا س وص. من \\( y=2x \\) إذا س=8 فإن ص=16 لا 4.",
+            "en": "x and y were swapped. From \\( y=2x \\), if x=8 then y=16, not 4."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (6, 6) \\)",
+            "en": "\\( (6, 6) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه تجعل \\( x+y=12 \\) لكن لا تحقق \\( y=2x \\).",
+            "en": "This satisfies \\( x+y=12 \\) but not \\( y=2x \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (3, 9) \\)",
+            "en": "\\( (3, 9) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا تحقق \\( y=2x \\) (يجب ص=6) ولا المجموع 12.",
+            "en": "This satisfies neither \\( y=2x \\) (which would need y=6) nor the sum 12."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عوّض \\( y=2x \\) في المعادلة الثانية.",
+            "en": "Substitute \\( y=2x \\) into the second equation."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x+2x=12 \\).",
+            "en": "\\( x+2x=12 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 3x=12 \\Rightarrow x=4 \\)، و\\( y=8 \\). التحقق: \\( 4+8=12 \\).",
+        "en": "\\( 3x=12 \\Rightarrow x=4 \\), and \\( y=8 \\). Check: \\( 4+8=12 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q27",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-SYS-SUB"
+      ],
+      "stem": {
+        "ar": "حل النظام \\( x = y + 1 \\) و\\( 2x + y = 11 \\) هو:",
+        "en": "The solution of the system \\( x = y + 1 \\) and \\( 2x + y = 11 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (4, 3) \\)",
+            "en": "\\( (4, 3) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (3, 4) \\)",
+            "en": "\\( (3, 4) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست القيمتان. \\( x=y+1 \\) تجعل س أكبر من ص بواحد.",
+            "en": "The values were swapped. \\( x=y+1 \\) means x is one more than y."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (5, 1) \\)",
+            "en": "\\( (5, 1) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تحقق \\( x=y+4 \\) أو حسابًا ناقصًا بعد التعويض.",
+            "en": "This would fit \\( x=y+4 \\), or a slip after substitution."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (4, 4) \\)",
+            "en": "\\( (4, 4) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا تحقق \\( x=y+1 \\).",
+            "en": "This does not satisfy \\( x=y+1 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عوّض \\( x=y+1 \\) في \\( 2x+y=11 \\).",
+            "en": "Substitute \\( x=y+1 \\) into \\( 2x+y=11 \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 2(y+1)+y=11 \\).",
+            "en": "\\( 2(y+1)+y=11 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 2y+2+y=11 \\Rightarrow 3y=9 \\Rightarrow y=3 \\)، و\\( x=4 \\). التحقق: \\( 2(4)+3=11 \\).",
+        "en": "\\( 2y+2+y=11 \\Rightarrow 3y=9 \\Rightarrow y=3 \\), and \\( x=4 \\). Check: \\( 2(4)+3=11 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q28",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SYS-ELIM"
+      ],
+      "stem": {
+        "ar": "بحذف \\( y \\) من النظام \\( 2x + y = 10 \\) و\\( x - y = 2 \\) نحصل على الحل:",
+        "en": "Eliminating \\( y \\) from the system \\( 2x + y = 10 \\) and \\( x - y = 2 \\) gives the solution:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (4, 2) \\)",
+            "en": "\\( (4, 2) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (2, 4) \\)",
+            "en": "\\( (2, 4) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست س وص. التحقق: \\( 2(2)+4=8 \\) لا 10.",
+            "en": "x and y were swapped. Check: \\( 2(2)+4=8 \\), not 10."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (6, 4) \\)",
+            "en": "\\( (6, 4) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "جُمعت الثوابت دون انتباه لمعاملات س، أو حُلّت \\( 3x=18 \\) خطأ.",
+            "en": "The constants were added without tracking the coefficients of x, or \\( 3x=18 \\) was solved by mistake."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (3, 1) \\)",
+            "en": "\\( (3, 1) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا تحقق \\( x-y=2 \\) تمامًا في هذا الزوج مع المعادلة الأولى معًا كما يجب (\\( 3-1=2 \\) لكن \\( 2(3)+1=7 \\) لا 10).",
+            "en": "The pair fails the first equation: \\( 3-1=2 \\) but \\( 2(3)+1=7 \\), not 10."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اجمع المعادلتين لحذف ص (معاملا ص هما \\( +1 \\) و\\( -1 \\)).",
+            "en": "Add the equations to eliminate y (the coefficients of y are \\( +1 \\) and \\( -1 \\))."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( (2x+y)+(x-y)=10+2 \\).",
+            "en": "\\( (2x+y)+(x-y)=10+2 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجمع يعطي \\( 3x=12 \\)، \\( x=4 \\). من \\( x-y=2 \\): \\( 4-y=2 \\)، \\( y=2 \\). التحقق: \\( 2(4)+2=10 \\).",
+        "en": "Adding gives \\( 3x=12 \\), so \\( x=4 \\). From \\( x-y=2 \\): \\( 4-y=2 \\), so \\( y=2 \\). Check: \\( 2(4)+2=10 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q29",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-SYS-ELIM"
+      ],
+      "stem": {
+        "ar": "لحل النظام \\( 2x + 3y = 12 \\) و\\( x + y = 5 \\) بالحذف، يمكن ضرب الثانية في \\( 2 \\) ثم الطرح. الحل هو:",
+        "en": "To solve the system \\( 2x + 3y = 12 \\) and \\( x + y = 5 \\) by elimination, you can multiply the second equation by \\( 2 \\) and then subtract. The solution is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( (3, 2) \\)",
+            "en": "\\( (3, 2) \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( (2, 3) \\)",
+            "en": "\\( (2, 3) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكست القيمتان. \\( 2+3=5 \\) تتحقق، لكن \\( 2(2)+3(3)=13 \\) لا 12.",
+            "en": "The values were swapped. \\( 2+3=5 \\) holds, but \\( 2(2)+3(3)=13 \\), not 12."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( (5, 0) \\)",
+            "en": "\\( (5, 0) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تحقق الثانية فقط: \\( 2(5)+0=10 \\) لا 12.",
+            "en": "Only the second equation holds: \\( 2(5)+0=10 \\), not 12."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( (4, 1) \\)",
+            "en": "\\( (4, 1) \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 4+1=5 \\)، لكن \\( 2(4)+3(1)=11 \\) لا 12.",
+            "en": "\\( 4+1=5 \\), but \\( 2(4)+3(1)=11 \\), not 12."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بعد ضرب الثانية في 2: \\( 2x+2y=10 \\).",
+            "en": "After multiplying the second equation by 2: \\( 2x+2y=10 \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اطرح من الأولى لحذف س: \\( (2x+3y)-(2x+2y)=12-10 \\).",
+            "en": "Subtract from the first to eliminate x: \\( (2x+3y)-(2x+2y)=12-10 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الطرح يعطي \\( y=2 \\). من \\( x+y=5 \\): \\( x=3 \\). التحقق: \\( 2(3)+3(2)=12 \\).",
+        "en": "Subtracting gives \\( y=2 \\). From \\( x+y=5 \\): \\( x=3 \\). Check: \\( 2(3)+3(2)=12 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9M-Q30",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9M-T1-SYS-APP"
+      ],
+      "stem": {
+        "ar": "تذكرة كبيرة ثمنها س ريال وتذكرة صغيرة ثمنها ص ريال. ثلاث تذاكر كبيرة وتذكرتان صغيرتان تكلف \\( 46 \\) ريالًا، وتذكرة كبيرة وواحدة صغيرة تكلف \\( 17 \\) ريالًا. ثمن التذكرة الكبيرة يساوي:",
+        "en": "A large ticket costs \\( x \\) riyals and a small ticket costs \\( y \\) riyals. Three large tickets and two small ones cost \\( 46 \\) riyals, and one large and one small cost \\( 17 \\) riyals. The price of a large ticket is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 12 \\) ريالًا",
+            "en": "\\( 12 \\) riyals"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 5 \\) ريالات",
+            "en": "\\( 5 \\) riyals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه قيمة ص (الصغيرة)، لا س. بعد إيجاد س=12 نحصل على ص=5.",
+            "en": "This is y (the small ticket), not x. After finding x=12 we get y=5."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 17 \\) ريالًا",
+            "en": "\\( 17 \\) riyals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا مجموع تذكرتين مختلفتين، لا ثمن الكبيرة وحدها.",
+            "en": "This is the sum of one of each ticket, not the large ticket alone."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 15 \\) ريالًا",
+            "en": "\\( 15 \\) riyals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تقريب أو حل بفرض ص=8 مثلًا. اكتب النظام: \\( 3x+2y=46 \\) و\\( x+y=17 \\).",
+            "en": "A guess, such as assuming y=8. Write the system: \\( 3x+2y=46 \\) and \\( x+y=17 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المعادلتان: \\( 3x+2y=46 \\) و\\( x+y=17 \\).",
+            "en": "The equations are \\( 3x+2y=46 \\) and \\( x+y=17 \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "من الثانية \\( y=17-x \\). عوّض في الأولى، أو اضرب الثانية في 2 واطرح.",
+            "en": "From the second, \\( y=17-x \\). Substitute into the first, or multiply the second by 2 and subtract."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( y=17-x \\)، فـ \\( 3x+2(17-x)=46 \\Rightarrow 3x+34-2x=46 \\Rightarrow x=12 \\). و\\( y=5 \\). التحقق: \\( 3(12)+2(5)=46 \\).",
+        "en": "\\( y=17-x \\), so \\( 3x+2(17-x)=46 \\Rightarrow 3x+34-2x=46 \\Rightarrow x=12 \\). And \\( y=5 \\). Check: \\( 3(12)+2(5)=46 \\)."
+      },
+      "points": 1
+    }
+  ]
+}

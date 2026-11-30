@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "1.0",
+  "defaultBankId": "g6-diagnostic",
+  "grades": [
+    {
+      "id": 6,
+      "label": {
+        "ar": "الصف السادس الابتدائي",
+        "en": "Grade 6"
+      },
+      "available": true,
+      "banks": [
+        {
+          "id": "g6-diagnostic",
+          "file": "data/g6-diagnostic.json",
+          "subject": "diagnostic",
+          "label": {
+            "ar": "تشخيص مختلط (مجاني)",
+            "en": "Mixed diagnostic (free)"
+          },
+          "questionCount": 10,
+          "free": true
+        },
+        {
+          "id": "g6-math-t1",
+          "file": "data/g6-math-t1.json",
+          "subject": "math",
+          "label": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          },
+          "questionCount": 30
+        },
+        {
+          "id": "g6-science-t1",
+          "file": "data/g6-science-t1.json",
+          "subject": "science",
+          "label": {
+            "ar": "العلوم",
+            "en": "Science"
+          },
+          "questionCount": 30
+        },
+        {
+          "id": "g6-arabic-t1",
+          "file": "data/g6-arabic-t1.json",
+          "subject": "arabic",
+          "label": {
+            "ar": "لغتي",
+            "en": "Arabic"
+          },
+          "questionCount": 30
+        },
+        {
+          "id": "g6-english-t1",
+          "file": "data/g6-english-t1.json",
+          "subject": "english",
+          "label": {
+            "ar": "الإنجليزية — Top Goal 3",
+            "en": "English — Top Goal 3"
+          },
+          "questionCount": 30
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "label": {
+        "ar": "الصف الثالث المتوسط",
+        "en": "Grade 9 (3rd Intermediate)"
+      },
+      "available": true,
+      "banks": [
+        {
+          "id": "g9-diagnostic",
+          "file": "data/g9-diagnostic.json",
+          "subject": "diagnostic",
+          "label": {
+            "ar": "تشخيص مختلط (مجاني)",
+            "en": "Mixed diagnostic (free)"
+          },
+          "questionCount": 10,
+          "free": true
+        },
+        {
+          "id": "g9-math-t1",
+          "file": "data/g9-math-t1.json",
+          "subject": "math",
+          "label": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          },
+          "questionCount": 30
+        },
+        {
+          "id": "g9-science-t1",
+          "file": "data/g9-science-t1.json",
+          "subject": "science",
+          "label": {
+            "ar": "العلوم",
+            "en": "Science"
+          },
+          "questionCount": 30
+        },
+        {
+          "id": "g9-arabic-t1",
+          "file": "data/g9-arabic-t1.json",
+          "subject": "arabic",
+          "label": {
+            "ar": "لغتي الخالدة",
+            "en": "Arabic"
+          },
+          "questionCount": 30
+        },
+        {
+          "id": "g9-english-t1",
+          "file": "data/g9-english-t1.json",
+          "subject": "english",
+          "label": {
+            "ar": "الإنجليزية — Super Goal 3",
+            "en": "English — Super Goal 3"
+          },
+          "questionCount": 30
+        }
+      ]
+    }
+  ]
+}

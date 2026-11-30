@@ -1,0 +1,2726 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g6-math-t1",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "رياضيات السادس — الفصل الدراسي الأول",
+      "en": "Grade 6 Mathematics — Term 1"
+    },
+    "subtitle": {
+      "ar": "ثلاثون سؤالًا أصليًا وفق خريطة منهج ١٤٤٨",
+      "en": "Thirty original questions mapped to the 1448 curriculum"
+    },
+    "grade": 6,
+    "gradeLabel": {
+      "ar": "الصف السادس الابتدائي",
+      "en": "Grade 6"
+    },
+    "stage": "elementary",
+    "subject": "math",
+    "subjectLabel": {
+      "ar": "الرياضيات",
+      "en": "Mathematics"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "تدريب للفصل الأول: الجبر والإحصاء والكسور العشرية والاعتيادية والقياس المتري، مع تلميحات متدرجة وشرح للخيارات الخادعة.",
+      "en": "Term 1 practice: algebra, statistics, decimals, fractions, and metric measurement, with stepped hints and trap explanations."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 2700,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G6M-T1-PRIMES",
+      "label": {
+        "ar": "العوامل الأولية",
+        "en": "Prime factors"
+      },
+      "chapter": {
+        "ar": "الفصل 1: الجبر — الأنماط العددية والدوال",
+        "en": "Chapter 1: Algebra — numerical patterns and functions"
+      }
+    },
+    {
+      "id": "G6M-T1-EXPONENTS",
+      "label": {
+        "ar": "القوى والأسس",
+        "en": "Powers and exponents"
+      },
+      "chapter": {
+        "ar": "الفصل 1: الجبر — الأنماط العددية والدوال",
+        "en": "Chapter 1: Algebra — numerical patterns and functions"
+      }
+    },
+    {
+      "id": "G6M-T1-ORDER-OPS",
+      "label": {
+        "ar": "ترتيب العمليات",
+        "en": "Order of operations"
+      },
+      "chapter": {
+        "ar": "الفصل 1: الجبر — الأنماط العددية والدوال",
+        "en": "Chapter 1: Algebra — numerical patterns and functions"
+      }
+    },
+    {
+      "id": "G6M-T1-EXPRESSIONS",
+      "label": {
+        "ar": "المتغيرات والعبارات",
+        "en": "Variables and expressions"
+      },
+      "chapter": {
+        "ar": "الفصل 1: الجبر — الأنماط العددية والدوال",
+        "en": "Chapter 1: Algebra — numerical patterns and functions"
+      }
+    },
+    {
+      "id": "G6M-T1-FUNCTIONS",
+      "label": {
+        "ar": "الدوال",
+        "en": "Functions"
+      },
+      "chapter": {
+        "ar": "الفصل 1: الجبر — الأنماط العددية والدوال",
+        "en": "Chapter 1: Algebra — numerical patterns and functions"
+      }
+    },
+    {
+      "id": "G6M-T1-EQUATIONS",
+      "label": {
+        "ar": "المعادلات",
+        "en": "Equations"
+      },
+      "chapter": {
+        "ar": "الفصل 1: الجبر — الأنماط العددية والدوال",
+        "en": "Chapter 1: Algebra — numerical patterns and functions"
+      }
+    },
+    {
+      "id": "G6M-T1-GRAPHS",
+      "label": {
+        "ar": "الجداول والتمثيلات البيانية",
+        "en": "Tables and graphs"
+      },
+      "chapter": {
+        "ar": "الفصل 2: الإحصاء والتمثيلات البيانية",
+        "en": "Chapter 2: Statistics and data displays"
+      }
+    },
+    {
+      "id": "G6M-T1-MEAN",
+      "label": {
+        "ar": "المتوسط الحسابي",
+        "en": "Arithmetic mean"
+      },
+      "chapter": {
+        "ar": "الفصل 2: الإحصاء والتمثيلات البيانية",
+        "en": "Chapter 2: Statistics and data displays"
+      }
+    },
+    {
+      "id": "G6M-T1-MEDIAN-MODE-RANGE",
+      "label": {
+        "ar": "الوسيط والمنوال والمدى",
+        "en": "Median, mode, and range"
+      },
+      "chapter": {
+        "ar": "الفصل 2: الإحصاء والتمثيلات البيانية",
+        "en": "Chapter 2: Statistics and data displays"
+      }
+    },
+    {
+      "id": "G6M-T1-DEC-COMPARE",
+      "label": {
+        "ar": "تمثيل الكسور العشرية ومقارنتها وتقريبها",
+        "en": "Represent, compare, and round decimals"
+      },
+      "chapter": {
+        "ar": "الفصل 3: العمليات على الكسور العشرية",
+        "en": "Chapter 3: Operations on decimals"
+      }
+    },
+    {
+      "id": "G6M-T1-DEC-ADD",
+      "label": {
+        "ar": "جمع الكسور العشرية وطرحها",
+        "en": "Add and subtract decimals"
+      },
+      "chapter": {
+        "ar": "الفصل 3: العمليات على الكسور العشرية",
+        "en": "Chapter 3: Operations on decimals"
+      }
+    },
+    {
+      "id": "G6M-T1-DEC-MULDIV",
+      "label": {
+        "ar": "ضرب الكسور العشرية وقسمتها",
+        "en": "Multiply and divide decimals"
+      },
+      "chapter": {
+        "ar": "الفصل 3: العمليات على الكسور العشرية",
+        "en": "Chapter 3: Operations on decimals"
+      }
+    },
+    {
+      "id": "G6M-T1-GCF",
+      "label": {
+        "ar": "القاسم المشترك الأكبر وتبسيط الكسور",
+        "en": "GCF and simplifying fractions"
+      },
+      "chapter": {
+        "ar": "الفصل 4: الكسور الاعتيادية والكسور العشرية",
+        "en": "Chapter 4: Common fractions and decimals"
+      }
+    },
+    {
+      "id": "G6M-T1-MIXED",
+      "label": {
+        "ar": "الأعداد الكسرية والكسور غير الفعلية",
+        "en": "Mixed numbers and improper fractions"
+      },
+      "chapter": {
+        "ar": "الفصل 4: الكسور الاعتيادية والكسور العشرية",
+        "en": "Chapter 4: Common fractions and decimals"
+      }
+    },
+    {
+      "id": "G6M-T1-LCM-COMPARE",
+      "label": {
+        "ar": "المضاعف المشترك الأصغر ومقارنة الكسور",
+        "en": "LCM and comparing fractions"
+      },
+      "chapter": {
+        "ar": "الفصل 4: الكسور الاعتيادية والكسور العشرية",
+        "en": "Chapter 4: Common fractions and decimals"
+      }
+    },
+    {
+      "id": "G6M-T1-FRAC-DEC",
+      "label": {
+        "ar": "التحويل بين الكسور الاعتيادية والعشرية",
+        "en": "Convert between fractions and decimals"
+      },
+      "chapter": {
+        "ar": "الفصل 4: الكسور الاعتيادية والكسور العشرية",
+        "en": "Chapter 4: Common fractions and decimals"
+      }
+    },
+    {
+      "id": "G6M-T1-METRIC",
+      "label": {
+        "ar": "الطول والكتلة والسعة في النظام المتري",
+        "en": "Length, mass, and capacity in metric units"
+      },
+      "chapter": {
+        "ar": "الفصل 5: القياس — الطول والكتلة والسعة",
+        "en": "Chapter 5: Measurement — length, mass, and capacity"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G6M-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-EXPONENTS"
+      ],
+      "stem": {
+        "ar": "ما قيمة المقدار \\( 5^3 \\)؟",
+        "en": "What is the value of \\( 5^3 \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 15 \\)",
+            "en": "\\( 15 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا حاصل ضرب الأساس في الأس: \\( 5 \\times 3 = 15 \\). الأس ليس عدد مرات الضرب في الأس نفسه.",
+            "en": "This is the base times the exponent: \\( 5 \\times 3 = 15 \\). An exponent is not ‘multiply by the exponent’."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 125 \\)",
+            "en": "\\( 125 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 243 \\)",
+            "en": "\\( 243 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 3^5 \\). انتبه أي العددين هو الأساس وأيها هو الأس.",
+            "en": "This is \\( 3^5 \\). Watch which number is the base and which is the exponent."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الجمع \\( 5 + 3 \\). القوة تعني ضرب الأساس في نفسه مرات عدد الأس.",
+            "en": "This is \\( 5 + 3 \\). A power means multiplying the base by itself, exponent times."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( a^n \\) تعني ضرب \\( a \\) في نفسه \\( n \\) مرات.",
+            "en": "\\( a^n \\) means multiply \\( a \\) by itself \\( n \\) times."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اكتبها: \\( 5 \\times 5 \\times 5 \\).",
+            "en": "Write it as \\( 5 \\times 5 \\times 5 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 5^3 = 5 \\times 5 \\times 5 \\). أولًا \\( 5 \\times 5 = 25 \\)، ثم \\( 25 \\times 5 = 125 \\).",
+        "en": "\\( 5^3 = 5 \\times 5 \\times 5 \\). First \\( 5 \\times 5 = 25 \\), then \\( 25 \\times 5 = 125 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "ما قيمة خمسة أس ثلاثة؟",
+        "en": "What is the value of five to the power of three?"
+      }
+    },
+    {
+      "id": "G6M-Q02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-PRIMES"
+      ],
+      "stem": {
+        "ar": "أي الخيارات هو التحليل إلى عوامل أولية للعدد \\( 36 \\)؟",
+        "en": "Which option is the prime factorization of \\( 36 \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 4 \\times 9 \\)",
+            "en": "\\( 4 \\times 9 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 4 \\) و \\( 9 \\) ليسا عددين أوليين، فكلاهما يقبل القسمة على أعداد غير ١ ونفسه.",
+            "en": "\\( 4 \\) and \\( 9 \\) are not prime; both have factors other than 1 and themselves."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 6 \\times 6 \\)",
+            "en": "\\( 6 \\times 6 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 6 \\) عدد مركّب، وليس عاملًا أوليًا.",
+            "en": "\\( 6 \\) is composite, not a prime factor."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 2^2 \\times 3^2 \\)",
+            "en": "\\( 2^2 \\times 3^2 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 2 \\times 18 \\)",
+            "en": "\\( 2 \\times 18 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 18 \\) ليس أوليًا، فيجب متابعة التحليل.",
+            "en": "\\( 18 \\) is not prime, so the factorization is incomplete."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "العامل الأولي لا يقبل القسمة إلا على ١ وعلى نفسه.",
+            "en": "A prime factor is divisible only by 1 and itself."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حلّل بالتتابع: \\( 36 = 2 \\times 18 = 2 \\times 2 \\times 9 = 2 \\times 2 \\times 3 \\times 3 \\).",
+            "en": "Break it down: \\( 36 = 2 \\times 18 = 2 \\times 2 \\times 9 = 2 \\times 2 \\times 3 \\times 3 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 36 = 2 \\times 18 = 2 \\times 2 \\times 9 = 2 \\times 2 \\times 3 \\times 3 = 2^2 \\times 3^2 \\).",
+        "en": "\\( 36 = 2 \\times 18 = 2 \\times 2 \\times 9 = 2 \\times 2 \\times 3 \\times 3 = 2^2 \\times 3^2 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-ORDER-OPS"
+      ],
+      "stem": {
+        "ar": "قيمة المقدار \\( 2 + 3 \\times 4^2 \\) تساوي:",
+        "en": "The value of \\( 2 + 3 \\times 4^2 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 50 \\)",
+            "en": "\\( 50 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 80 \\)",
+            "en": "\\( 80 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج حساب \\( (2 + 3) \\times 4^2 = 5 \\times 16 \\). لا تُنفَّذ الجمع قبل الضرب دون أقواس.",
+            "en": "This is \\( (2 + 3) \\times 4^2 = 5 \\times 16 \\). Do not add before multiplying unless there are parentheses."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 20 \\)",
+            "en": "\\( 20 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا كأن الأس أُهمل: \\( 2 + 3 \\times 4 = 14 \\) أو \\( 2 + 3 \\times 6 \\). يجب حساب \\( 4^2 \\) أولًا.",
+            "en": "This treats the exponent loosely. Compute \\( 4^2 \\) first, then multiply, then add."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 400 \\)",
+            "en": "\\( 400 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يقترب من \\( (2 + 3 \\times 4)^2 \\) أو من رفع الناتج كله إلى الأس. الأس يقع على العدد \\( 4 \\) فقط.",
+            "en": "This looks like the whole expression was raised to a power. The exponent applies only to \\( 4 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رتّب العمل: الأقواس، ثم الأسس، ثم الضرب والقسمة، ثم الجمع والطرح.",
+            "en": "Order: parentheses, exponents, multiplication and division, then addition and subtraction."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "احسب أولًا \\( 4^2 = 16 \\)، ثم \\( 3 \\times 16 \\)، ثم اجمع \\( 2 \\).",
+            "en": "First \\( 4^2 = 16 \\), then \\( 3 \\times 16 \\), then add \\( 2 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "أولًا \\( 4^2 = 16 \\). ثم \\( 3 \\times 16 = 48 \\). ثم \\( 2 + 48 = 50 \\).",
+        "en": "First \\( 4^2 = 16 \\). Then \\( 3 \\times 16 = 48 \\). Then \\( 2 + 48 = 50 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-ORDER-OPS"
+      ],
+      "stem": {
+        "ar": "قيمة المقدار \\( 18 - 6 \\div 2 + 5 \\) تساوي:",
+        "en": "The value of \\( 18 - 6 \\div 2 + 5 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 11 \\)",
+            "en": "\\( 11 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج تنفيذ العمليات من اليسار دون تقديم القسمة: \\( (18 - 6) \\div 2 + 5 = 11 \\). القسمة تُنفَّذ قبل الجمع والطرح.",
+            "en": "This subtracts first: \\( (18 - 6) \\div 2 + 5 = 11 \\). Division comes before addition and subtraction."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا قد يكون \\( 18 - 6 \\div 2 - 5 \\) أو خطأ في إشارة الجمع.",
+            "en": "This looks like the \\( + 5 \\) was subtracted, or another sign error."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 20 \\)",
+            "en": "\\( 20 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 14 \\)",
+            "en": "\\( 14 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 18 - 6 + 2 \\) أو ربما \\( (18 - 6) \\div 2 + 8 \\). انتبه لعملية القسمة.",
+            "en": "This ignores the division or regroups the numbers incorrectly."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الضرب والقسمة يُنفَّذان قبل الجمع والطرح، ومن اليسار إلى اليمين.",
+            "en": "Multiply and divide before adding and subtracting, left to right."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ابدأ بـ \\( 6 \\div 2 = 3 \\)، فيصبح المقدار \\( 18 - 3 + 5 \\).",
+            "en": "Start with \\( 6 \\div 2 = 3 \\), leaving \\( 18 - 3 + 5 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 6 \\div 2 = 3 \\)، فيصبح \\( 18 - 3 + 5 \\). من اليسار: \\( 18 - 3 = 15 \\)، ثم \\( 15 + 5 = 20 \\).",
+        "en": "\\( 6 \\div 2 = 3 \\), so the expression is \\( 18 - 3 + 5 \\). Left to right: \\( 18 - 3 = 15 \\), then \\( 15 + 5 = 20 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-EXPRESSIONS"
+      ],
+      "stem": {
+        "ar": "إذا كان \\( a = 4 \\)، فما قيمة العبارة \\( 3a + 2 \\)؟",
+        "en": "If \\( a = 4 \\), what is the value of \\( 3a + 2 \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 14 \\)",
+            "en": "\\( 14 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 18 \\)",
+            "en": "\\( 18 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 4 \\times (3 + 2) \\) أو \\( 3 \\times (4 + 2) \\). عوّض أولًا في \\( 3a \\) ثم اجمع \\( 2 \\).",
+            "en": "This is \\( 3 \\times (4 + 2) \\). Substitute into \\( 3a \\) first, then add \\( 2 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 9 \\)",
+            "en": "\\( 9 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج \\( 3 + 4 + 2 \\) أو جمع الأرقام دون الضرب.",
+            "en": "This adds the digits instead of multiplying: \\( 3a \\) means \\( 3 \\times a \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 32 \\)",
+            "en": "\\( 32 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( (3 + 4)^2 \\) أو \\( 3 \\times 4 \\times 2 + 8 \\). العبارة ليست قوة.",
+            "en": "This over-multiplies. The expression is only \\( 3 \\times 4 + 2 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( 3a \\) تعني \\( 3 \\times a \\).",
+            "en": "\\( 3a \\) means \\( 3 \\times a \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عوّض: \\( 3 \\times 4 + 2 \\).",
+            "en": "Substitute: \\( 3 \\times 4 + 2 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 3a + 2 = 3 \\times 4 + 2 = 12 + 2 = 14 \\).",
+        "en": "\\( 3a + 2 = 3 \\times 4 + 2 = 12 + 2 = 14 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-FUNCTIONS"
+      ],
+      "stem": {
+        "ar": "دالة قاعدتها \\( y = 2x + 1 \\). إذا كان المدخل \\( x = 5 \\)، فما المخرج \\( y \\)؟",
+        "en": "A function has the rule \\( y = 2x + 1 \\). If the input is \\( x = 5 \\), what is the output \\( y \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 7 \\)",
+            "en": "\\( 7 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 2 + 5 \\) أو \\( 5 + 2 \\) دون ضرب المدخل في \\( 2 \\) ثم إضافة \\( 1 \\).",
+            "en": "This is \\( 5 + 2 \\). Multiply the input by \\( 2 \\) first, then add \\( 1 \\)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 11 \\)",
+            "en": "\\( 11 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 10 \\)",
+            "en": "\\( 10 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 2 \\times 5 \\) فقط، وقد نُسي جمع \\( 1 \\).",
+            "en": "This is \\( 2 \\times 5 \\) only; the \\( + 1 \\) was left off."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 21 \\)",
+            "en": "\\( 21 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 2 \\times (5 + 1) + 9 \\) أو \\( 4 \\times 5 + 1 \\). القاعدة هي \\( 2x + 1 \\) فقط.",
+            "en": "This over-counts. The rule is only \\( 2x + 1 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عوّض قيمة المدخل في القاعدة.",
+            "en": "Substitute the input into the rule."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "احسب \\( 2 \\times 5 + 1 \\).",
+            "en": "Compute \\( 2 \\times 5 + 1 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( y = 2(5) + 1 = 10 + 1 = 11 \\).",
+        "en": "\\( y = 2(5) + 1 = 10 + 1 = 11 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q07",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-EQUATIONS"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 7x = 42 \\) هو:",
+        "en": "The solution of \\( 7x = 42 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x = 6 \\)",
+            "en": "\\( x = 6 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x = 7 \\)",
+            "en": "\\( x = 7 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج قسمة خاطئة أو خلط بين المعاملات. \\( 7 \\times 7 = 49 \\) وليس \\( 42 \\).",
+            "en": "\\( 7 \\times 7 = 49 \\), not \\( 42 \\). Divide both sides by \\( 7 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x = 35 \\)",
+            "en": "\\( x = 35 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الطرح \\( 42 - 7 \\). العملية العكسية للضرب هي القسمة.",
+            "en": "This is \\( 42 - 7 \\). The inverse of multiplication is division."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x = 294 \\)",
+            "en": "\\( x = 294 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الضرب \\( 7 \\times 42 \\). لحل المعادلة نقسم الطرفين على \\( 7 \\).",
+            "en": "This is \\( 7 \\times 42 \\). To solve, divide both sides by \\( 7 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "لإيجاد \\( x \\) اقسم الطرفين على معامل \\( x \\).",
+            "en": "To find \\( x \\), divide both sides by the coefficient of \\( x \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x = 42 \\div 7 \\).",
+            "en": "\\( x = 42 \\div 7 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "نقسم الطرفين على \\( 7 \\): \\( x = 42 \\div 7 = 6 \\). والتحقق: \\( 7 \\times 6 = 42 \\).",
+        "en": "Divide both sides by \\( 7 \\): \\( x = 42 \\div 7 = 6 \\). Check: \\( 7 \\times 6 = 42 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q08",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-EQUATIONS"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( x + 15 = 28 \\) هو:",
+        "en": "The solution of \\( x + 15 = 28 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( x = 43 \\)",
+            "en": "\\( x = 43 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج جمع \\( 28 + 15 \\). العملية العكسية للجمع هي الطرح.",
+            "en": "This adds \\( 28 + 15 \\). The inverse of addition is subtraction."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( x = 13 \\)",
+            "en": "\\( x = 13 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( x = 15 \\)",
+            "en": "\\( x = 15 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا تكرار للحد المضاف، لا حل المعادلة.",
+            "en": "This just repeats the addend; it is not the solution."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( x = 28 \\)",
+            "en": "\\( x = 28 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو الطرف الأيمن دون طرح \\( 15 \\).",
+            "en": "This is the right-hand side without subtracting \\( 15 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اطرح \\( 15 \\) من الطرفين لتبقى \\( x \\) وحدها.",
+            "en": "Subtract \\( 15 \\) from both sides to isolate \\( x \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( x = 28 - 15 \\).",
+            "en": "\\( x = 28 - 15 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( x = 28 - 15 = 13 \\). والتحقق: \\( 13 + 15 = 28 \\).",
+        "en": "\\( x = 28 - 15 = 13 \\). Check: \\( 13 + 15 = 28 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q09",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-GRAPHS"
+      ],
+      "stem": {
+        "ar": "يمثل الجدول عدد الكتب التي قرأها أربعة طلاب: سارة \\( 3 \\)، ماهر \\( 5 \\)، لينا \\( 2 \\)، فهد \\( 6 \\). من قرأ العدد الأكبر؟",
+        "en": "A table shows books read by four students: Sara \\( 3 \\), Maher \\( 5 \\), Lina \\( 2 \\), Fahd \\( 6 \\). Who read the most?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ماهر",
+            "en": "Maher"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ماهر قرأ \\( 5 \\) كتب، وهو أقل من أكبر قيمة في الجدول.",
+            "en": "Maher read \\( 5 \\) books, which is not the greatest value in the table."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "فهد",
+            "en": "Fahd"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "سارة",
+            "en": "Sara"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "سارة قرأت \\( 3 \\) كتب فقط.",
+            "en": "Sara read only \\( 3 \\) books."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لينا",
+            "en": "Lina"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لينا قرأت أقل عدد في الجدول (\\( 2 \\)).",
+            "en": "Lina read the smallest number in the table (\\( 2 \\))."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اقرأ كل قيمة في الجدول وقارنها.",
+            "en": "Read each value in the table and compare."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أكبر عدد في القائمة هو \\( 6 \\).",
+            "en": "The greatest number in the list is \\( 6 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "القيم: \\( 3, 5, 2, 6 \\). أكبرها \\( 6 \\)، وهو عدد ما قرأه فهد.",
+        "en": "The values are \\( 3, 5, 2, 6 \\). The greatest is \\( 6 \\), which is Fahd’s total."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q10",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-MEAN"
+      ],
+      "stem": {
+        "ar": "المتوسط الحسابي للأعداد \\( 8, 10, 12, 6 \\) يساوي:",
+        "en": "The arithmetic mean of \\( 8, 10, 12, 6 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 9 \\)",
+            "en": "\\( 9 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 10 \\)",
+            "en": "\\( 10 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا قد يكون الوسيط بعد الترتيب أو تقريبًا للمتوسط. اجمع كل القيم ثم اقسم على عددها \\( 4 \\).",
+            "en": "This may be a guess at the middle. Add all the values, then divide by how many there are (\\( 4 \\))."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 36 \\)",
+            "en": "\\( 36 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو المجموع فقط، ولم يُقسم على عدد القيم.",
+            "en": "This is only the sum; it was not divided by the number of values."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا أحد الأعداد أو ناتج \\( 32 \\div 4 \\) بمجموع ناقص.",
+            "en": "This is one of the data values, or a sum that missed a number, divided by \\( 4 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المتوسط = مجموع القيم ÷ عددها.",
+            "en": "Mean = sum of the values ÷ how many values there are."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المجموع \\( 8+10+12+6 \\)، ثم اقسم على \\( 4 \\).",
+            "en": "The sum is \\( 8+10+12+6 \\), then divide by \\( 4 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المجموع \\( 8+10+12+6 = 36 \\)، وعدد القيم \\( 4 \\)، فالمتوسط \\( 36 \\div 4 = 9 \\).",
+        "en": "The sum is \\( 8+10+12+6 = 36 \\). There are \\( 4 \\) values, so the mean is \\( 36 \\div 4 = 9 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q11",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-MEDIAN-MODE-RANGE"
+      ],
+      "stem": {
+        "ar": "الوسيط لمجموعة البيانات \\( 3, 9, 5, 7, 11 \\) يساوي:",
+        "en": "The median of the data set \\( 3, 9, 5, 7, 11 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 5 \\)",
+            "en": "\\( 5 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لم تُرتَّب البيانات. الوسيط هو القيمة الوسطى بعد الترتيب التصاعدي.",
+            "en": "The data were not sorted. The median is the middle value after ordering."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 9 \\)",
+            "en": "\\( 9 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 9 \\) يظهر في الوسط إذا تُركت القائمة دون ترتيب، وهذا ليس تعريف الوسيط.",
+            "en": "\\( 9 \\) sits in the middle of the unsorted list, which is not how the median is defined."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 7 \\)",
+            "en": "\\( 7 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 6 \\)",
+            "en": "\\( 6 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا متوسط أصغر وأكبر قيمة أو تقريب للمتوسط. الوسيط ليس متوسط الطرفين هنا لأن عدد القيم فردي.",
+            "en": "This looks like a midpoint of the extremes. With an odd count, the median is the single middle value."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رتّب البيانات أولًا تصاعديًا.",
+            "en": "First put the data in order from least to greatest."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بعد الترتيب خذ القيمة التي في المنتصف.",
+            "en": "Then take the value in the middle."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الترتيب: \\( 3, 5, 7, 9, 11 \\). عدد القيم فردي، فالوسيط هو القيمة الثالثة: \\( 7 \\).",
+        "en": "In order: \\( 3, 5, 7, 9, 11 \\). There are five values, so the median is the third: \\( 7 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q12",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-MEDIAN-MODE-RANGE"
+      ],
+      "stem": {
+        "ar": "المنوال لمجموعة البيانات \\( 4, 6, 4, 8, 4, 6 \\) هو:",
+        "en": "The mode of the data set \\( 4, 6, 4, 8, 4, 6 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 6 \\)",
+            "en": "\\( 6 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "العدد \\( 6 \\) تكرر مرتين، لكن هناك قيمة تكررت أكثر.",
+            "en": "\\( 6 \\) appears twice, but another value appears more often."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 8 \\) يظهر مرة واحدة فقط، فهو ليس الأكثر تكرارًا.",
+            "en": "\\( 8 \\) appears only once, so it is not the most frequent."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 4 \\)",
+            "en": "\\( 4 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 5 \\)",
+            "en": "\\( 5 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 5 \\) ليس من البيانات؛ ربما خُلط المنوال بالمتوسط أو بالمدى.",
+            "en": "\\( 5 \\) is not in the set; that may confuse the mode with the mean or range."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المنوال هو القيمة الأكثر تكرارًا.",
+            "en": "The mode is the value that appears most often."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عدّ كم مرة يظهر كل عدد.",
+            "en": "Count how many times each number appears."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 4 \\) يظهر ثلاث مرات، و\\( 6 \\) مرتين، و\\( 8 \\) مرة واحدة. إذن المنوال \\( 4 \\).",
+        "en": "\\( 4 \\) appears three times, \\( 6 \\) twice, and \\( 8 \\) once. So the mode is \\( 4 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q13",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-MEDIAN-MODE-RANGE"
+      ],
+      "stem": {
+        "ar": "مدى مجموعة البيانات \\( 12, 5, 19, 7 \\) يساوي:",
+        "en": "The range of the data set \\( 12, 5, 19, 7 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 14 \\)",
+            "en": "\\( 14 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 19 \\)",
+            "en": "\\( 19 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 19 \\) هي أكبر قيمة، أما المدى فهو الفرق بين الكبرى والصغرى.",
+            "en": "\\( 19 \\) is the greatest value; the range is the difference between the greatest and the least."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 12 \\)",
+            "en": "\\( 12 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا أحد الأعداد أو \\( 19 - 7 \\). استخدم أصغر قيمة وأكبر قيمة.",
+            "en": "This is either a data value or \\( 19 - 7 \\). Use the least and the greatest values."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 24 \\)",
+            "en": "\\( 24 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج جمع الكبرى والصغرى \\( 19 + 5 \\). المدى عملية طرح لا جمع.",
+            "en": "This adds the greatest and least (\\( 19 + 5 \\)). Range is a subtraction, not an addition."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المدى = أكبر قيمة − أصغر قيمة.",
+            "en": "Range = greatest value − least value."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أكبر قيمة \\( 19 \\) وأصغرها \\( 5 \\).",
+            "en": "The greatest is \\( 19 \\) and the least is \\( 5 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المدى \\( 19 - 5 = 14 \\).",
+        "en": "The range is \\( 19 - 5 = 14 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q14",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-DEC-COMPARE"
+      ],
+      "stem": {
+        "ar": "أي العددين أكبر: \\( 0.45 \\) أم \\( 0.405 \\)؟",
+        "en": "Which number is greater: \\( 0.45 \\) or \\( 0.405 \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 0.405 \\)",
+            "en": "\\( 0.405 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وجود رقم إضافي لا يجعل العدد أكبر تلقائيًا. قارن منزلة فمنزلة بعد محاذاة الفاصلة.",
+            "en": "An extra digit does not automatically make a number larger. Compare place by place after lining up the decimal points."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 0.45 \\)",
+            "en": "\\( 0.45 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "العددان متساويان",
+            "en": "The two numbers are equal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 0.45 = 0.450 \\) وليس \\( 0.405 \\).",
+            "en": "\\( 0.45 = 0.450 \\), which is not the same as \\( 0.405 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لا يمكن المقارنة",
+            "en": "They cannot be compared"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يمكن مقارنة أي كسرين عشريين بمحاذاة المنازل العشرية.",
+            "en": "Any two decimals can be compared by lining up place values."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حاذِ الفاصلتين واكتب \\( 0.45 \\) على صورة \\( 0.450 \\).",
+            "en": "Line up the decimal points and write \\( 0.45 \\) as \\( 0.450 \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قارن منزلة الأجزاء من مئة: \\( 5 \\) أكبر من \\( 0 \\).",
+            "en": "Compare the hundredths: \\( 5 \\) is greater than \\( 0 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 0.45 = 0.450 \\). نقارن: \\( 0.450 > 0.405 \\) لأن منزلة الأجزاء من مئة \\( 5 > 0 \\). إذن الأكبر \\( 0.45 \\).",
+        "en": "\\( 0.45 = 0.450 \\). Compare: \\( 0.450 > 0.405 \\) because the hundredths digit \\( 5 > 0 \\). So \\( 0.45 \\) is greater."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q15",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-DEC-COMPARE"
+      ],
+      "stem": {
+        "ar": "عند تقريب \\( 3.86 \\) إلى أقرب جزء من عشرة يكون الناتج:",
+        "en": "Rounded to the nearest tenth, \\( 3.86 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 3.8 \\)",
+            "en": "\\( 3.8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الرقم في منزلة الأجزاء من مئة هو \\( 6 \\) (أكبر من أو يساوي \\( 5 \\))، لذا تُرفع منزلة الأعشار.",
+            "en": "The hundredths digit is \\( 6 \\) (5 or more), so the tenths digit rounds up."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 3.9 \\)",
+            "en": "\\( 3.9 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 4.0 \\)",
+            "en": "\\( 4.0 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الرفع إلى أقرب عدد صحيح أو إلى أقرب جزء من عشرة مع زيادة زائدة. المطلوب أقرب جزء من عشرة فقط.",
+            "en": "This rounded all the way to the next whole, or over-shot the tenths place. Only the tenths place was requested."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 3.86 \\)",
+            "en": "\\( 3.86 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا العدد دون تقريب.",
+            "en": "This is the original number, not rounded."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انظر إلى منزلة الأجزاء من مئة لتقرر رفع الأعشار أو بقاءها.",
+            "en": "Look at the hundredths digit to decide whether to raise the tenths digit."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إذا كان الرقم \\( 5 \\) أو أكثر فارفع منزلة الأعشار واحدًا.",
+            "en": "If that digit is 5 or more, increase the tenths digit by one."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "منزلة الأعشار هي \\( 8 \\)، والتي بعدها \\( 6 \\ge 5 \\)، فنرفع إلى \\( 3.9 \\).",
+        "en": "The tenths digit is \\( 8 \\), and the next digit is \\( 6 \\ge 5 \\), so it rounds to \\( 3.9 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q16",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-DEC-ADD"
+      ],
+      "stem": {
+        "ar": "ناتج \\( 3.7 + 2.45 \\) يساوي:",
+        "en": "\\( 3.7 + 2.45 \\) equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 5.115 \\)",
+            "en": "\\( 5.115 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لم تُحاذَ الفاصلتان؛ جُمعت الأرقام كأنها نصوص متجاورة.",
+            "en": "The decimal points were not lined up; the digits were concatenated rather than added by place value."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 6.15 \\)",
+            "en": "\\( 6.15 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 5.52 \\)",
+            "en": "\\( 5.52 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج جمع غير محاذٍ مثل \\( 3.7 + 1.82 \\) أو إسقاط منزلة.",
+            "en": "This comes from a place-value slip, such as adding without aligning tenths and hundredths."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 6.25 \\)",
+            "en": "\\( 6.25 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسبت \\( 3.8 + 2.45 \\) أو \\( 3.7 + 2.55 \\). راجع منزلة الأجزاء من مئة.",
+            "en": "This is a near miss such as \\( 3.8 + 2.45 \\). Recheck the hundredths."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حاذِ الفاصلتين العشريتين قبل الجمع.",
+            "en": "Line up the decimal points before adding."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اكتب \\( 3.70 + 2.45 \\).",
+            "en": "Write it as \\( 3.70 + 2.45 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 3.70 + 2.45 = 6.15 \\).",
+        "en": "\\( 3.70 + 2.45 = 6.15 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q17",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-DEC-ADD"
+      ],
+      "stem": {
+        "ar": "ناتج \\( 4.2 - 1.85 \\) يساوي:",
+        "en": "\\( 4.2 - 1.85 \\) equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 2.35 \\)",
+            "en": "\\( 2.35 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 3.65 \\)",
+            "en": "\\( 3.65 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "طُرح \\( 0.85 \\) من \\( 4.2 \\) أو \\( 4.50 - 0.85 \\). حاذِ الفاصلتين: \\( 4.20 - 1.85 \\).",
+            "en": "This subtracts only part of \\( 1.85 \\). Line up the points: \\( 4.20 - 1.85 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 2.45 \\)",
+            "en": "\\( 2.45 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "خطأ في الاستلاف من منزلة الأعشار أو الأجزاء من مئة.",
+            "en": "A regrouping (borrowing) error in the tenths or hundredths."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 6.05 \\)",
+            "en": "\\( 6.05 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الجمع لا الطرح.",
+            "en": "This is the sum, not the difference."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اكتب \\( 4.2 \\) على صورة \\( 4.20 \\) وحاذِ الفاصلتين.",
+            "en": "Write \\( 4.2 \\) as \\( 4.20 \\) and line up the decimal points."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قد تحتاج إلى استلاف من منزلة الآحاد أو الأعشار.",
+            "en": "You may need to regroup from the ones or tenths."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 4.20 - 1.85 = 2.35 \\).",
+        "en": "\\( 4.20 - 1.85 = 2.35 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q18",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-DEC-MULDIV"
+      ],
+      "stem": {
+        "ar": "ناتج \\( 1.2 \\times 0.4 \\) يساوي:",
+        "en": "\\( 1.2 \\times 0.4 \\) equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 0.48 \\)",
+            "en": "\\( 0.48 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 4.8 \\)",
+            "en": "\\( 4.8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسبت \\( 12 \\times 4 = 48 \\) ثم وُضعت فاصلة واحدة فقط. هنا منزلتان عشريتان في العاملين معًا.",
+            "en": "This is \\( 12 \\times 4 = 48 \\) with only one decimal place. The factors have two decimal places in total."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 0.048 \\)",
+            "en": "\\( 0.048 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وُضعت ثلاث منازل عشرية بدل اثنتين (مجموع منازل \\( 1.2 \\) و\\( 0.4 \\) هو منزلتان).",
+            "en": "Three decimal places were used instead of two (the factors have two decimal places together)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 1.6 \\)",
+            "en": "\\( 1.6 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الجمع \\( 1.2 + 0.4 \\) لا الضرب.",
+            "en": "This is the sum \\( 1.2 + 0.4 \\), not the product."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اضرب دون فواصل أولًا: \\( 12 \\times 4 \\).",
+            "en": "First multiply without points: \\( 12 \\times 4 \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عدد المنازل العشرية في الناتج = مجموع منازل العاملين.",
+            "en": "The product has as many decimal places as the factors have together."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 12 \\times 4 = 48 \\). للعاملين منزلتان عشريتان معًا، فالناتج \\( 0.48 \\).",
+        "en": "\\( 12 \\times 4 = 48 \\). The factors have two decimal places in total, so the product is \\( 0.48 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q19",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-DEC-MULDIV"
+      ],
+      "stem": {
+        "ar": "ناتج \\( 0.25 \\times 0.4 \\) يساوي:",
+        "en": "\\( 0.25 \\times 0.4 \\) equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 1.00 \\)",
+            "en": "\\( 1.00 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج القسمة أو \\( 0.25 \\div 0.25 \\). الضرب في عدد أقل من ١ يصغّر الناتج.",
+            "en": "This looks like a quotient, not a product. Multiplying by a number less than 1 makes the result smaller."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 0.1 \\)",
+            "en": "\\( 0.1 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 0.01 \\)",
+            "en": "\\( 0.01 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وُضعت منازل زائدة. \\( 25 \\times 4 = 100 \\) مع ثلاث منازل يعطي \\( 0.100 \\) أي \\( 0.1 \\) لا \\( 0.01 \\).",
+            "en": "An extra place was inserted. \\( 25 \\times 4 = 100 \\) with three decimal places is \\( 0.100 \\), which equals \\( 0.1 \\), not \\( 0.01 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 0.65 \\)",
+            "en": "\\( 0.65 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الجمع لا الضرب.",
+            "en": "This is the sum, not the product."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( 25 \\times 4 = 100 \\)، ثم ضع مجموع المنازل العشرية (ثلاث منازل).",
+            "en": "\\( 25 \\times 4 = 100 \\), then place three decimal digits in total."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 0.100 = 0.1 \\).",
+            "en": "\\( 0.100 = 0.1 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 25 \\times 4 = 100 \\). مجموع المنازل ثلاث، فالناتج \\( 0.100 = 0.1 \\).",
+        "en": "\\( 25 \\times 4 = 100 \\). Three decimal places give \\( 0.100 = 0.1 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q20",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-DEC-MULDIV"
+      ],
+      "stem": {
+        "ar": "ناتج \\( 6.4 \\div 0.8 \\) يساوي:",
+        "en": "\\( 6.4 \\div 0.8 \\) equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 0.8 \\)",
+            "en": "\\( 0.8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج \\( 6.4 \\times 0.8 / 6.4 \\) أو خلط بين المقسوم والمقسوم عليه.",
+            "en": "This confuses the dividend and the divisor, or multiplies instead of dividing correctly."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 5.12 \\)",
+            "en": "\\( 5.12 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الضرب \\( 6.4 \\times 0.8 \\) لا القسمة.",
+            "en": "This is the product \\( 6.4 \\times 0.8 \\), not the quotient."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 0.08 \\)",
+            "en": "\\( 0.08 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُركت الفاصلة في اتجاه خاطئ. حوّل القسمة إلى \\( 64 \\div 8 \\).",
+            "en": "The decimal point was moved the wrong way. Rewrite the division as \\( 64 \\div 8 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "لجعل المقسوم عليه عددًا صحيحًا، اضرب الطرفين في \\( 10 \\).",
+            "en": "To make the divisor a whole number, multiply both numbers by \\( 10 \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تصبح العملية \\( 64 \\div 8 \\).",
+            "en": "The division becomes \\( 64 \\div 8 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "نضرب المقسوم والمقسوم عليه في \\( 10 \\): \\( 64 \\div 8 = 8 \\).",
+        "en": "Multiply dividend and divisor by \\( 10 \\): \\( 64 \\div 8 = 8 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q21",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-GCF"
+      ],
+      "stem": {
+        "ar": "القاسم المشترك الأكبر للعددين \\( 36 \\) و\\( 24 \\) هو:",
+        "en": "The greatest common factor of \\( 36 \\) and \\( 24 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 6 \\)",
+            "en": "\\( 6 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 6 \\) قاسم مشترك، لكنه ليس الأكبر. يوجد قاسم مشترك أكبر.",
+            "en": "\\( 6 \\) is a common factor, but not the greatest."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 8 \\) يقسم \\( 24 \\) ولا يقسم \\( 36 \\).",
+            "en": "\\( 8 \\) divides \\( 24 \\) but not \\( 36 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 12 \\)",
+            "en": "\\( 12 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 72 \\)",
+            "en": "\\( 72 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 72 \\) هو المضاعف المشترك الأصغر (م.م.أ) لا القاسم المشترك الأكبر.",
+            "en": "\\( 72 \\) is the least common multiple (LCM), not the greatest common factor."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اكتب عوامل كل عدد، ثم خذ أكبر عامل مشترك.",
+            "en": "List the factors of each number and take the greatest one they share."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يمكن أيضًا استخدام التحليل الأولي: خذ أصغر الأسس المشتركة.",
+            "en": "You can also use prime factors and keep the smallest shared powers."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "عوامل \\( 24 \\): \\( 1,2,3,4,6,8,12,24 \\). عوامل \\( 36 \\): \\( 1,2,3,4,6,9,12,18,36 \\). أكبر مشترك هو \\( 12 \\).",
+        "en": "Factors of \\( 24 \\): \\( 1,2,3,4,6,8,12,24 \\). Factors of \\( 36 \\): \\( 1,2,3,4,6,9,12,18,36 \\). The greatest in common is \\( 12 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q22",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-GCF"
+      ],
+      "stem": {
+        "ar": "في أبسط صورة، الكسر \\( \\dfrac{18}{24} \\) يساوي:",
+        "en": "In simplest form, the fraction \\( \\dfrac{18}{24} \\) equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\dfrac{3}{4} \\)",
+            "en": "\\( \\dfrac{3}{4} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\dfrac{9}{12} \\)",
+            "en": "\\( \\dfrac{9}{12} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "简化ّ بالكسر على \\( 2 \\) فقط. يمكن التبسيط أكثر بالقسمة على \\( 6 \\).",
+            "en": "This only cancelled a factor of \\( 2 \\). You can simplify further by dividing by \\( 6 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( \\dfrac{18}{24} \\)",
+            "en": "\\( \\dfrac{18}{24} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو الكسر دون تبسيط.",
+            "en": "This is the unsimplified fraction."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( \\dfrac{2}{3} \\)",
+            "en": "\\( \\dfrac{2}{3} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم البسط أو المقام قسمة غير متساوية، فتغّرت قيمة الكسر.",
+            "en": "The numerator and denominator were not divided by the same number, so the value changed."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اقسم البسط والمقام على ق.م.أ لهما.",
+            "en": "Divide the numerator and the denominator by their GCF."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ق.م.أ لـ \\( 18 \\) و\\( 24 \\) هو \\( 6 \\).",
+            "en": "The GCF of \\( 18 \\) and \\( 24 \\) is \\( 6 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "ق.م.أ هو \\( 6 \\)، و\\( 18 \\div 6 = 3 \\)، و\\( 24 \\div 6 = 4 \\). فالناتج \\( \\dfrac{3}{4} \\).",
+        "en": "The GCF is \\( 6 \\), and \\( 18 \\div 6 = 3 \\), \\( 24 \\div 6 = 4 \\). So the result is \\( \\dfrac{3}{4} \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q23",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-MIXED"
+      ],
+      "stem": {
+        "ar": "العدد الكسري \\( 2\\dfrac{1}{3} \\) يساوي الكسر غير الفعلي:",
+        "en": "The mixed number \\( 2\\dfrac{1}{3} \\) equals the improper fraction:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\dfrac{5}{3} \\)",
+            "en": "\\( \\dfrac{5}{3} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "جُمع \\( 2+1=3 \\) في البسط خطأً أو حُسب \\( 2 \\times 1 + 3 \\). القاعدة: اضرب الصحيح في المقام ثم اجمع البسط.",
+            "en": "This undercounts. Multiply the whole number by the denominator, then add the numerator: \\( 2 \\times 3 + 1 \\)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\dfrac{7}{3} \\)",
+            "en": "\\( \\dfrac{7}{3} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( \\dfrac{6}{3} \\)",
+            "en": "\\( \\dfrac{6}{3} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 2 \\) فقط على صورة كسر، دون إضافة البسط \\( 1 \\).",
+            "en": "This is only the whole number \\( 2 \\) as a fraction; the numerator \\( 1 \\) was left off."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( \\dfrac{3}{7} \\)",
+            "en": "\\( \\dfrac{3}{7} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكس البسط والمقام.",
+            "en": "The numerator and denominator were swapped."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كسر غير فعلي = (الصحيح × المقام + البسط) / المقام.",
+            "en": "Improper fraction = (whole × denominator + numerator) / denominator."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "احسب \\( 2 \\times 3 + 1 \\) واجعله بسطًا فوق \\( 3 \\).",
+            "en": "Compute \\( 2 \\times 3 + 1 \\) and place it over \\( 3 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 2\\dfrac{1}{3} = \\dfrac{2 \\times 3 + 1}{3} = \\dfrac{7}{3} \\).",
+        "en": "\\( 2\\dfrac{1}{3} = \\dfrac{2 \\times 3 + 1}{3} = \\dfrac{7}{3} \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q24",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-MIXED"
+      ],
+      "stem": {
+        "ar": "الكسر غير الفعلي \\( \\dfrac{11}{4} \\) يساوي العدد الكسري:",
+        "en": "The improper fraction \\( \\dfrac{11}{4} \\) equals the mixed number:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 2\\dfrac{3}{4} \\)",
+            "en": "\\( 2\\dfrac{3}{4} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 3\\dfrac{1}{4} \\)",
+            "en": "\\( 3\\dfrac{1}{4} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 4 \\times 3 = 12 \\) أكبر من \\( 11 \\). القسمة الصحيحة: \\( 11 \\div 4 = 2 \\) والباقي \\( 3 \\).",
+            "en": "\\( 4 \\times 3 = 12 \\), which is greater than \\( 11 \\). Divide: \\( 11 \\div 4 = 2 \\) remainder \\( 3 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 2\\dfrac{1}{4} \\)",
+            "en": "\\( 2\\dfrac{1}{4} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الباقي حُسب \\( 1 \\) بدلًا من \\( 3 \\).",
+            "en": "The remainder was taken as \\( 1 \\) instead of \\( 3 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 11\\dfrac{1}{4} \\)",
+            "en": "\\( 11\\dfrac{1}{4} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وُضع البسط كعدد صحيح دون قسمة.",
+            "en": "The numerator was treated as a whole number without dividing."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اقسم البسط على المقام: الناتج الصحيح هو الجزء الصحيح، والباقي هو البسط الجديد.",
+            "en": "Divide the numerator by the denominator: the quotient is the whole part, the remainder is the new numerator."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 11 \\div 4 = 2 \\) والباقي \\( 3 \\).",
+            "en": "\\( 11 \\div 4 = 2 \\) remainder \\( 3 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 11 \\div 4 = 2 \\) والباقي \\( 3 \\)، إذن \\( 2\\dfrac{3}{4} \\).",
+        "en": "\\( 11 \\div 4 = 2 \\) remainder \\( 3 \\), so \\( 2\\dfrac{3}{4} \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q25",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-LCM-COMPARE"
+      ],
+      "stem": {
+        "ar": "المضاعف المشترك الأصغر للعددين \\( 6 \\) و\\( 8 \\) هو:",
+        "en": "The least common multiple of \\( 6 \\) and \\( 8 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 16 \\)",
+            "en": "\\( 16 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 16 \\) مضاعف لـ \\( 8 \\) وليس لـ \\( 6 \\).",
+            "en": "\\( 16 \\) is a multiple of \\( 8 \\) but not of \\( 6 \\)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 24 \\)",
+            "en": "\\( 24 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 48 \\)",
+            "en": "\\( 48 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 48 \\) مضاعف مشترك لكنه ليس الأصغر (\\( 24 \\) أصغر منه).",
+            "en": "\\( 48 \\) is a common multiple, but not the least (\\( 24 \\) is smaller)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 2 \\) هو قاسم مشترك لا مضاعف مشترك.",
+            "en": "\\( 2 \\) is a common factor, not a common multiple."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المضاعفات المشتركة هي أعداد يقبل كل من العددين قسمتها.",
+            "en": "Common multiples are numbers that both given numbers divide."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مضاعفات \\( 6 \\): \\( 6,12,18,24,\\ldots \\) ومضاعفات \\( 8 \\): \\( 8,16,24,\\ldots \\).",
+            "en": "Multiples of \\( 6 \\): \\( 6,12,18,24,\\ldots \\); of \\( 8 \\): \\( 8,16,24,\\ldots \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "أصغر عدد يظهر في قائمتي المضاعفات معًا هو \\( 24 \\). (أو: \\( 6=2\\times 3 \\)، \\( 8=2^3 \\)، فم.م.أ = \\( 2^3 \\times 3 = 24 \\)).",
+        "en": "The smallest number in both lists is \\( 24 \\). (Or: \\( 6=2\\times 3 \\), \\( 8=2^3 \\), so the LCM is \\( 2^3 \\times 3 = 24 \\).)"
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q26",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6M-T1-LCM-COMPARE",
+        "G6M-T1-FRAC-DEC"
+      ],
+      "stem": {
+        "ar": "أي الكسرين أكبر: \\( \\dfrac{5}{8} \\) أم \\( \\dfrac{3}{5} \\)؟",
+        "en": "Which fraction is greater: \\( \\dfrac{5}{8} \\) or \\( \\dfrac{3}{5} \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( \\dfrac{3}{5} \\)",
+            "en": "\\( \\dfrac{3}{5} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مقارنة البسطين أو المقامين منفردين مضللة. وحّد المقامين أو حوّل إلى عشري.",
+            "en": "Comparing numerators or denominators alone is misleading. Use a common denominator or convert to decimals."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( \\dfrac{5}{8} \\)",
+            "en": "\\( \\dfrac{5}{8} \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الكسران متساويان",
+            "en": "The two fractions are equal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( \\dfrac{5}{8} = 0.625 \\) و\\( \\dfrac{3}{5} = 0.6 \\)، فهما غير متساويين.",
+            "en": "\\( \\dfrac{5}{8} = 0.625 \\) and \\( \\dfrac{3}{5} = 0.6 \\), so they are not equal."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لا يمكن المقارنة",
+            "en": "They cannot be compared"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يمكن مقارنة أي كسرين بتوحيد المقام أو بالتحويل إلى عشري.",
+            "en": "Any two fractions can be compared with a common denominator or as decimals."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وحّد المقام باستخدام م.م.أ لـ \\( 8 \\) و\\( 5 \\)، وهو \\( 40 \\).",
+            "en": "Use a common denominator — the LCM of \\( 8 \\) and \\( 5 \\) is \\( 40 \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أو احسب \\( 5 \\div 8 \\) و\\( 3 \\div 5 \\).",
+            "en": "Or compute \\( 5 \\div 8 \\) and \\( 3 \\div 5 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( \\dfrac{5}{8} = \\dfrac{25}{40} \\) و\\( \\dfrac{3}{5} = \\dfrac{24}{40} \\). بما أن \\( 25 > 24 \\) فإن \\( \\dfrac{5}{8} \\) أكبر. (أو: \\( 0.625 > 0.6 \\)).",
+        "en": "\\( \\dfrac{5}{8} = \\dfrac{25}{40} \\) and \\( \\dfrac{3}{5} = \\dfrac{24}{40} \\). Since \\( 25 > 24 \\), \\( \\dfrac{5}{8} \\) is greater. (Or: \\( 0.625 > 0.6 \\).)"
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q27",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-METRIC"
+      ],
+      "stem": {
+        "ar": "\\( 3.5 \\) كم تساوي كم مترًا؟",
+        "en": "\\( 3.5 \\) km equals how many metres?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 350 \\) م",
+            "en": "\\( 350 \\) m"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُولت كأن \\( 1 \\) كم = \\( 100 \\) م. الصحيح: \\( 1 \\) كم = \\( 1000 \\) م.",
+            "en": "This treats \\( 1 \\) km as \\( 100 \\) m. In fact \\( 1 \\) km = \\( 1000 \\) m."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 3500 \\) م",
+            "en": "\\( 3500 \\) m"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 35000 \\) م",
+            "en": "\\( 35000 \\) m"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ضُرب في \\( 10000 \\) أو حُركت الفاصلة زيادة. اضرب في \\( 1000 \\) فقط.",
+            "en": "This multiplies by \\( 10000 \\). Multiply by \\( 1000 \\) only."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 0.0035 \\) م",
+            "en": "\\( 0.0035 \\) m"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم على \\( 1000 \\) بدل أن يُضرب. التحويل من وحدة أكبر إلى أصغر يكون بضرب.",
+            "en": "This divides by \\( 1000 \\) instead of multiplying. Going from a larger unit to a smaller one, you multiply."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( 1 \\) كم = \\( 1000 \\) م.",
+            "en": "\\( 1 \\) km = \\( 1000 \\) m."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اضرب \\( 3.5 \\times 1000 \\).",
+            "en": "Multiply \\( 3.5 \\times 1000 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 3.5 \\times 1000 = 3500 \\) مترًا.",
+        "en": "\\( 3.5 \\times 1000 = 3500 \\) metres."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q28",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-METRIC"
+      ],
+      "stem": {
+        "ar": "\\( 2.4 \\) كغ تساوي كم غرامًا؟",
+        "en": "\\( 2.4 \\) kg equals how many grams?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 240 \\) غ",
+            "en": "\\( 240 \\) g"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُولت كأن \\( 1 \\) كغ = \\( 100 \\) غ. الصحيح \\( 1 \\) كغ = \\( 1000 \\) غ.",
+            "en": "This treats \\( 1 \\) kg as \\( 100 \\) g. In fact \\( 1 \\) kg = \\( 1000 \\) g."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 24 \\) غ",
+            "en": "\\( 24 \\) g"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُذفت أصفار أو حُركت الفاصلة مرتين فقط.",
+            "en": "Too many zeros were dropped, or the point was moved only two places."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 2400 \\) غ",
+            "en": "\\( 2400 \\) g"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 0.0024 \\) غ",
+            "en": "\\( 0.0024 \\) g"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم على \\( 1000 \\) بدل الضرب.",
+            "en": "This divides by \\( 1000 \\) instead of multiplying."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( 1 \\) كغ = \\( 1000 \\) غ.",
+            "en": "\\( 1 \\) kg = \\( 1000 \\) g."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اضرب \\( 2.4 \\times 1000 \\).",
+            "en": "Multiply \\( 2.4 \\times 1000 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 2.4 \\times 1000 = 2400 \\) غرامًا.",
+        "en": "\\( 2.4 \\times 1000 = 2400 \\) grams."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q29",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-METRIC"
+      ],
+      "stem": {
+        "ar": "\\( 1.5 \\) لتر تساوي كم ملليلترًا؟",
+        "en": "\\( 1.5 \\) litres equals how many millilitres?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 1500 \\) مل",
+            "en": "\\( 1500 \\) mL"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 150 \\) مل",
+            "en": "\\( 150 \\) mL"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ضُرب في \\( 100 \\) لا في \\( 1000 \\).",
+            "en": "This multiplies by \\( 100 \\) instead of \\( 1000 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 15 \\) مل",
+            "en": "\\( 15 \\) mL"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُركت الفاصلة مرتين فقط.",
+            "en": "The decimal point was moved only two places."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 0.0015 \\) مل",
+            "en": "\\( 0.0015 \\) mL"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم على \\( 1000 \\) بدل الضرب. الملليلتر أصغر من اللتر.",
+            "en": "This divides by \\( 1000 \\). A millilitre is smaller than a litre, so you multiply."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( 1 \\) لتر = \\( 1000 \\) مل.",
+            "en": "\\( 1 \\) L = \\( 1000 \\) mL."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اضرب \\( 1.5 \\times 1000 \\).",
+            "en": "Multiply \\( 1.5 \\times 1000 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 1.5 \\times 1000 = 1500 \\) ملليلترًا.",
+        "en": "\\( 1.5 \\times 1000 = 1500 \\) millilitres."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q30",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-METRIC"
+      ],
+      "stem": {
+        "ar": "\\( 250 \\) سم تساوي كم مترًا؟",
+        "en": "\\( 250 \\) cm equals how many metres?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 25 \\) م",
+            "en": "\\( 25 \\) m"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم على \\( 10 \\) فقط. بما أن \\( 1 \\) م = \\( 100 \\) سم فاقسم على \\( 100 \\).",
+            "en": "This divides by \\( 10 \\) only. Since \\( 1 \\) m = \\( 100 \\) cm, divide by \\( 100 \\)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 2.5 \\) م",
+            "en": "\\( 2.5 \\) m"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 0.25 \\) م",
+            "en": "\\( 0.25 \\) m"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قُسم على \\( 1000 \\) (كأن التحويل من ملم أو كم).",
+            "en": "This divides by \\( 1000 \\), as if converting millimetres or kilometres."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 25000 \\) م",
+            "en": "\\( 25000 \\) m"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ضُرب في \\( 100 \\) بدل القسمة. التحويل من وحدة أصغر إلى أكبر يكون بقسمة.",
+            "en": "This multiplies by \\( 100 \\). Going from a smaller unit to a larger one, you divide."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( 1 \\) م = \\( 100 \\) سم.",
+            "en": "\\( 1 \\) m = \\( 100 \\) cm."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اقسم \\( 250 \\div 100 \\).",
+            "en": "Divide \\( 250 \\div 100 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 250 \\div 100 = 2.5 \\) مترًا.",
+        "en": "\\( 250 \\div 100 = 2.5 \\) metres."
+      },
+      "points": 1
+    }
+  ]
+}

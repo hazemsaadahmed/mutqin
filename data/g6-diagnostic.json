@@ -1,0 +1,984 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g6-diagnostic",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "تشخيص مجاني قصير — الصف السادس (مواد مختلطة)",
+      "en": "Free short diagnostic — Grade 6 (mixed subjects)"
+    },
+    "subtitle": {
+      "ar": "عشرة أسئلة أصلية من الرياضيات والعلوم ولغتي والإنجليزية",
+      "en": "Ten original questions from mathematics, science, Arabic, and English"
+    },
+    "grade": 6,
+    "gradeLabel": {
+      "ar": "الصف السادس الابتدائي",
+      "en": "Grade 6"
+    },
+    "stage": "elementary",
+    "subject": "diagnostic",
+    "subjectLabel": {
+      "ar": "تشخيص مختلط",
+      "en": "Mixed diagnostic"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "اختبار قصير مجاني لمعرفة نقطة البداية قبل اختبارات نهاية الفصل: ثلاثة أسئلة رياضيات، وثلاثة علوم، واثنان في لغتي، واثنان في الإنجليزية.",
+      "en": "A short free check of your starting point before end-of-term exams: three mathematics items, three science, two Arabic, and two English."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 720,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G6M-T1-EXPONENTS",
+      "label": {
+        "ar": "القوى والأسس",
+        "en": "Powers and exponents"
+      },
+      "chapter": {
+        "ar": "الرياضيات — الجبر",
+        "en": "Mathematics — algebra"
+      }
+    },
+    {
+      "id": "G6M-T1-MEAN",
+      "label": {
+        "ar": "المتوسط الحسابي",
+        "en": "Arithmetic mean"
+      },
+      "chapter": {
+        "ar": "الرياضيات — الإحصاء",
+        "en": "Mathematics — statistics"
+      }
+    },
+    {
+      "id": "G6M-T1-DEC-MULDIV",
+      "label": {
+        "ar": "ضرب الكسور العشرية وقسمتها",
+        "en": "Multiply and divide decimals"
+      },
+      "chapter": {
+        "ar": "الرياضيات — الكسور العشرية",
+        "en": "Mathematics — decimals"
+      }
+    },
+    {
+      "id": "G6S-T1-CELL-THEORY",
+      "label": {
+        "ar": "نظرية الخلية",
+        "en": "Cell theory"
+      },
+      "chapter": {
+        "ar": "العلوم — الخلايا",
+        "en": "Science — cells"
+      }
+    },
+    {
+      "id": "G6S-T1-FOOD-WEB",
+      "label": {
+        "ar": "السلاسل الغذائية",
+        "en": "Food chains"
+      },
+      "chapter": {
+        "ar": "العلوم — الأنظمة البيئية",
+        "en": "Science — ecosystems"
+      }
+    },
+    {
+      "id": "G6S-T1-PHOTOSYNTHESIS",
+      "label": {
+        "ar": "البناء الضوئي",
+        "en": "Photosynthesis"
+      },
+      "chapter": {
+        "ar": "العلوم — عمليات الحياة في النباتات",
+        "en": "Science — plant life processes"
+      }
+    },
+    {
+      "id": "G6A-T1-KANA",
+      "label": {
+        "ar": "كان وأخواتها",
+        "en": "Kana and its sisters"
+      },
+      "chapter": {
+        "ar": "لغتي — التراكيب",
+        "en": "Arabic — grammar"
+      }
+    },
+    {
+      "id": "G6A-T1-HAMZA-WASL-QAT",
+      "label": {
+        "ar": "همزتا الوصل والقطع",
+        "en": "Connecting and cutting hamza"
+      },
+      "chapter": {
+        "ar": "لغتي — الإملاء",
+        "en": "Arabic — spelling"
+      }
+    },
+    {
+      "id": "G6E-T1-PASSIVE",
+      "label": {
+        "ar": "المبني للمجهول في المضارع",
+        "en": "Present simple passive"
+      },
+      "chapter": {
+        "ar": "الإنجليزية — الوحدة ١",
+        "en": "English — Unit 1"
+      }
+    },
+    {
+      "id": "G6E-T1-CONDITIONAL",
+      "label": {
+        "ar": "الشرط الأول",
+        "en": "First conditional"
+      },
+      "chapter": {
+        "ar": "الإنجليزية — الوحدة ٢",
+        "en": "English — Unit 2"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G6D-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6M-T1-EXPONENTS"
+      ],
+      "stem": {
+        "ar": "ما قيمة المقدار \\( 6^2 \\)؟",
+        "en": "What is the value of \\( 6^2 \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 12 \\)",
+            "en": "\\( 12 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا حاصل ضرب \\( 6 \\times 2 \\). الأس يعني ضرب الأساس في نفسه.",
+            "en": "This is \\( 6 \\times 2 \\). An exponent means multiplying the base by itself."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 36 \\)",
+            "en": "\\( 36 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 64 \\)",
+            "en": "\\( 64 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 8^2 \\) أو \\( 4^3 \\)، لا \\( 6^2 \\).",
+            "en": "This is \\( 8^2 \\) or \\( 4^3 \\), not \\( 6^2 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الجمع \\( 6 + 2 \\).",
+            "en": "This is the sum \\( 6 + 2 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( 6^2 = 6 \\times 6 \\).",
+            "en": "\\( 6^2 = 6 \\times 6 \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "احسب حاصل الضرب.",
+            "en": "Compute the product."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 6^2 = 6 \\times 6 = 36 \\).",
+        "en": "\\( 6^2 = 6 \\times 6 = 36 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6D-Q02",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-MEAN"
+      ],
+      "stem": {
+        "ar": "المتوسط الحسابي للأعداد \\( 4, 9, 5, 6 \\) يساوي:",
+        "en": "The arithmetic mean of \\( 4, 9, 5, 6 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 6 \\)",
+            "en": "\\( 6 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 24 \\)",
+            "en": "\\( 24 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا المجموع دون قسمة على عدد القيم \\( 4 \\).",
+            "en": "This is the sum, not divided by the four values."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 5 \\)",
+            "en": "\\( 5 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا قد يكون تخمينًا للوسيط من قائمة غير مرتبة، أو مجموعًا ناقصًا مقسومًا على \\( 4 \\).",
+            "en": "This may be a guess at a middle value, or a short sum divided by \\( 4 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 9 \\)",
+            "en": "\\( 9 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 9 \\) أكبر قيمة، لا المتوسط.",
+            "en": "\\( 9 \\) is the greatest value, not the mean."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المتوسط = المجموع ÷ عدد القيم.",
+            "en": "Mean = sum ÷ number of values."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اجمع \\( 4+9+5+6 \\) ثم اقسم على \\( 4 \\).",
+            "en": "Add \\( 4+9+5+6 \\), then divide by \\( 4 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المجموع \\( 24 \\)، و\\( 24 \\div 4 = 6 \\).",
+        "en": "The sum is \\( 24 \\), and \\( 24 \\div 4 = 6 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6D-Q03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6M-T1-DEC-MULDIV"
+      ],
+      "stem": {
+        "ar": "ناتج \\( 2.5 \\times 0.3 \\) يساوي:",
+        "en": "\\( 2.5 \\times 0.3 \\) equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 0.75 \\)",
+            "en": "\\( 0.75 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 7.5 \\)",
+            "en": "\\( 7.5 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وُضعت فاصلة واحدة فقط بعد \\( 25 \\times 3 = 75 \\). مجموع المنازل اثنتان.",
+            "en": "Only one decimal place was used after \\( 25 \\times 3 = 75 \\). The factors have two decimal places in total."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 2.8 \\)",
+            "en": "\\( 2.8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الجمع \\( 2.5 + 0.3 \\).",
+            "en": "This is the sum \\( 2.5 + 0.3 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 0.075 \\)",
+            "en": "\\( 0.075 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وُضعت ثلاث منازل بدل اثنتين.",
+            "en": "Three decimal places were used instead of two."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اضرب \\( 25 \\times 3 = 75 \\) أولًا.",
+            "en": "First multiply \\( 25 \\times 3 = 75 \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مجموع المنازل العشرية في العاملين اثنتان، فالناتج \\( 0.75 \\).",
+            "en": "The factors have two decimal places in total, so the product is \\( 0.75 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 25 \\times 3 = 75 \\). منزلتان عشريتان → \\( 0.75 \\).",
+        "en": "\\( 25 \\times 3 = 75 \\). Two decimal places → \\( 0.75 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6D-Q04",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-CELL-THEORY"
+      ],
+      "stem": {
+        "ar": "أي العبارات توافق نظرية الخلية؟",
+        "en": "Which statement agrees with cell theory?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تنشأ الخلايا من خلايا سابقة",
+            "en": "Cells arise from pre-existing cells"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "المخلوقات الحية لا تحتوي خلايا أبدًا",
+            "en": "Living things never contain cells"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النظرية تقول إن جميع المخلوقات الحية تتكون من خلية أو أكثر.",
+            "en": "The theory says all living things are made of one or more cells."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الخلايا تظهر من حجر فجأة فقط",
+            "en": "Cells appear suddenly only from stone"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الخلايا تنشأ من خلايا سابقة، لا من حجر فجأة.",
+            "en": "Cells arise from pre-existing cells, not suddenly from stone."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الخلية ليست وحدة بناء لأي مخلوق",
+            "en": "The cell is not a building unit of any organism"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الخلية وحدة البناء والوظيفة في المخلوقات الحية.",
+            "en": "The cell is the basic unit of structure and function in living things."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نظرية الخلية ثلاث أفكار رئيسة.",
+            "en": "Cell theory has three main ideas."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إحداها أن الخلايا تأتي من خلايا قبلها.",
+            "en": "One of them is that cells come from earlier cells."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "من أفكار نظرية الخلية أن الخلايا تنشأ من خلايا سابقة، وأن كل مخلوق حي يتكون من خلية أو أكثر، وأن الخلية وحدة البناء والوظيفة.",
+        "en": "Cell theory includes that cells arise from pre-existing cells, that every living thing is made of one or more cells, and that the cell is the unit of structure and function."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6D-Q05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-FOOD-WEB"
+      ],
+      "stem": {
+        "ar": "في السلسلة: عشب → أرنب → ثعلب، الأرنب يُعد:",
+        "en": "In the chain grass → rabbit → fox, the rabbit is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "منتجًا يصنع غذاءه من الضوء",
+            "en": "A producer that makes its food from light"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المنتج هنا هو العشب. الأرنب مستهلك يتغذى على النبات.",
+            "en": "The producer here is the grass. The rabbit is a consumer that eats the plant."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مستهلكًا يتغذى على النبات",
+            "en": "A consumer that feeds on the plant"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مصدر ضوء للسلسلة",
+            "en": "A light source for the chain"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مصدر الضوء هو الشمس، لا الأرنب.",
+            "en": "The light source is the Sun, not the rabbit."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "محللًا للصخور فقط",
+            "en": "A decomposer of rocks only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الأرنب حيوان مستهلك، لا محلل للصخور.",
+            "en": "The rabbit is a consumer animal, not a decomposer of rocks."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المنتج يصنع الغذاء، والمستهلك يأكل مخلوقًا آخر.",
+            "en": "A producer makes food; a consumer eats another organism."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "العشب منتج، والأرنب يأكله فهو مستهلك.",
+            "en": "Grass is a producer; the rabbit eats it, so the rabbit is a consumer."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الأرنب مستهلك (عاشب) في هذه السلسلة، والعشب منتج، والثعلب مستهلك آخر.",
+        "en": "The rabbit is a consumer (a herbivore) in this chain; the grass is a producer, and the fox is another consumer."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6D-Q06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-PHOTOSYNTHESIS"
+      ],
+      "stem": {
+        "ar": "أي مجموعة تمثّل نواتج البناء الضوئي؟",
+        "en": "Which pair represents the products of photosynthesis?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "سكر (غذاء) وأكسجين",
+            "en": "Sugar (food) and oxygen"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "رمل وملح فقط",
+            "en": "Sand and salt only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الرمل والملح ليسا نواتج البناء الضوئي.",
+            "en": "Sand and salt are not products of photosynthesis."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ظلام وضوضاء",
+            "en": "Darkness and noise"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست نواتج العملية.",
+            "en": "These are not products of the process."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ثاني أكسيد الكربون فقط من غير ضوء",
+            "en": "Carbon dioxide only, with no light involved"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ثاني أكسيد الكربون من مواد البناء الضوئي الداخلة، لا ناتجه وحده، والضوء لازم.",
+            "en": "Carbon dioxide is an input of photosynthesis, not its sole product, and light is required."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المواد الداخلة: ضوء، ماء، ثاني أكسيد الكربون.",
+            "en": "Inputs: light, water, carbon dioxide."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "النواتج الشائعة: غذاء (سكر) وأكسجين.",
+            "en": "Typical products: food (sugar) and oxygen."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "البناء الضوئي ينتج غذاءً (سكرًا) وأكسجينًا.",
+        "en": "Photosynthesis produces food (sugar) and oxygen."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6D-Q07",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-KANA"
+      ],
+      "stem": {
+        "ar": "في الجملة «صار الحلمُ حقيقةً» خبر صار هو:",
+        "en": "In the sentence sara al-hulmu haqiqatan (‘the dream became a reality’), the khabar of sara is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الحلمُ",
+            "en": "al-hulmu (the dream)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحلمُ اسم صار المرفوع.",
+            "en": "Al-hulmu is the nominative ism of sara."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "حقيقةً",
+            "en": "haqiqatan (a reality)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "صار فقط",
+            "en": "sara only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صار فعل ناسخ، وليست هي الخبر.",
+            "en": "Sara is the copular verb, not the khabar."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لا يوجد خبر",
+            "en": "There is no khabar"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صار من أخوات كان وتحتاج إلى اسم وخبر.",
+            "en": "Sara is one of kana’s sisters and needs an ism and a khabar."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صار من أخوات كان: ترفع الاسم وتنصب الخبر.",
+            "en": "Sara is one of kana’s sisters: it raises the ism and sets the khabar in the accusative."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المنصوب «حقيقةً» هو الخبر.",
+            "en": "The accusative haqiqatan is the khabar."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "اسم صار «الحلمُ» مرفوع، وخبرها «حقيقةً» منصوب.",
+        "en": "The ism of sara is the nominative al-hulmu, and its khabar is the accusative haqiqatan."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6D-Q08",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-WASL-QAT"
+      ],
+      "stem": {
+        "ar": "همزة كلمة «إلى» هي:",
+        "en": "The hamza of the word ila (‘to’) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "همزة قطع تُكتب وتُنطق",
+            "en": "A cutting hamza that is written and pronounced"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "همزة وصل تسقط في الوصل كهمزة «ابن» دائمًا بنفس الحكم",
+            "en": "A connecting hamza that is dropped in connected speech, with the same rule as ibn in every case"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "«إلى» حرف همزته همزة قطع (إلَى)، بخلاف ابن واسم.",
+            "en": "Ila is a particle whose hamza is a cutting hamza, unlike ibn and ism."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "همزة متطرفة في آخر الكلمة فقط",
+            "en": "A final hamza at the end of the word only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الهمزة المقصودة في أول «إلى»، وهي همزة قطع مكسورة تحت الألف، لا همزة متطرفة.",
+            "en": "The hamza in question is at the beginning of ila — a cutting hamza with kasra under the alif — not a final hamza."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ليست همزة بل تاء مفتوحة",
+            "en": "Not a hamza at all, but an open ta’"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أول الكلمة همزة تحت الألف.",
+            "en": "The word begins with a hamza under the alif."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الحروف (مثل إلى، أو، إنّ في مواضعها) همزتها غالبًا همزة قطع.",
+            "en": "Particles such as ila, aw, and inna typically begin with a cutting hamza."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "همزة القطع تثبت نطقًا في الوصل والابتداء.",
+            "en": "A cutting hamza is pronounced both in connected speech and at the start."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«إلى» همزتها همزة قطع مكسورة تُكتب تحت الألف وتُنطق.",
+        "en": "Ila has a cutting hamza with kasra, written under the alif and pronounced."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6D-Q09",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6E-T1-PASSIVE"
+      ],
+      "stem": {
+        "ar": "أكمل: “Arabic ______ in this classroom.”",
+        "en": "Complete: “Arabic ______ in this classroom.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "is spoken",
+            "en": "is spoken"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "are spoken",
+            "en": "are spoken"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "Arabic مفرد، فيحتاج is.",
+            "en": "Arabic is singular, so it takes is."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "is speak",
+            "en": "is speak"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد is نحتاج spoken.",
+            "en": "After is we need spoken."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "speaking",
+            "en": "speaking"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "speaking لا تكوّن وحدها مبنيًا للمجهول في المضارع.",
+            "en": "Speaking alone does not form a present simple passive."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المبني للمجهول في المضارع: is/are + التصريف الثالث.",
+            "en": "Present simple passive: is/are + past participle."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "Arabic مفرد → is spoken.",
+            "en": "Arabic is singular → is spoken."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Arabic is spoken in this classroom.",
+        "en": "Arabic is spoken in this classroom."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6D-Q10",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6E-T1-CONDITIONAL"
+      ],
+      "stem": {
+        "ar": "أكمل الشرط الأول: “If we hurry, we ______ the bus.”",
+        "en": "Complete the first conditional: “If we hurry, we ______ the bus.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "will catch",
+            "en": "will catch"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "caught",
+            "en": "caught"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "caught ماضٍ، والشرط الأول للمستقبل الممكن.",
+            "en": "Caught is past; the first conditional is for a possible future."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "catches",
+            "en": "catches"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع we لا نقول catches، والجواب يحتاج will catch.",
+            "en": "We do not use catches with we, and the result needs will catch."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "are catch",
+            "en": "are catch"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صيغة غير صحيحة.",
+            "en": "This form is not grammatical."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الشرط الأول: If + مضارع، will + فعل.",
+            "en": "First conditional: If + present, will + verb."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "we hurry → we will catch.",
+            "en": "We hurry → we will catch."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "If we hurry, we will catch the bus.",
+        "en": "If we hurry, we will catch the bus."
+      },
+      "points": 1
+    }
+  ]
+}

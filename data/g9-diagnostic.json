@@ -1,0 +1,984 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g9-diagnostic",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "تشخيص مجاني قصير — الصف الثالث المتوسط (مواد مختلطة)",
+      "en": "Free short diagnostic — Grade 9 (3rd Intermediate, mixed subjects)"
+    },
+    "subtitle": {
+      "ar": "عشرة أسئلة أصلية من الرياضيات والعلوم ولغتي والإنجليزية",
+      "en": "Ten original questions from mathematics, science, Arabic, and English"
+    },
+    "grade": 9,
+    "gradeLabel": {
+      "ar": "الصف الثالث المتوسط",
+      "en": "Grade 9 (3rd Intermediate)"
+    },
+    "stage": "intermediate",
+    "subject": "diagnostic",
+    "subjectLabel": {
+      "ar": "تشخيص مختلط",
+      "en": "Mixed diagnostic"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "اختبار قصير مجاني لمعرفة نقطة البداية قبل اختبارات نهاية الفصل: ثلاثة أسئلة رياضيات، وثلاثة علوم، واثنان في لغتي، واثنان في الإنجليزية. الأسئلة مستقلة عن بنك الثلاثين في كل مادة.",
+      "en": "A short free check of your starting point before end-of-term exams: three mathematics items, three science, two Arabic, and two English. The items are independent of each subject’s 30-question bank."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 720,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G9M-T1-MULTI-STEP",
+      "label": {
+        "ar": "حل معادلات متعددة الخطوات",
+        "en": "Solve multi-step equations"
+      },
+      "chapter": {
+        "ar": "الرياضيات — المعادلات",
+        "en": "Mathematics — equations"
+      }
+    },
+    {
+      "id": "G9M-T1-SLOPE",
+      "label": {
+        "ar": "الميل ومعدل التغير",
+        "en": "Slope and rate of change"
+      },
+      "chapter": {
+        "ar": "الرياضيات — العلاقات الخطية",
+        "en": "Mathematics — linear relations"
+      }
+    },
+    {
+      "id": "G9M-T1-ARITH-SEQ",
+      "label": {
+        "ar": "المتتاليات الحسابية",
+        "en": "Arithmetic sequences as linear functions"
+      },
+      "chapter": {
+        "ar": "الرياضيات — المتتاليات",
+        "en": "Mathematics — sequences"
+      }
+    },
+    {
+      "id": "G9S-T1-QUAKE-VOLCANO",
+      "label": {
+        "ar": "الزلازل والبراكين",
+        "en": "Earthquakes and volcanoes"
+      },
+      "chapter": {
+        "ar": "العلوم — الأرض",
+        "en": "Science — Earth"
+      }
+    },
+    {
+      "id": "G9S-T1-CELL-ACT",
+      "label": {
+        "ar": "أنشطة الخلية",
+        "en": "Cell activities"
+      },
+      "chapter": {
+        "ar": "العلوم — الخلية",
+        "en": "Science — the cell"
+      }
+    },
+    {
+      "id": "G9S-T1-ATOMIC-NUM",
+      "label": {
+        "ar": "العدد الذري وعدد الكتلة",
+        "en": "Atomic number and mass number"
+      },
+      "chapter": {
+        "ar": "العلوم — الذرة",
+        "en": "Science — the atom"
+      }
+    },
+    {
+      "id": "G9A-T1-ALIF-LAYYINA",
+      "label": {
+        "ar": "الألف اللينة",
+        "en": "The flexible alif"
+      },
+      "chapter": {
+        "ar": "لغتي — الإملاء",
+        "en": "Arabic — spelling"
+      }
+    },
+    {
+      "id": "G9A-T1-ISM-FAIL",
+      "label": {
+        "ar": "اسم الفاعل",
+        "en": "The active participle"
+      },
+      "chapter": {
+        "ar": "لغتي — الصرف",
+        "en": "Arabic — morphology"
+      }
+    },
+    {
+      "id": "G9E-T1-QUANTITY",
+      "label": {
+        "ar": "الكمية (much / many)",
+        "en": "Quantity (much / many)"
+      },
+      "chapter": {
+        "ar": "الإنجليزية — الوحدة ٤",
+        "en": "English — Unit 4"
+      }
+    },
+    {
+      "id": "G9E-T1-INDIRECT",
+      "label": {
+        "ar": "الأسئلة غير المباشرة",
+        "en": "Indirect questions"
+      },
+      "chapter": {
+        "ar": "الإنجليزية — الوحدة ٦",
+        "en": "English — Unit 6"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G9D-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9M-T1-MULTI-STEP"
+      ],
+      "stem": {
+        "ar": "حل المعادلة \\( 2x - 5 = 9 \\) هو:",
+        "en": "The solution of the equation \\( 2x - 5 = 9 \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 4 \\)",
+            "en": "\\( 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج \\( 9 - 5 \\) دون إعادة الـ \\( 5 \\) إلى الطرف الآخر ثم القسمة على \\( 2 \\). بعد جمع \\( 5 \\) يصير \\( 2x = 14 \\).",
+            "en": "This is \\( 9 - 5 \\), without moving \\( 5 \\) to the other side and then dividing by \\( 2 \\). After adding \\( 5 \\) we have \\( 2x = 14 \\)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 7 \\)",
+            "en": "\\( 7 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 14 \\)",
+            "en": "\\( 14 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 2x \\) بعد جمع \\( 5 \\)، لا قيمة \\( x \\). يجب قسمة الطرفين على \\( 2 \\).",
+            "en": "This is \\( 2x \\) after adding \\( 5 \\), not the value of \\( x \\). Both sides must still be divided by \\( 2 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ربما قُسم \\( 9-5=4 \\) على \\( 2 \\). الخطوة الصحيحة: أضف \\( 5 \\) أولًا فتحصل على \\( 14 \\)، ثم اقسم.",
+            "en": "Perhaps \\( 9-5=4 \\) was divided by \\( 2 \\). The correct step is to add \\( 5 \\) first, getting \\( 14 \\), then divide."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اعزل الحد الذي فيه \\( x \\): أضف \\( 5 \\) إلى الطرفين.",
+            "en": "Isolate the term with \\( x \\): add \\( 5 \\) to both sides."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تحصّل على \\( 2x = 14 \\)، ثم اقسم على \\( 2 \\).",
+            "en": "You get \\( 2x = 14 \\), then divide by \\( 2 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 2x - 5 = 9 \\). نجمع \\( 5 \\): \\( 2x = 14 \\). نقسم على \\( 2 \\): \\( x = 7 \\).",
+        "en": "\\( 2x - 5 = 9 \\). Add \\( 5 \\): \\( 2x = 14 \\). Divide by \\( 2 \\): \\( x = 7 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9D-Q02",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-SLOPE"
+      ],
+      "stem": {
+        "ar": "ميل المستقيم المار بالنقطتين \\( (3, 1) \\) و\\( (7, 13) \\) يساوي:",
+        "en": "The slope of the line through \\( (3, 1) \\) and \\( (7, 13) \\) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 3 \\)",
+            "en": "\\( 3 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 4 \\)",
+            "en": "\\( 4 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا فرق السينيّن \\( 7-3 \\) فقط، دون قسمة فرق الصاديّن عليه.",
+            "en": "This is only the run \\( 7-3 \\), without dividing the rise by it."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 12 \\)",
+            "en": "\\( 12 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا فرق الصاديّن \\( 13-1 \\) دون القسمة على \\( 4 \\).",
+            "en": "This is the rise \\( 13-1 \\) without dividing by \\( 4 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( \\dfrac{1}{3} \\)",
+            "en": "\\( \\dfrac{1}{3} \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عُكس الميل: قُسم فرق السينيّن على فرق الصاديّن.",
+            "en": "The slope was inverted: the run was divided by the rise."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الميل \\( m = \\dfrac{y_2-y_1}{x_2-x_1} \\).",
+            "en": "Slope \\( m = \\dfrac{y_2-y_1}{x_2-x_1} \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "احسب \\( (13-1)/(7-3) \\).",
+            "en": "Compute \\( (13-1)/(7-3) \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( m = \\dfrac{13-1}{7-3} = \\dfrac{12}{4} = 3 \\).",
+        "en": "\\( m = \\dfrac{13-1}{7-3} = \\dfrac{12}{4} = 3 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9D-Q03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9M-T1-ARITH-SEQ"
+      ],
+      "stem": {
+        "ar": "في المتتالية الحسابية \\( 4, 9, 14, 19, \\ldots \\) الحد السابع يساوي:",
+        "en": "In the arithmetic sequence \\( 4, 9, 14, 19, \\ldots \\) the seventh term equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 34 \\)",
+            "en": "\\( 34 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 39 \\)",
+            "en": "\\( 39 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ينتج إن عُدّت سبع زيادات بعد الحد الأول: \\( 4+7\\times 5=39 \\). المطلوب \\( a_7=a_1+(7-1)d=4+6\\times 5 \\).",
+            "en": "This comes from adding the common difference seven times after the first term: \\( 4+7\\times 5=39 \\). The required term is \\( a_7=a_1+(7-1)d=4+6\\times 5 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 30 \\)",
+            "en": "\\( 30 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا \\( 6\\times 5 \\) دون إضافة الحد الأول \\( 4 \\).",
+            "en": "This is \\( 6\\times 5 \\) without adding the first term \\( 4 \\)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 24 \\)",
+            "en": "\\( 24 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا قد يكون الحد الخامس \\( 4+4\\times 5=24 \\)، لا السابع.",
+            "en": "This may be the fifth term \\( 4+4\\times 5=24 \\), not the seventh."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المتوالي الحسابي: \\( a_n = a_1 + (n-1)d \\).",
+            "en": "An arithmetic sequence: \\( a_n = a_1 + (n-1)d \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الأساس \\( 4 \\)، والأساس المشترك \\( 5 \\)، و\\( n=7 \\).",
+            "en": "The first term is \\( 4 \\), the common difference is \\( 5 \\), and \\( n=7 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( d=5 \\)، و\\( a_7=4+(7-1)\\times 5=4+30=34 \\).",
+        "en": "\\( d=5 \\), and \\( a_7=4+(7-1)\\times 5=4+30=34 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9D-Q04",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9S-T1-QUAKE-VOLCANO"
+      ],
+      "stem": {
+        "ar": "بؤرة الزلزال (المركز الداخلي) هي:",
+        "en": "The focus (hypocenter) of an earthquake is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "النقطة داخل الأرض التي يبدأ عندها التمزّق",
+            "en": "The point inside the Earth where the rupture begins"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "النقطة على سطح الأرض فوق البؤرة",
+            "en": "The point on Earth’s surface above the focus"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا تعريف المركز السطحي (المركز السطحي / الإبيسنتر)، لا البؤرة.",
+            "en": "This is the definition of the epicenter, not the focus."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "أعلى قمة بركان قريب",
+            "en": "The summit of a nearby volcano"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قمة البركان ظاهرة بركانية، وليست موضع انطلاق موجات الزلزال داخل القشرة أو الوشاح العلوي.",
+            "en": "A volcano’s summit is a volcanic feature, not the place where earthquake waves start in the crust or upper mantle."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "المسافة بين محطتي رصد",
+            "en": "The distance between two seismic stations"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه مسافة قياس، لا موضع حدوث الزلزال.",
+            "en": "This is a measured distance, not the location where the earthquake occurs."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فرّق بين موضع البداية داخل الأرض وموضعه المسقط على السطح.",
+            "en": "Distinguish the starting point inside the Earth from its projection on the surface."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "البؤرة في العمق، والمركز السطحي فوقها على السطح.",
+            "en": "The focus is at depth, and the epicenter is above it on the surface."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "البؤرة هي نقطة التمزّق داخل الأرض. المركز السطحي هو إسقاطها على السطح.",
+        "en": "The focus is the point of rupture inside the Earth. The epicenter is its projection on the surface."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9D-Q05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9S-T1-CELL-ACT"
+      ],
+      "stem": {
+        "ar": "الوظيفة الرئيسة للنواة في الخلية الحية هي:",
+        "en": "The main job of the nucleus in a living cell is to:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "حفظ المادة الوراثية وتنظيم أنشطة الخلية",
+            "en": "Store the genetic material and regulate the cell’s activities"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "إطلاق الطاقة من الغذاء كما تفعل الميتوكوندريا",
+            "en": "Release energy from food, as mitochondria do"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إطلاق الطاقة وظيفة الميتوكوندريا، لا النواة.",
+            "en": "Releasing energy is the job of the mitochondria, not the nucleus."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "صنع الغذاء بعملية البناء الضوئي",
+            "en": "Make food by photosynthesis"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "البناء الضوئي يحدث في البلاستيدات الخضراء في الخلايا النباتية.",
+            "en": "Photosynthesis takes place in the chloroplasts of plant cells."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "نقل الماء عبر الغشاء بعملية الأسموزية فقط",
+            "en": "Transport water across the membrane by osmosis only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الأسموزية عملية عبور للغشاء، وليست وظيفة النواة.",
+            "en": "Osmosis is a membrane-crossing process, not a function of the nucleus."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فكّر في موقع الحمض النووي DNA داخل الخلية حقيقية النواة.",
+            "en": "Think about where DNA is kept in a eukaryotic cell."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "النواة مركز التحكم لأنها تحمل التعليمات الوراثية.",
+            "en": "The nucleus is the control centre because it holds the genetic instructions."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "النواة تحفظ المادة الوراثية (DNA) وتنظّم أنشطة الخلية. الميتوكوندريا مختصة بإطلاق الطاقة.",
+        "en": "The nucleus stores the genetic material (DNA) and regulates the cell’s activities. Mitochondria are specialised for releasing energy."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9D-Q06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9S-T1-ATOMIC-NUM"
+      ],
+      "stem": {
+        "ar": "ذرة فيها \\( 11 \\) بروتونًا و\\( 12 \\) نيوترونًا. عدد كتلتها يساوي:",
+        "en": "An atom has \\( 11 \\) protons and \\( 12 \\) neutrons. Its mass number equals:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 23 \\)",
+            "en": "\\( 23 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 11 \\)",
+            "en": "\\( 11 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 11 \\) هو العدد الذري (عدد البروتونات)، لا عدد الكتلة.",
+            "en": "\\( 11 \\) is the atomic number (the number of protons), not the mass number."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 12 \\)",
+            "en": "\\( 12 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "\\( 12 \\) عدد النيوترونات فقط.",
+            "en": "\\( 12 \\) is the number of neutrons only."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 1 \\)",
+            "en": "\\( 1 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا فرق العددين \\( 12-11 \\)، لا مجموع البروتونات والنيوترونات.",
+            "en": "This is the difference \\( 12-11 \\), not the sum of protons and neutrons."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عدد الكتلة = عدد البروتونات + عدد النيوترونات.",
+            "en": "Mass number = number of protons + number of neutrons."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اجمع \\( 11+12 \\).",
+            "en": "Add \\( 11+12 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "عدد الكتلة \\( A = 11+12 = 23 \\). أما \\( 11 \\) فهو العدد الذري.",
+        "en": "The mass number is \\( A = 11+12 = 23 \\). The value \\( 11 \\) is the atomic number."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9D-Q07",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-ALIF-LAYYINA"
+      ],
+      "stem": {
+        "ar": "الألف اللينة في آخر الفعل الثلاثي «نما» (مضارعه ينمو) تُكتب:",
+        "en": "The flexible alif at the end of the triliteral verb nama (present yanmu, ‘to grow’) is written:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ألفًا قائمة: نما",
+            "en": "As a straight alif: nama"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ياءً غير منقوطة: نمى",
+            "en": "As a dotted-less ya: nama with ى"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الياء غير المنقوطة تُستخدم إذا كان أصل الألف ياءً (المضارع بالياء مثل رمى/يرمي). مضارع نما: ينمو، فالأصل واو.",
+            "en": "The dotted-less ya is used when the alif comes from a ya (present with ya, as in rama/yarmi). The present of nama is yanmu, so the origin is waw."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "بهمزة على الألف: نماء",
+            "en": "With a hamza on the alif: nama’"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المطلوب ألف لينة لا همزة، وكلمة «نماء» اسم مختلف.",
+            "en": "The required letter is a flexible alif, not a hamza, and nama’ is a different noun."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "بتاء مربوطة: نمة",
+            "en": "With a ta marbuta: namah"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التاء المربوطة ليست بدلًا من الألف اللينة في آخر هذا الفعل.",
+            "en": "A ta marbuta is not a substitute for the flexible alif at the end of this verb."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انظر إلى المضارع لتعرف أصل الألف اللينة في الفعل الثلاثي.",
+            "en": "Look at the present tense to find the origin of the flexible alif in a triliteral verb."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إن كان المضارع بالواو (ينمو) كُتبت ألفًا قائمة.",
+            "en": "If the present has waw (yanmu), it is written with a straight alif."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المضارع ينمو، فأصل الألف واو، فتُكتب: نما.",
+        "en": "The present is yanmu, so the alif comes from waw and is written as a straight alif: nama."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9D-Q08",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-ISM-FAIL"
+      ],
+      "stem": {
+        "ar": "اسم الفاعل من الفعل غير الثلاثي «استقبل» هو:",
+        "en": "The active participle of the non-triliteral verb istaqbala (‘to receive / to welcome’) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مُستقبِل",
+            "en": "mustaqbil"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مُستقبَل",
+            "en": "mustaqbal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مُستقبَل بفتح ما قبل الآخر اسم مفعول لا اسم فاعل. اسم الفاعل يُكسر فيه ما قبل الآخر: مُستقبِل.",
+            "en": "Mustaqbal, with a fatha on the letter before the last, is the passive participle, not the active one. The active participle has a kasra on the letter before the last: mustaqbil."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "قابِل",
+            "en": "qabil"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قابِل اسم فاعل من الثلاثي قَبِل، لا من المزيد استقبل.",
+            "en": "Qabil is the active participle of the triliteral qabila, not of the derived verb istaqbala."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "استقبال",
+            "en": "istiqbal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "استقبال مصدر، لا اسم فاعل.",
+            "en": "Istiqbal is a verbal noun (masdar), not an active participle."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسم الفاعل من غير الثلاثي: ميم مضمومة، وكسر ما قبل الآخر.",
+            "en": "The active participle of a non-triliteral verb: a damma on the mim, and a kasra on the letter before the last."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "استقبل → مُستقبِل. أما الفتح في مُستقبَل فللاسم المفعول.",
+            "en": "Istaqbala → mustaqbil. A fatha in mustaqbal marks the passive participle."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "من استقبل: مُستقبِل (اسم فاعل). مُستقبَل اسم مفعول، واستقبال مصدر.",
+        "en": "From istaqbala: mustaqbil (active participle). Mustaqbal is the passive participle, and istiqbal is the verbal noun."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9D-Q09",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9E-T1-QUANTITY"
+      ],
+      "stem": {
+        "ar": "أكمل: “How ______ bottles of water do we need?”",
+        "en": "Complete: “How ______ bottles of water do we need?”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "many",
+            "en": "many"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "much",
+            "en": "much"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "much مع غير المعدود (how much water). bottles جمع معدود فناسبها many.",
+            "en": "Much is used with uncountable nouns (how much water). Bottles is a countable plural, so it takes many."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "a little",
+            "en": "a little"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "a little لغير المعدود، ولا تُستخدم مع How في هذا التركيب.",
+            "en": "A little is for uncountable nouns, and it is not used with How in this pattern."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "an",
+            "en": "an"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "an أداة نكرة للمفرد الذي يبدأ بصوت علة، لا لسؤال الكمية عن الجمع.",
+            "en": "An is an article for a singular noun beginning with a vowel sound, not a quantity question about a plural."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "bottles جمع قابل للعد.",
+            "en": "Bottles is a countable plural."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "السؤال: How many + جمع؟ أما How much + غير معدود.",
+            "en": "The question is How many + plural? How much is used with an uncountable noun."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "How many bottles of water do we need?",
+        "en": "How many bottles of water do we need?"
+      },
+      "points": 1
+    },
+    {
+      "id": "G9D-Q10",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-INDIRECT"
+      ],
+      "stem": {
+        "ar": "حوّل: “How much does this ticket cost?” إلى سؤال غير مباشر بعد “Could you tell me…?”",
+        "en": "Turn “How much does this ticket cost?” into an indirect question after “Could you tell me…?”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "Could you tell me how much this ticket costs?",
+            "en": "Could you tell me how much this ticket costs?"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "Could you tell me how much does this ticket cost?",
+            "en": "Could you tell me how much does this ticket cost?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "في السؤال غير المباشر يُحذف does، ويصبح الفعل costs متفقًا مع this ticket.",
+            "en": "In an indirect question, does is dropped and the verb becomes costs, agreeing with this ticket."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "Could you tell me how much costs this ticket?",
+            "en": "Could you tell me how much costs this ticket?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الترتيب يجب أن يكون: this ticket costs، فاعل ثم فعل.",
+            "en": "The word order should be this ticket costs: subject then verb."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "Could you tell me how much this ticket cost?",
+            "en": "Could you tell me how much this ticket cost?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع المفرد this ticket في المضارع نستخدم costs.",
+            "en": "With the singular this ticket in the present we use costs."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "السؤال غير المباشر: أداة الاستفهام + فاعل + فعل، من غير do/does.",
+            "en": "An indirect question: question word + subject + verb, without do/does."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "this ticket + costs.",
+            "en": "This ticket + costs."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Could you tell me how much this ticket costs?",
+        "en": "Could you tell me how much this ticket costs?"
+      },
+      "points": 1
+    }
+  ]
+}

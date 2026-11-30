@@ -1,0 +1,2689 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g6-science-t1",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "علوم السادس — الفصل الدراسي الأول",
+      "en": "Grade 6 Science — Term 1"
+    },
+    "subtitle": {
+      "ar": "ثلاثون سؤالًا أصليًا وفق خريطة منهج ١٤٤٨",
+      "en": "Thirty original questions mapped to the 1448 curriculum"
+    },
+    "grade": 6,
+    "gradeLabel": {
+      "ar": "الصف السادس الابتدائي",
+      "en": "Grade 6"
+    },
+    "stage": "elementary",
+    "subject": "science",
+    "subjectLabel": {
+      "ar": "العلوم",
+      "en": "Science"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "تدريب للفصل الأول: الطريقة العلمية، الخلايا والوراثة، عمليات الحياة، والأنظمة البيئية ومواردها.",
+      "en": "Term 1 practice: the scientific method, cells and heredity, life processes, and ecosystems and resources."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 2700,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G6S-T1-METHOD",
+      "label": {
+        "ar": "الطريقة العلمية",
+        "en": "The scientific method"
+      },
+      "chapter": {
+        "ar": "أعمل كالعلماء",
+        "en": "Work like scientists"
+      }
+    },
+    {
+      "id": "G6S-T1-SKILLS",
+      "label": {
+        "ar": "المهارات العلمية والسلامة",
+        "en": "Science skills and safety"
+      },
+      "chapter": {
+        "ar": "أعمل كالعلماء",
+        "en": "Work like scientists"
+      }
+    },
+    {
+      "id": "G6S-T1-CELL-THEORY",
+      "label": {
+        "ar": "نظرية الخلية",
+        "en": "Cell theory"
+      },
+      "chapter": {
+        "ar": "الفصل 1: الخلايا",
+        "en": "Chapter 1: Cells"
+      }
+    },
+    {
+      "id": "G6S-T1-CELL-PARTS",
+      "label": {
+        "ar": "الخلية النباتية والحيوانية",
+        "en": "Plant and animal cells"
+      },
+      "chapter": {
+        "ar": "الفصل 1: الخلايا",
+        "en": "Chapter 1: Cells"
+      }
+    },
+    {
+      "id": "G6S-T1-RESPIRATION",
+      "label": {
+        "ar": "التنفس الخلوي",
+        "en": "Cellular respiration"
+      },
+      "chapter": {
+        "ar": "الفصل 1: الخلايا",
+        "en": "Chapter 1: Cells"
+      }
+    },
+    {
+      "id": "G6S-T1-DIVISION",
+      "label": {
+        "ar": "انقسام الخلايا",
+        "en": "Cell division"
+      },
+      "chapter": {
+        "ar": "الفصل 2: الخلية والوراثة",
+        "en": "Chapter 2: The cell and heredity"
+      }
+    },
+    {
+      "id": "G6S-T1-HEREDITY",
+      "label": {
+        "ar": "الوراثة والصفات",
+        "en": "Heredity and traits"
+      },
+      "chapter": {
+        "ar": "الفصل 2: الخلية والوراثة",
+        "en": "Chapter 2: The cell and heredity"
+      }
+    },
+    {
+      "id": "G6S-T1-PHOTOSYNTHESIS",
+      "label": {
+        "ar": "عمليات الحياة في النباتات",
+        "en": "Life processes in plants"
+      },
+      "chapter": {
+        "ar": "الفصل 3: عمليات الحياة في النباتات والمخلوقات الدقيقة",
+        "en": "Chapter 3: Life processes in plants and microorganisms"
+      }
+    },
+    {
+      "id": "G6S-T1-MICROBES",
+      "label": {
+        "ar": "المخلوقات الحية الدقيقة",
+        "en": "Microorganisms"
+      },
+      "chapter": {
+        "ar": "الفصل 3: عمليات الحياة في النباتات والمخلوقات الدقيقة",
+        "en": "Chapter 3: Life processes in plants and microorganisms"
+      }
+    },
+    {
+      "id": "G6S-T1-BODY-SYSTEMS",
+      "label": {
+        "ar": "أجهزة الجسم",
+        "en": "Body systems"
+      },
+      "chapter": {
+        "ar": "الفصل 4: عمليات الحياة في الإنسان والحيوانات",
+        "en": "Chapter 4: Life processes in humans and animals"
+      }
+    },
+    {
+      "id": "G6S-T1-HEALTH",
+      "label": {
+        "ar": "الحركة والإحساس والصحة",
+        "en": "Movement, sensation, and health"
+      },
+      "chapter": {
+        "ar": "الفصل 4: عمليات الحياة في الإنسان والحيوانات",
+        "en": "Chapter 4: Life processes in humans and animals"
+      }
+    },
+    {
+      "id": "G6S-T1-FOOD-WEB",
+      "label": {
+        "ar": "السلاسل والشبكات الغذائية وهرم الطاقة",
+        "en": "Food chains, webs, and energy pyramids"
+      },
+      "chapter": {
+        "ar": "الفصل 5: الأنظمة البيئية",
+        "en": "Chapter 5: Ecosystems"
+      }
+    },
+    {
+      "id": "G6S-T1-ECOSYSTEM",
+      "label": {
+        "ar": "مقارنة الأنظمة البيئية",
+        "en": "Comparing ecosystems"
+      },
+      "chapter": {
+        "ar": "الفصل 5: الأنظمة البيئية",
+        "en": "Chapter 5: Ecosystems"
+      }
+    },
+    {
+      "id": "G6S-T1-RESOURCES",
+      "label": {
+        "ar": "التربة وحماية الموارد",
+        "en": "Soil and protecting resources"
+      },
+      "chapter": {
+        "ar": "الفصل 6: موارد الأرض والحفاظ عليها",
+        "en": "Chapter 6: Earth's resources and conservation"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G6S-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-METHOD"
+      ],
+      "stem": {
+        "ar": "يريد طالب أن يعرف أي نوع تربة يجعل نبات الفاصوليا ينمو أطول في أربعة أسابيع. ما الخطوة الأولى المناسبة في الطريقة العلمية؟",
+        "en": "A student wants to know which soil type makes bean plants grow taller in four weeks. What is the most appropriate first step in the scientific method?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "إعلان النتيجة النهائية قبل الزراعة",
+            "en": "Announcing the final conclusion before planting"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الاستنتاج يأتي بعد جمع الأدلة، لا قبل التجربة.",
+            "en": "A conclusion comes after evidence is collected, not before the test."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "طرح سؤال واضح يمكن اختباره بالملاحظة أو التجربة",
+            "en": "Ask a clear question that can be tested by observation or an experiment"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تغيير نوع التربة والماء والضوء كلها في الوقت نفسه",
+            "en": "Change the soil, water, and light all at the same time"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تغيير عدة متغيرات معًا يمنع معرفة سبب النتيجة.",
+            "en": "Changing several variables at once hides what actually caused the result."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "كتابة تقرير للمسابقة دون جمع بيانات",
+            "en": "Write a competition report without collecting data"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التقرير من دون بيانات لا يختبر السؤال.",
+            "en": "A report without data does not test the question."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الطريقة العلمية تبدأ بملاحظة تقود إلى سؤال.",
+            "en": "The scientific method starts with an observation that leads to a question."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يجب أن يكون السؤال قابلًا للاختبار، مثل: أي تربة تعطي نموًا أكبر؟",
+            "en": "The question should be testable, such as: which soil gives greater growth?"
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "أول خطوة مناسبة هي صياغة سؤال واضح يمكن اختباره. بعدها تُكوَّن فرضية، ثم تُصمَّم تجربة، ثم تُجمع بيانات ويُستنتج.",
+        "en": "The appropriate first step is to form a clear, testable question. After that comes a hypothesis, a designed test, data, and a conclusion."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q02",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-METHOD"
+      ],
+      "stem": {
+        "ar": "فرضية علمية جيدة تتميز بأنها:",
+        "en": "A good scientific hypothesis is one that:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "جملة يمكن اختبارها بالتجربة أو الملاحظة",
+            "en": "A statement that can be tested by an experiment or observation"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "رأي شخصي لا يحتاج إلى دليل",
+            "en": "A personal opinion that needs no evidence"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفرضية ليست مجرد رأي؛ يجب أن تكون قابلة للاختبار.",
+            "en": "A hypothesis is not just an opinion; it must be testable."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "حقيقة مثبتة لا يمكن إعادة فحصها",
+            "en": "A proven fact that can never be re-examined"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حتى الأفكار المدعومة تبقى قابلة لإعادة الاختبار. الفرضية ليست حقيقة نهائية.",
+            "en": "Even well-supported ideas can be re-tested. A hypothesis is not a final fact."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تخمين سحري لا يرتبط بالملاحظة",
+            "en": "A magical guess that is not linked to observation"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفرضية تُبنى على ملاحظة أو معرفة سابقة، لا على تخمين منفصل عن الواقع.",
+            "en": "A hypothesis is based on observation or prior knowledge, not on a guess disconnected from reality."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الفرضية إجابة مؤقتة لسؤال علمي.",
+            "en": "A hypothesis is a temporary answer to a scientific question."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يجب أن يمكن دعمها أو رفضها ببيانات.",
+            "en": "It must be possible to support or reject it with data."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الفرضية عبارة قابلة للاختبار تُصاغ قبل التجربة، ثم تُقبل مبدئيًا أو تُعدَّل وفق النتائج.",
+        "en": "A hypothesis is a testable statement written before the experiment, then provisionally accepted or revised in light of the results."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-SKILLS"
+      ],
+      "stem": {
+        "ar": "في تجربة تدرس أثر كمية الماء في نمو نبات، يبقى نوع التربة وشدة الضوء ودرجة الحرارة كما هي. هذه العوامل التي تُثبت تُسمى:",
+        "en": "In an experiment on how the amount of water affects plant growth, soil type, light intensity, and temperature are kept the same. Factors that are held constant are called:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "المتغير المستقل فقط",
+            "en": "The independent variable only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المتغير المستقل هو ما يغيّره الباحث عمدًا (هنا كمية الماء)، لا ما يُثبت.",
+            "en": "The independent variable is what the investigator changes on purpose (here, the amount of water), not what is held constant."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "المتغيرات المضبوطة (الثوابت)",
+            "en": "Controlled variables (constants)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الاستنتاج النهائي",
+            "en": "The final conclusion"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الاستنتاج يُكتب بعد تحليل النتائج، وليس اسمًا لهذه العوامل.",
+            "en": "The conclusion is written after the results are analysed; it is not the name of these factors."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أدوات السلامة",
+            "en": "Safety equipment"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أدوات السلامة مهمة، لكنها ليست اسم العوامل التي تُبقى ثابتة في التصميم.",
+            "en": "Safety equipment matters, but it is not the name of the factors kept constant in the design."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ما يغيّره الباحث هو المتغير المستقل، وما يقيسه هو التابع.",
+            "en": "What the investigator changes is the independent variable; what is measured is the dependent variable."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "وما يُبقى كما هو حتى تكون المقارنة عادلة يُسمى متغيرات مضبوطة.",
+            "en": "What is kept the same so the comparison is fair is called the controlled variables."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "تثبيت التربة والضوء والحرارة يجعل المقارنة عادلة، وتُسمى هذه العوامل متغيرات مضبوطة. المتغير المستقل هنا هو كمية الماء، والتابع هو نمو النبات.",
+        "en": "Keeping soil, light, and temperature the same makes the comparison fair; those factors are controlled variables. Here the independent variable is the amount of water, and the dependent variable is plant growth."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q04",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-SKILLS"
+      ],
+      "stem": {
+        "ar": "أي السلوكيات التالية يتوافق مع قواعد السلامة في مختبر العلوم؟",
+        "en": "Which of the following follows science-lab safety rules?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تذوق مادة مجهولة لمعرفة إن كانت حلوة",
+            "en": "Tasting an unknown substance to see if it is sweet"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا يجوز تذوق مواد المختبر؛ فقد تكون ضارة.",
+            "en": "Lab substances must never be tasted; they may be harmful."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "توجيه فوهة أنبوب الاختبار نحو الزميل في أثناء التسخين",
+            "en": "Pointing a test-tube opening toward a classmate while heating it"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تُوجَّه الفوهة بعيدًا عن الأشخاص حتى لا يتطاير السائل.",
+            "en": "The opening should be pointed away from people so liquid cannot splash toward them."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "غسل اليدين بعد النشاط ولبس نظارات واقية عند الحاجة",
+            "en": "Washing hands after the activity and wearing safety goggles when needed"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "سكب بقايا المواد الكيميائية في حوض مياه الشرب",
+            "en": "Pouring leftover chemicals into a drinking-water sink"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التخلص من المواد يكون بالطريقة التي يحددها المعلم، لا في مياه الشرب.",
+            "en": "Leftover chemicals must be disposed of as the teacher directs, not in a drinking-water sink."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "السلامة تعني حماية نفسك والآخرين والمكان.",
+            "en": "Safety means protecting yourself, others, and the workspace."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فكّر: أي خيار يمنع الأذى ويتبع تعليمات المعلم؟",
+            "en": "Ask: which choice prevents harm and follows the teacher’s instructions?"
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "غسل اليدين واستعمال النظارات الواقية من قواعد السلامة الأساسية. تذوق المواد، أو توجيه أنبوب ساخن نحو شخص، أو سكب مواد في مياه الشرب سلوكيات خطرة.",
+        "en": "Washing hands and wearing goggles when needed are basic safety rules. Tasting substances, pointing a heated tube at someone, or pouring chemicals into drinking water are unsafe."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-CELL-THEORY"
+      ],
+      "stem": {
+        "ar": "إحدى أفكار نظرية الخلية هي أن:",
+        "en": "One idea of cell theory is that:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "بعض المخلوقات الحية لا تتكون من خلايا أبدًا",
+            "en": "Some living things are never made of cells"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "نظرية الخلية تقول إن جميع المخلوقات الحية تتكون من خلية أو أكثر.",
+            "en": "Cell theory states that all living things are made of one or more cells."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "جميع المخلوقات الحية تتكون من خلية واحدة أو أكثر",
+            "en": "All living things are made of one or more cells"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الخلايا تظهر من مادة غير حية فجأة دون خلية سابقة",
+            "en": "Cells appear suddenly from non-living material with no previous cell"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "من أفكار النظرية أن الخلايا تنشأ من خلايا سابقة.",
+            "en": "One idea of the theory is that cells arise from pre-existing cells."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الخلية وحدة شكل فقط ولا تقوم بأي وظيفة",
+            "en": "The cell is only a unit of shape and has no function"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الخلية وحدة البناء والوظيفة معًا.",
+            "en": "The cell is the basic unit of both structure and function."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نظرية الخلية ثلاث أفكار رئيسة حول تركيب المخلوقات الحية.",
+            "en": "Cell theory has three main ideas about how living things are built."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تذكر: كل حي من خلية/خلايا، والخلية وحدة بناء ووظيفة، والخلايا من خلايا سابقة.",
+            "en": "Remember: every living thing is made of cells, the cell is the unit of structure and function, and cells come from cells."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "من أفكار نظرية الخلية: جميع المخلوقات الحية تتكون من خلية أو أكثر، والخلية وحدة البناء والوظيفة، وتنشأ الخلايا من خلايا سابقة.",
+        "en": "Cell theory includes: all living things are made of one or more cells; the cell is the basic unit of structure and function; and cells arise from pre-existing cells."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q06",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-CELL-PARTS"
+      ],
+      "stem": {
+        "ar": "أي التراكيب يوجد عادة في الخلية النباتية ويساعدها على صنع الغذاء بالضوء، ولا يوجد في الخلية الحيوانية؟",
+        "en": "Which structure is typically found in a plant cell, helps the cell make food using light, and is not found in an animal cell?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "النواة",
+            "en": "The nucleus"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النواة موجودة في الخليتين النباتية والحيوانية (في معظم الخلايا حقيقية النواة).",
+            "en": "The nucleus is found in both plant and animal cells (in most eukaryotic cells)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "البلاستيدة الخضراء",
+            "en": "The chloroplast"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الغشاء البلازمي",
+            "en": "The cell membrane"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الغشاء البلازمي يحيط بالخليتين معًا.",
+            "en": "The cell membrane surrounds both kinds of cell."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الميتوكندريا",
+            "en": "Mitochondria"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الميتوكندريا توجد في الخليتين وتسهم في إطلاق الطاقة.",
+            "en": "Mitochondria are found in both cells and help release energy."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فكّر في التركيب المرتبط باللون الأخضر وصنع الغذاء.",
+            "en": "Think of the structure linked to the green colour and to making food."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "البناء الضوئي يحدث في البلاستيدات الخضراء.",
+            "en": "Photosynthesis takes place in chloroplasts."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "البلاستيدات الخضراء (ومعها الجدار الخلوي عادة) من مميزات الخلية النباتية. البلاستيدة هي موقع البناء الضوئي، لذلك لا توجد في الخلية الحيوانية.",
+        "en": "Chloroplasts (and, typically, a cell wall) distinguish plant cells. The chloroplast is the site of photosynthesis, so animal cells do not have it."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q07",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-CELL-PARTS"
+      ],
+      "stem": {
+        "ar": "الوظيفة الرئيسة للنواة في الخلية هي:",
+        "en": "The main function of the nucleus in a cell is to:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "التحكم في أنشطة الخلية وحمل المادة الوراثية",
+            "en": "Control cell activities and hold the genetic material"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "صنع الغذاء من الضوء والماء وثاني أكسيد الكربون",
+            "en": "Make food from light, water, and carbon dioxide"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صنع الغذاء في النبات يتم في البلاستيدات الخضراء لا في النواة.",
+            "en": "In plants, food is made in chloroplasts, not in the nucleus."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "إعطاء الخلية شكلًا صلبًا كجدار خارجي",
+            "en": "Give the cell a rigid shape like an outer wall"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه وظيفة الجدار الخلوي في الخلية النباتية.",
+            "en": "That is the job of the cell wall in a plant cell."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "نقل الماء فقط من التربة إلى الأوراق",
+            "en": "Transport water only from the soil to the leaves"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه عملية على مستوى النبات (الأوعية)، لا وظيفة النواة داخل الخلية.",
+            "en": "That is a whole-plant transport process, not the job of the nucleus inside a cell."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "النواة تُشبه «مركز الإدارة» في كثير من الخلايا.",
+            "en": "The nucleus is like a ‘control centre’ in many cells."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المادة الوراثية توجّه صفات المخلوق وأنشطة الخلية.",
+            "en": "Genetic material directs the organism’s traits and the cell’s activities."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "النواة تحمل المادة الوراثية وتنظم معظم أنشطة الخلية. صنع الغذاء للبلاستيدة، والدعم الخارجي للجدار الخلوي، ونقل الماء لأوعية النبات.",
+        "en": "The nucleus holds the genetic material and regulates most cell activities. Food-making belongs to the chloroplast, outer support to the cell wall, and water transport to plant vessels."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q08",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-CELL-PARTS"
+      ],
+      "stem": {
+        "ar": "أي العبارات تصف فرقًا صحيحًا بين الخلية النباتية والخلية الحيوانية؟",
+        "en": "Which statement correctly describes a difference between a plant cell and an animal cell?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الخلية الحيوانية لها جدار خلوي، أما النباتية فليس لها غشاء بلازمي",
+            "en": "An animal cell has a cell wall, while a plant cell has no cell membrane"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "العكس أقرب إلى الصواب: الجدار شائع في النبات، والغشاء موجود في الخليتين.",
+            "en": "The opposite is closer to the truth: a wall is typical of plants, and both cells have a membrane."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الخلية النباتية لها جدار خلوي في العادة، والخليتان معًا لهما غشاء بلازمي",
+            "en": "A plant cell typically has a cell wall, and both kinds of cell have a cell membrane"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الخلية الحيوانية فقط هي التي تحتوي نواة",
+            "en": "Only an animal cell contains a nucleus"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "معظم الخلايا النباتية والحيوانية المألوفة في هذا الصف لها نواة.",
+            "en": "Most familiar plant and animal cells at this grade have a nucleus."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لا يوجد أي تشابه بين نوعي الخلية",
+            "en": "The two kinds of cell have nothing in common"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يشتركان في تراكيب كثيرة مثل الغشاء والسيتوبلازم والنواة والميتوكندريا.",
+            "en": "They share many structures, such as a membrane, cytoplasm, a nucleus, and mitochondria."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسأل: أي تركيب «صندوق صلب» يحيط بالخلية النباتية إضافة إلى الغشاء؟",
+            "en": "Ask: which ‘rigid box’ surrounds a plant cell in addition to the membrane?"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الغشاء البلازمي يحيط بمحتويات الخليتين معًا.",
+            "en": "The cell membrane surrounds the contents of both cells."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الخلية النباتية تتميز عادة بجدار خلوي (وبلاستيدات خضراء وفجوة كبيرة)، بينما الغشاء البلازمي مشترك بين النوعين.",
+        "en": "A plant cell typically has a cell wall (and also chloroplasts and a large vacuole), while the cell membrane is shared by both types."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q09",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-RESPIRATION"
+      ],
+      "stem": {
+        "ar": "التنفس الخلوي عملية:",
+        "en": "Cellular respiration is a process that:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تخزّن ضوء الشمس داخل التربة فقط",
+            "en": "Stores sunlight only inside the soil"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التنفس الخلوي لا يخزّن ضوء الشمس في التربة؛ هو إطلاق طاقة من الغذاء.",
+            "en": "Cellular respiration does not store sunlight in soil; it releases energy from food."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "تطلق طاقة من الغذاء لتستخدمها الخلية",
+            "en": "Releases energy from food for the cell to use"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تحوّل الخلية إلى حجر",
+            "en": "Turns the cell into stone"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست عملية حيوية حقيقية.",
+            "en": "That is not a real life process."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تحدث في النباتات فقط ولا تحدث في الحيوانات",
+            "en": "Happens only in plants and never in animals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الخلايا الحيوانية والنباتية تحتاج إلى إطلاق طاقة من الغذاء.",
+            "en": "Both animal and plant cells need to release energy from food."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حتى المخلوقات التي تصنع غذاءها تحتاج إلى فكّ ذلك الغذاء للحصول على طاقة.",
+            "en": "Even organisms that make their own food still need to break that food down for energy."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فكّر في عكس فكرة «تخزين الطاقة في الغذاء»: هنا تُطلق الطاقة.",
+            "en": "Think of the opposite of ‘storing energy in food’: here energy is released."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التنفس الخلوي يفكك الغذاء (غالبًا مع الأكسجين) ليطلق طاقة تستخدمها الخلية. وهو يحدث في خلايا النباتات والحيوانات، لا في التربة كتخزين للضوء.",
+        "en": "Cellular respiration breaks down food (often with oxygen) to release energy the cell can use. It occurs in both plant and animal cells, not as sunlight storage in soil."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q10",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6S-T1-PHOTOSYNTHESIS",
+        "G6S-T1-RESPIRATION"
+      ],
+      "stem": {
+        "ar": "أي العبارات تصف العلاقة بين البناء الضوئي والتنفس الخلوي بشكل أفضل؟",
+        "en": "Which statement best describes the relationship between photosynthesis and cellular respiration?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "كلاهما يحتاج إلى الظلام التام ولا ينتج أي غاز",
+            "en": "Both need total darkness and produce no gas"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "البناء الضوئي يحتاج إلى ضوء، وكلا العمليتين ترتبطان بتبادل غازات مثل الأكسجين وثاني أكسيد الكربون.",
+            "en": "Photosynthesis needs light, and both processes are linked to gases such as oxygen and carbon dioxide."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "البناء الضوئي يصنع غذاءً ويطلق أكسجينًا، والتنفس الخلوي يطلق طاقة من الغذاء",
+            "en": "Photosynthesis makes food and releases oxygen, and cellular respiration releases energy from food"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "التنفس الخلوي يصنع غذاء النبات من الضوء",
+            "en": "Cellular respiration makes the plant’s food from light"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صنع الغذاء من الضوء هو البناء الضوئي، لا التنفس الخلوي.",
+            "en": "Making food from light is photosynthesis, not cellular respiration."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لا توجد صلة بين العمليتين في المخلوقات الحية",
+            "en": "The two processes are unrelated in living things"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "نواتج إحدى العمليتين (غذاء وأكسجين) تُستخدم في الأخرى.",
+            "en": "The products of one process (food and oxygen) are used in the other."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسأل: أي عملية تبني الغذاء، وأيها تفكّه؟",
+            "en": "Ask: which process builds food, and which breaks it down?"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "البناء الضوئي يستخدم الضوء وثاني أكسيد الكربون والماء.",
+            "en": "Photosynthesis uses light, carbon dioxide, and water."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "البناء الضوئي يحوّل الضوء والماء وثاني أكسيد الكربون إلى غذاء وأكسجين. التنفس الخلوي يستخدم الغذاء (وغالبًا الأكسجين) ليطلق طاقة. العمليتان مترابطتان.",
+        "en": "Photosynthesis turns light, water, and carbon dioxide into food and oxygen. Cellular respiration uses food (and often oxygen) to release energy. The two processes are linked."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q11",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-DIVISION"
+      ],
+      "stem": {
+        "ar": "من أهم فوائد انقسام الخلية في جسم المخلوق الحي:",
+        "en": "One important benefit of cell division in a living organism is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "النمو وتعويض الخلايا التالفة",
+            "en": "Growth and replacement of damaged cells"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "إيقاف وصول الغذاء إلى الأعضاء",
+            "en": "Stopping food from reaching the organs"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "انقسام الخلية لا يقطع الغذاء عن الأعضاء.",
+            "en": "Cell division does not cut organs off from food."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تحويل النبات إلى معدن",
+            "en": "Turning a plant into a mineral"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست وظيفة حيوية لانقسام الخلية.",
+            "en": "That is not a biological role of cell division."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "منع أي زيادة في عدد الخلايا مدى الحياة",
+            "en": "Preventing any increase in cell number throughout life"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الانقسام يزيد عدد الخلايا، وهذا أساس النمو.",
+            "en": "Division increases the number of cells, which is the basis of growth."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عندما يكبر المخلوق فإن عدد خلاياه يزداد.",
+            "en": "As an organism grows, its number of cells increases."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "والجروح تلتئم عندما تحل خلايا جديدة محل التالفة.",
+            "en": "And wounds heal when new cells replace damaged ones."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "انقسام الخلية يزيد عدد الخلايا فيسمح بالنمو، ويعوّض الخلايا التالفة. وهو لا يقطع الغذاء ولا يحوّل الأنسجة إلى معدن.",
+        "en": "Cell division increases cell number, allowing growth, and replaces damaged cells. It does not cut off food or turn tissue into mineral."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q12",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-DIVISION"
+      ],
+      "stem": {
+        "ar": "دورة الخلية تصف:",
+        "en": "The cell cycle describes:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مراحل حياة الخلية بما فيها النمو والانقسام",
+            "en": "The stages of a cell’s life, including growth and division"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "حركة القمر فقط حول الأرض",
+            "en": "Only the motion of the Moon around Earth"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "دورة الخلية مفهوم حيوي داخل الخلية، وليست دورة فلكية.",
+            "en": "The cell cycle is a biological idea inside the cell, not an astronomical cycle."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تغير فصول السنة في النظام البيئي",
+            "en": "The change of seasons in an ecosystem"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "فصول السنة دورة مناخية، لا دورة الخلية.",
+            "en": "The seasons are a climate cycle, not the cell cycle."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مسار النهر من المنبع إلى المصب",
+            "en": "The path of a river from source to mouth"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا وصف جغرافي، لا لمراحل الخلية.",
+            "en": "That is a geographical description, not a description of cell stages."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسم «دورة الخلية» يشير إلى تتابع يحدث للخلية نفسها.",
+            "en": "The name ‘cell cycle’ points to a sequence that happens to the cell itself."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تشمل الدورة نموًا ثم انقسامًا ينتج خلايا جديدة.",
+            "en": "The cycle includes growth and then division that produces new cells."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "دورة الخلية هي تتابع مراحل حياة الخلية: نمو، وتهيئة، ثم انقسام ينتج خلايا جديدة. ليست دورة فلكية أو مناخية أو مجرى نهر.",
+        "en": "The cell cycle is the sequence of stages in a cell’s life: growth, preparation, then division that produces new cells. It is not an astronomical, seasonal, or river cycle."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q13",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-HEREDITY"
+      ],
+      "stem": {
+        "ar": "الصفة التي تنتقل من الأبوين إلى الأبناء عبر المادة الوراثية تُسمى:",
+        "en": "A trait that is passed from parents to offspring through genetic material is called:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "صفة مكتسبة بالتمرين فقط ولا تُورَّث",
+            "en": "A trait gained only by practice and never inherited"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المهارة المكتسبة بالتمرين لا تنتقل بالمادة الوراثية كما تنتقل الصفات الوراثية.",
+            "en": "A skill gained only by practice is not passed on through genetic material the way inherited traits are."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "صفة وراثية",
+            "en": "An inherited trait"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "حالة طقس يومية",
+            "en": "A daily weather condition"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الطقس ليس صفة في المخلوق الحي.",
+            "en": "Weather is not a trait of a living thing."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أداة مختبرية",
+            "en": "A laboratory tool"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الأداة ليست صفة حيوية.",
+            "en": "A tool is not a biological trait."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الوراثة تعني انتقال صفات من جيل إلى جيل.",
+            "en": "Heredity means traits being passed from one generation to the next."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المادة الوراثية في الخلايا تحمل تعليمات هذه الصفات.",
+            "en": "The genetic material in cells carries the instructions for those traits."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصفة الوراثية تنتقل من الأبوين عبر المادة الوراثية (الجينات). أما المهارة المكتسبة بالتمرين أو الطقس أو الأدوات فليست صفات وراثية.",
+        "en": "An inherited trait is passed from parents through genetic material (genes). A practiced skill, the weather, or a tool is not an inherited trait."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q14",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-HEREDITY"
+      ],
+      "stem": {
+        "ar": "لماذا قد يشبه الأبنان أبوينهما في لون العينين مثلًا؟",
+        "en": "Why might children resemble their parents in a trait such as eye colour?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لأن الصفات الوراثية تُنقل من الأبوين إلى الأبناء",
+            "en": "Because inherited traits are passed from parents to offspring"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لأن لون العين يتحدد فقط بلون الغرفة التي وُلدوا فيها",
+            "en": "Because eye colour is set only by the colour of the room they were born in"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لون الغرفة عامل خارجي، وليس مصدر تعليمات الوراثة.",
+            "en": "Room colour is an external factor, not the source of hereditary instructions."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لأن جميع الناس لهم لون العينين نفسه دائمًا",
+            "en": "Because all people always have the same eye colour"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ألوان العيون تختلف بين الناس.",
+            "en": "Eye colour differs among people."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لأن التنفس الخلوي يغيّر لون العين كل ساعة",
+            "en": "Because cellular respiration changes eye colour every hour"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التنفس الخلوي يطلق طاقة، ولا يغيّر لون العين كل ساعة.",
+            "en": "Cellular respiration releases energy; it does not change eye colour every hour."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الشبه في صفات مثل لون العين يرتبط بما يُنقل من الأبوين.",
+            "en": "Resemblance in traits such as eye colour is linked to what is passed from the parents."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هذه التعليمات تحملها المادة الوراثية.",
+            "en": "Those instructions are carried by genetic material."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "لون العينين صفة وراثية تنتقل بتعليمات في المادة الوراثية من الأبوين. لا يحدده لون الغرفة، ولا هو متماثل عند جميع الناس، ولا يغيّره التنفس الخلوي كل ساعة.",
+        "en": "Eye colour is an inherited trait passed on by instructions in genetic material from the parents. It is not set by room colour, is not the same for all people, and is not changed hourly by cellular respiration."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q15",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-PHOTOSYNTHESIS"
+      ],
+      "stem": {
+        "ar": "ماذا يحتاج النبات الأخضر للقيام بالبناء الضوئي؟",
+        "en": "What does a green plant need in order to carry out photosynthesis?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ضوءًا وماءً وثاني أكسيد الكربون",
+            "en": "Light, water, and carbon dioxide"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ظلامًا تامًا ورملًا فقط",
+            "en": "Total darkness and sand only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "البناء الضوئي يحتاج إلى ضوء، والرمل وحده لا يكفي بديلاً عن الماء وثاني أكسيد الكربون والضوء.",
+            "en": "Photosynthesis needs light, and sand alone cannot replace water, carbon dioxide, and light."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ملحًا زائدًا من غير ماء",
+            "en": "Extra salt with no water"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الماء من مستلزمات العملية، والملح الزائد يضر النبات.",
+            "en": "Water is required for the process, and extra salt harms the plant."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أكسجينًا فقط من غير ضوء",
+            "en": "Oxygen only, with no light"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الأكسجين ناتج للبناء الضوئي أكثر مما هو متطلب أساسي له، والضوء ضروري.",
+            "en": "Oxygen is more a product of photosynthesis than a basic requirement, and light is essential."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "البناء الضوئي يتم في البلاستيدات الخضراء بوجود ضوء.",
+            "en": "Photosynthesis takes place in chloroplasts when light is present."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المواد الداخلة الشائعة: ماء وثاني أكسيد الكربون.",
+            "en": "The usual inputs are water and carbon dioxide."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "يحتاج البناء الضوئي إلى ضوء وماء وثاني أكسيد الكربون، وينتج غذاءً (سكرًا) وأكسجينًا.",
+        "en": "Photosynthesis needs light, water, and carbon dioxide, and it produces food (sugar) and oxygen."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q16",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-PHOTOSYNTHESIS"
+      ],
+      "stem": {
+        "ar": "أي الغازات يُعد من نواتج البناء الضوئي التي تنطلق غالبًا إلى الهواء؟",
+        "en": "Which gas is a product of photosynthesis that is typically released into the air?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الأكسجين",
+            "en": "Oxygen"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "البخار المعدني فقط",
+            "en": "Metallic vapour only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "البناء الضوئي لا يطلق بخارًا معدنيًا.",
+            "en": "Photosynthesis does not release metallic vapour."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الهيليوم من باطن الأرض فقط",
+            "en": "Helium from inside the Earth only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الهيليوم ليس ناتج البناء الضوئي في أوراق النبات.",
+            "en": "Helium is not a product of photosynthesis in plant leaves."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الدخان الناتج عن الحريق",
+            "en": "Smoke from a fire"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الدخان ليس ناتج عملية البناء الضوئي.",
+            "en": "Smoke is not a product of photosynthesis."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المواد الناتجة عن البناء الضوئي غذاء وأكسجين.",
+            "en": "The products of photosynthesis are food and oxygen."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "غاز الأكسجين ينطلق من الثغور غالبًا إلى الهواء.",
+            "en": "Oxygen gas is often released through stomata into the air."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "من نواتج البناء الضوئي السكر والأكسجين. الأكسجين هو الغاز الذي ينطلق عادة إلى الهواء.",
+        "en": "The products of photosynthesis include sugar and oxygen. Oxygen is the gas typically released into the air."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q17",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-MICROBES"
+      ],
+      "stem": {
+        "ar": "أي العبارات عن المخلوقات الحية الدقيقة أدق؟",
+        "en": "Which statement about microorganisms is most accurate?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "جميعها ضارة ولا فائدة منها أبدًا",
+            "en": "All of them are harmful and never useful"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعض المخلوقات الدقيقة نافع، مثل ما يُستخدم في صناعة الغذاء أو في تحليل البقايا.",
+            "en": "Some microorganisms are helpful, for example in food making or in breaking down remains."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "بعضها نافع وبعضها قد يسبب مرضًا",
+            "en": "Some are helpful and some may cause disease"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لا يمكن أن تعيش إلا على سطح القمر",
+            "en": "They can live only on the surface of the Moon"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المخلوقات الدقيقة تعيش في بيئات أرضية كثيرة: تربة وماء وجسم الإنسان وغيرها.",
+            "en": "Microorganisms live in many Earth habitats: soil, water, the human body, and more."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "هي نباتات زهرية كبيرة تُرى من بعيد دائمًا",
+            "en": "They are large flowering plants that are always seen from far away"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المخلوقات الدقيقة صغيرة جدًا ولا تُرى عادة بالعين المجردة.",
+            "en": "Microorganisms are very small and usually cannot be seen with the unaided eye."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كلمة «دقيقة» تعني أنها صغيرة جدًا.",
+            "en": "The word ‘micro’ means they are very small."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فكّر في أمثلة نافعة (مثل بعض بكتيريا التحلل أو صناعة اللبن) وأمثلة ضارة (مسببات مرض).",
+            "en": "Think of helpful examples (some decomposers or yoghurt-making bacteria) and harmful ones (some disease-causing microbes)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المخلوقات الحية الدقيقة صغيرة جدًا. منها النافع في التحلل أو بعض الصناعات الغذائية، ومنها ما قد يسبب مرضًا. ليست كلها ضارة، ولا هي نباتات زهرية كبيرة.",
+        "en": "Microorganisms are very small. Some help in decomposition or in food production, and some may cause disease. They are not all harmful, and they are not large flowering plants."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q18",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-MICROBES"
+      ],
+      "stem": {
+        "ar": "من الأدوار النافعة التي قد تقوم بها بعض المخلوقات الدقيقة في النظام البيئي:",
+        "en": "A helpful role that some microorganisms may play in an ecosystem is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تحليل بقايا المخلوقات وإعادة مواد إلى التربة",
+            "en": "Breaking down remains of organisms and returning materials to the soil"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "إيقاف البناء الضوئي في جميع النباتات إلى الأبد",
+            "en": "Stopping photosynthesis in all plants forever"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إيقاف البناء الضوئي يضر النظام البيئي، وليس دورًا نافعًا عامًا.",
+            "en": "Stopping photosynthesis would harm the ecosystem; it is not a generally helpful role."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تحويل الهواء إلى صخور في ثانية واحدة",
+            "en": "Turning air into rock in one second"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست عملية حيوية واقعية للمخلوقات الدقيقة.",
+            "en": "That is not a realistic life process of microorganisms."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "منع أي تحلل للورق وأوراق الشجر الساقطة",
+            "en": "Preventing any decay of paper and fallen leaves"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التحلل النافع تعيد فيه المحللات المواد إلى البيئة.",
+            "en": "Helpful decay is how decomposers return materials to the environment."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المحللات تعيد المواد إلى البيئة.",
+            "en": "Decomposers return materials to the environment."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كثير من المحللات مخلوقات دقيقة.",
+            "en": "Many decomposers are microorganisms."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "بعض المخلوقات الدقيقة تعمل محللات: تفكك البقايا وتعيد مواد إلى التربة، فيستفيد منها النبات. هذا دور نافع في النظام البيئي.",
+        "en": "Some microorganisms act as decomposers: they break down remains and return materials to the soil, which plants can then use. That is a helpful role in the ecosystem."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q19",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-BODY-SYSTEMS"
+      ],
+      "stem": {
+        "ar": "الوظيفة الرئيسة لجهاز الدوران هي:",
+        "en": "The main job of the circulatory system is to:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "نقل الدم وما يحمله من غذاء وأكسجين إلى أجزاء الجسم",
+            "en": "Carry blood, with food and oxygen, to parts of the body"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "هضم الطعام في الفم فقط ثم التوقف",
+            "en": "Digest food in the mouth only and then stop"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الهضم وظيفة الجهاز الهضمي، ولا يتوقف عند الفم.",
+            "en": "Digestion is the job of the digestive system, and it does not stop in the mouth."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "إخراج البول فقط دون أي دور آخر",
+            "en": "Remove urine only, with no other role"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إخراج الفضلات السائلة يرتبط بالجهاز الإخراجي (مثل الكليتين).",
+            "en": "Removing liquid waste is linked to the excretory system (for example the kidneys)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "صنع الغذاء من ضوء الشمس داخل العظام",
+            "en": "Make food from sunlight inside the bones"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الجسم البشري لا يقوم بالبناء الضوئي داخل العظام.",
+            "en": "The human body does not carry out photosynthesis inside bones."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الدم يتحرك في أوعية القلب والأوعية الدموية.",
+            "en": "Blood moves through the heart and blood vessels."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اسأل: ماذا يُنقل مع الدم؟",
+            "en": "Ask: what is carried with the blood?"
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "جهاز الدوران ينقل الدم الذي يحمل الغذاء والأكسجين (ونواتج أخرى) إلى خلايا الجسم. الهضم للجهاز الهضمي، وإخراج البول للإخراجي، وصنع الغذاء من الضوء للنبات.",
+        "en": "The circulatory system carries blood, which transports food and oxygen (and other materials) to body cells. Digestion belongs to the digestive system, urine to the excretory system, and food-making from light to plants."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q20",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-BODY-SYSTEMS"
+      ],
+      "stem": {
+        "ar": "أي الأجهزة مسؤول مسؤولية رئيسة عن تفكيك الطعام إلى مواد يستطيع الجسم امتصاصها؟",
+        "en": "Which system is mainly responsible for breaking food down into materials the body can absorb?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الجهاز الهضمي",
+            "en": "The digestive system"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الجهاز العظمي فقط",
+            "en": "The skeletal system only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الجهاز العظمي يدعم الجسم ويحمي أعضاء، لكنه لا يهضم الطعام.",
+            "en": "The skeletal system supports the body and protects organs, but it does not digest food."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الجهاز الدوري فقط من غير أعضاء هضم",
+            "en": "The circulatory system only, with no digestive organs"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الدوران ينقل المواد بعد الهضم والامتصاص، أما تفكيك الطعام فللهضم.",
+            "en": "Circulation transports materials after digestion and absorption; breaking food down is digestion."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الجهاز التنفسي فقط",
+            "en": "The respiratory system only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الجهاز التنفسي يعنى بتبادل الغازات، لا بتفكيك الطعام.",
+            "en": "The respiratory system is concerned with gas exchange, not with breaking down food."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تتبع مسار اللقمة: فم، ثم مريء ومعدة وأمعاء.",
+            "en": "Follow a bite of food: mouth, then oesophagus, stomach, and intestines."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هذه الأعضاء تنتمي إلى الجهاز الهضمي.",
+            "en": "These organs belong to the digestive system."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجهاز الهضمي يفكك الطعام ميكانيكيًا وكيميائيًا حتى يمكن امتصاص المواد النافعة. الأجهزة الأخرى لها وظائف مختلفة.",
+        "en": "The digestive system breaks food down mechanically and chemically so useful materials can be absorbed. The other systems have different jobs."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q21",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-BODY-SYSTEMS"
+      ],
+      "stem": {
+        "ar": "تبادل الأكسجين وثاني أكسيد الكربون مع الهواء وظيفة رئيسة لـ:",
+        "en": "Exchanging oxygen and carbon dioxide with the air is a main job of the:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الجهاز التنفسي",
+            "en": "Respiratory system"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الجهاز الهضمي فقط",
+            "en": "Digestive system only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الهضم يفكك الطعام، أما تبادل الغازات فللجهاز التنفسي (الرئتين).",
+            "en": "Digestion breaks down food; gas exchange belongs to the respiratory system (the lungs)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الجلد بوصفه جهاز هضم كامل",
+            "en": "The skin acting as a complete digestive system"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الجلد حماية وإحساس، وليس جهاز تنفس كاملًا ولا جهاز هضم كاملًا.",
+            "en": "The skin protects and senses; it is not a complete respiratory or digestive system."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الشعرة فقط",
+            "en": "A hair only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الشعر ليس عضو تبادل الغازات مع الهواء.",
+            "en": "Hair is not the organ that exchanges gases with the air."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فكّر في الأعضاء التي نستخدمها عند الشهيق والزفير.",
+            "en": "Think of the organs we use when we inhale and exhale."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الرئتان جزء من الجهاز التنفسي.",
+            "en": "The lungs are part of the respiratory system."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجهاز التنفسي، وخصوصًا الرئتين، يتبادل الأكسجين وثاني أكسيد الكربون مع الهواء. الهضم والجلد والشعر لها وظائف أخرى.",
+        "en": "The respiratory system, especially the lungs, exchanges oxygen and carbon dioxide with the air. Digestion, skin, and hair have other functions."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q22",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-BODY-SYSTEMS"
+      ],
+      "stem": {
+        "ar": "التخلص من فضلات ذائبة في الدم (مثل عمل الكليتين) يرتبط أساسًا بـ:",
+        "en": "Removing dissolved wastes from the blood (for example, the work of the kidneys) is mainly linked to the:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الجهاز الإخراجي",
+            "en": "Excretory system"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الجهاز العظمي بوصفه مضخة دم",
+            "en": "Skeletal system acting as a blood pump"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ضخ الدم من وظائف القلب في جهاز الدوران، لا العظام كمضخة.",
+            "en": "Pumping blood is the job of the heart in the circulatory system, not of the bones as a pump."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "البلاستيدات الخضراء في اليد",
+            "en": "Chloroplasts in the hand"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "خلايا جسم الإنسان ليس فيها بلاستيدات خضراء.",
+            "en": "Human body cells do not contain chloroplasts."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "صنع الغذاء في الورقة فقط",
+            "en": "Food-making in the leaf only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صنع الغذاء في الورقة عملية نباتية (بناء ضوئي).",
+            "en": "Food-making in a leaf is a plant process (photosynthesis)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الكليتان تساعدان على تنقية الدم من فضلات ذائبة.",
+            "en": "The kidneys help clean dissolved wastes from the blood."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هذا العمل جزء من الإخراج.",
+            "en": "That work is part of excretion."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجهاز الإخراجي (ومنه الكليتان) يتخلص من فضلات ذائبة ويساعد على ضبط بعض مواد الجسم. العظام والبلاستيدات وصنع غذاء الورقة ليست هذا الدور.",
+        "en": "The excretory system (including the kidneys) removes dissolved wastes and helps regulate some body materials. Bones, chloroplasts, and leaf food-making are not that role."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q23",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-HEALTH"
+      ],
+      "stem": {
+        "ar": "أي العادات الآتية تدعم عمل أجهزة الجسم دعمًا سليمًا؟",
+        "en": "Which of the following habits supports the healthy work of body systems?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تناول غذاء متنوع والشرب الكافي من الماء مع النشاط والحركة",
+            "en": "Eating a varied diet, drinking enough water, and staying physically active"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "السهر الطويل يوميًا مع إهمال شرب الماء",
+            "en": "Staying up very late every day and hardly drinking any water"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قلة النوم وقلة الماء ترهق أجهزة الجسم.",
+            "en": "Too little sleep and too little water strain body systems."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تجنب أي حركة طوال الأسبوع من غير سبب صحي",
+            "en": "Avoiding all movement all week with no health reason"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحركة المنتظمة تدعم العضلات والعظام والدوران.",
+            "en": "Regular movement supports muscles, bones, and circulation."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تناول ملح أكثر بكثير من الحاجة كل وجبة",
+            "en": "Eating far more salt than needed at every meal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الإفراط في الملح لا يدعم صحة الدوران والجسم عامة.",
+            "en": "Excess salt does not support circulatory or general health."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الصحة اليومية ترتبط بالغذاء والماء والحركة والراحة.",
+            "en": "Everyday health is linked to food, water, movement, and rest."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اختر العادة التي تُعين الأجهزة لا التي ترهقها.",
+            "en": "Choose the habit that helps the systems rather than strains them."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الغذاء المتنوع والماء الكافي والنشاط عادات تدعم الهضم والدوران والعضلات. السهر الشديد وقلة الماء والخمول والإفراط في الملح لا تدعم صحة الأجهزة.",
+        "en": "A varied diet, enough water, and activity support digestion, circulation, and muscles. Extreme late nights, too little water, inactivity, and excess salt do not support healthy systems."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q24",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-FOOD-WEB"
+      ],
+      "stem": {
+        "ar": "في سلسلة غذائية: نبات → جراد → طائر. المخلوق الذي يصنع غذاءه بنفسه هو:",
+        "en": "In the food chain plant → grasshopper → bird, the organism that makes its own food is the:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الطائر",
+            "en": "Bird"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الطائر مستهلك يتغذى على حيوان آخر.",
+            "en": "The bird is a consumer that eats another animal."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الجراد",
+            "en": "Grasshopper"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الجراد مستهلك يتغذى على النبات.",
+            "en": "The grasshopper is a consumer that eats the plant."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "النبات",
+            "en": "Plant"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الشمس بوصفها مخلوقًا حيًا",
+            "en": "The Sun, described as a living organism"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الشمس مصدر طاقة للبناء الضوئي، لكنها ليست مخلوقًا حيًا في السلسلة.",
+            "en": "The Sun is an energy source for photosynthesis, but it is not a living organism in the chain."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المنتج يصنع غذاءه، وغالبًا يكون نباتًا أخضر.",
+            "en": "A producer makes its own food, and is often a green plant."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المستهلك يتغذى على مخلوق آخر.",
+            "en": "A consumer feeds on another organism."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "النبات منتج يصنع غذاءه بالبناء الضوئي. الجراد والطائر مستهلكان. الشمس مصدر طاقة وليست مخلوقًا حيًا.",
+        "en": "The plant is a producer that makes food by photosynthesis. The grasshopper and the bird are consumers. The Sun is an energy source, not a living organism."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q25",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-FOOD-WEB"
+      ],
+      "stem": {
+        "ar": "إذا اختفت النباتات من نظام بيئي لفترة طويلة، فما الأثر الأرجح في السلسلة الغذائية؟",
+        "en": "If plants disappeared from an ecosystem for a long time, what would most likely happen in the food chain?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "يتأثر المستهلكون لأن مصدر الغذاء الأول قد فُقد",
+            "en": "Consumers would be affected because the first food source would be gone"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "يزداد الغذاء لكل الحيوانات تلقائيًا",
+            "en": "Food would automatically increase for every animal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اختفاء النباتات يقلل الغذاء لا يزيده.",
+            "en": "The loss of plants reduces food; it does not increase it."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لا يتأثر أي مخلوق لأن الحيوانات تصنع غذاءها من الضوء دائمًا",
+            "en": "No organism would be affected, because animals always make food from light"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحيوانات لا تقوم بالبناء الضوئي كما تفعل النباتات الخضراء.",
+            "en": "Animals do not carry out photosynthesis the way green plants do."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تتحول الصخور فورًا إلى منتجات خضراء",
+            "en": "Rocks would immediately turn into green producers"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الصخور ليست منتجات حية تصنع غذاءً بالبناء الضوئي.",
+            "en": "Rocks are not living producers that make food by photosynthesis."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "النباتات (المنتجات) قاعدة معظم السلاسل الغذائية على اليابسة.",
+            "en": "Plants (producers) are the base of most food chains on land."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إذا فُقدت القاعدة تأثر من يعتمد عليها مباشرة وغير مباشرة.",
+            "en": "If the base is lost, those that depend on it directly and indirectly are affected."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المنتجات تصنع الغذاء الذي يدخل السلسلة. اختفاؤها يحرم المستهلكين من مصدر الغذاء الأول، فيتأثر النظام كله.",
+        "en": "Producers make the food that enters the chain. If they disappear, consumers lose their first food source, and the whole system is affected."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q26",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-FOOD-WEB"
+      ],
+      "stem": {
+        "ar": "هرم الطاقة في نظام بيئي يوضح عادة أن:",
+        "en": "An energy pyramid in an ecosystem usually shows that:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الطاقة المتاحة تقل كلما ارتفعنا إلى مستوى غذائي أعلى",
+            "en": "The energy available decreases as we go up to a higher feeding level"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "المستهلك العلوي يملك دائمًا طاقة أكثر من كل النباتات مجتمعة",
+            "en": "The top consumer always has more energy than all the plants combined"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قاعدة الهرم (المنتجات) تحمل عادة القدر الأكبر من الطاقة المتاحة.",
+            "en": "The base of the pyramid (producers) usually holds the greatest amount of available energy."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الطاقة تزداد كلما ابتعدنا عن المنتج",
+            "en": "Energy increases the farther we move from the producer"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "العكس هو الشائع: جزء من الطاقة يُفقد في كل مستوى.",
+            "en": "The opposite is typical: some energy is lost at each level."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لا تنتقل أي طاقة بين المستويات",
+            "en": "No energy moves between levels"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الطاقة تنتقل عبر الغذاء، لكن ليس بكاملها إلى المستوى التالي.",
+            "en": "Energy does move through food, but not all of it reaches the next level."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شكل الهرم عريض من أسفل وأضيق من أعلى.",
+            "en": "A pyramid is wide at the bottom and narrower at the top."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "القاعدة للمنتجات، وكل مستوى أعلى يحتفظ بجزء فقط من الطاقة.",
+            "en": "The base is the producers, and each higher level keeps only part of the energy."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في هرم الطاقة تكون أكبر كمية طاقة متاحة عند المنتجات، وتقل الطاقة المتاحة عند الصعود إلى المستهلكين، لأن جزءًا منها يُستخدم أو يُفقد في كل مستوى.",
+        "en": "In an energy pyramid, the greatest amount of available energy is at the producers, and available energy decreases toward higher consumers, because some is used or lost at each level."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q27",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-ECOSYSTEM"
+      ],
+      "stem": {
+        "ar": "النظام البيئي يتكون من:",
+        "en": "An ecosystem is made up of:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "المخلوقات الحية والعوامل غير الحية في مكان تتفاعل فيه",
+            "en": "Living organisms and non-living factors in a place where they interact"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الصخور فقط من غير أي ماء أو هواء أو أحياء",
+            "en": "Rocks only, with no water, air, or living things"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النظام البيئي يشمل أحياء وعوامل غير حية كالضوء والماء والتربة والهواء.",
+            "en": "An ecosystem includes living things and non-living factors such as light, water, soil, and air."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "المخلوقات الحية فقط مع إهمال الماء والحرارة والضوء",
+            "en": "Living organisms only, ignoring water, temperature, and light"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "العوامل غير الحية جزء أساسي من النظام البيئي.",
+            "en": "Non-living factors are an essential part of an ecosystem."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "النجوم البعيدة فقط خارج الأرض",
+            "en": "Distant stars only, beyond Earth"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النظام البيئي مفهوم لبيئة محددة تتفاعل فيها أحياء وعوامل غير حية، لا للنجوم البعيدة وحدها.",
+            "en": "An ecosystem is a particular environment where organisms and non-living factors interact, not distant stars alone."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كلمة «نظام بيئي» تجمع البيئة وما يعيش فيها.",
+            "en": "The term ‘ecosystem’ brings together an environment and what lives in it."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أمثلة لعوامل غير حية: ضوء، ماء، حرارة، تربة، هواء.",
+            "en": "Examples of non-living factors: light, water, temperature, soil, air."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "النظام البيئي يشمل المخلوقات الحية والعوامل غير الحية في مكانٍ ما، والتفاعلات بينها. لا يُختزل في صخور فقط أو أحياء فقط أو نجوم بعيدة.",
+        "en": "An ecosystem includes the living organisms and non-living factors in a place, and the interactions among them. It is not only rocks, only organisms, or only distant stars."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q28",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-ECOSYSTEM"
+      ],
+      "stem": {
+        "ar": "أي المقارنات الآتية بين نظامين بيئيين أدق؟",
+        "en": "Which comparison between two ecosystems is the most accurate?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الصحراء والغابة تختلفان غالبًا في كمية الماء والغطاء النباتي وأنواع المخلوقات",
+            "en": "A desert and a forest often differ in the amount of water, plant cover, and kinds of organisms"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "كل الأنظمة البيئية لها كمية المطر نفسها دائمًا",
+            "en": "Every ecosystem always has exactly the same amount of rain"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كمية المطر تختلف كثيرًا بين صحراء وغابة مثلًا.",
+            "en": "Rainfall differs greatly between a desert and a forest, for example."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لا توجد عوامل غير حية في أي نظام بيئي",
+            "en": "There are no non-living factors in any ecosystem"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الماء والضوء والحرارة والتربة عوامل غير حية موجودة في الأنظمة البيئية.",
+            "en": "Water, light, temperature, and soil are non-living factors present in ecosystems."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أنواع المخلوقات لا تختلف أبدًا من مكان إلى آخر",
+            "en": "The kinds of organisms never differ from one place to another"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اختلاف الظروف يؤدي إلى اختلاف أنواع المخلوقات.",
+            "en": "Different conditions lead to different kinds of organisms."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قارن عاملًا غير حي (كالماء) وما ينتج عنه من غطاء نباتي.",
+            "en": "Compare a non-living factor (such as water) and the plant cover that follows from it."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ثم اربط ذلك بأنواع الحيوانات التي تستطيع العيش هناك.",
+            "en": "Then link that to the kinds of animals that can live there."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الأنظمة البيئية تختلف في عوامل غير حية مثل الماء والحرارة، فيختلف الغطاء النباتي وأنواع المخلوقات. الصحراء والغابة مثال واضح.",
+        "en": "Ecosystems differ in non-living factors such as water and temperature, so plant cover and the kinds of organisms also differ. A desert and a forest are a clear example."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q29",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6S-T1-RESOURCES"
+      ],
+      "stem": {
+        "ar": "أي الموارد الآتية يُعد غير متجدد على مقياس حياة الإنسان؟",
+        "en": "Which of the following is considered a non-renewable resource on a human lifetime scale?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ضوء الشمس",
+            "en": "Sunlight"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ضوء الشمس مورد متجدد باستمرار من منظور حياتنا اليومية.",
+            "en": "Sunlight is a continually renewed resource from the point of view of daily life."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الرياح",
+            "en": "Wind"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الرياح مورد متجدد يُستخدم في طاقة نظيفة.",
+            "en": "Wind is a renewable resource used in clean energy."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "النفط",
+            "en": "Petroleum (oil)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ماء المطر الذي يعود في دورة الماء",
+            "en": "Rainwater that returns through the water cycle"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "دورة الماء تجعل هذا المورد متجددًا إذا أُحسن استخدامه وحمايته من التلوث.",
+            "en": "The water cycle makes this resource renewable if it is used wisely and kept from pollution."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المورد غير المتجدد يُستهلك أسرع بكثير مما يتجدد طبيعيًا.",
+            "en": "A non-renewable resource is used up far faster than it forms naturally."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الوقود الأحفوري مثل النفط يتكوّن عبر أزمنة جيولوجية طويلة.",
+            "en": "Fossil fuels such as oil form over long geological times."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "النفط مورد غير متجدد لأنه يتكون في أزمنة طويلة جدًا. ضوء الشمس والرياح وماء الدورة موارد متجددة (مع ضرورة حماية الماء من التلوث والإهدار).",
+        "en": "Oil is non-renewable because it forms over very long times. Sunlight, wind, and cycling water are renewable (though water must still be protected from pollution and waste)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6S-Q30",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6S-T1-RESOURCES"
+      ],
+      "stem": {
+        "ar": "أي السلوكيات الآتية يحافظ على موارد الأرض؟",
+        "en": "Which of the following actions helps protect Earth’s resources?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "إصلاح التسرب في أنابيب الماء وإطفاء المصابيح غير المستخدمة",
+            "en": "Repairing leaking water pipes and switching off unused lights"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "رمي النفايات في مجرى وادٍ موسمي",
+            "en": "Dumping waste into a seasonal stream bed"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تلويث المجاري المائية يضر التربة والماء والمخلوقات.",
+            "en": "Polluting watercourses harms soil, water, and living things."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "قطع كل أشجار حديقة عامة من غير حاجة أو إعادة زراعة",
+            "en": "Cutting down every tree in a public garden with no need or replanting"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إزالة النبات دون حاجة يضر التربة والهواء والتنوع الحيوي.",
+            "en": "Removing plants without need harms soil, air, and biodiversity."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ترك الصنبور مفتوحًا ساعات من غير استخدام",
+            "en": "Leaving a tap running for hours with no use"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا إهدار لمورد ماء ثمين.",
+            "en": "This wastes a precious water resource."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الحفاظ يعني تقليل الهدر والتلوث وإعادة الاستخدام عند الإمكان.",
+            "en": "Conservation means reducing waste and pollution and reusing when possible."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اختر السلوك الذي يوفر ماءً أو طاقة أو يحمي البيئة.",
+            "en": "Choose the action that saves water or energy or protects the environment."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "إصلاح تسرب الماء وإطفاء المصابيح غير اللازمة يقلل الهدر ويحافظ على الموارد. رمي النفايات في الأودية وقطع الأشجار بلا حاجة وترك الصنبور مفتوحًا تضر الموارد.",
+        "en": "Fixing leaks and switching off unused lights reduces waste and protects resources. Dumping waste in stream beds, cutting trees without need, and leaving taps running harm resources."
+      },
+      "points": 1
+    }
+  ]
+}

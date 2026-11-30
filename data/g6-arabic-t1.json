@@ -1,0 +1,2656 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g6-arabic-t1",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "لغتي للسادس — الفصل الدراسي الأول",
+      "en": "Grade 6 Arabic (Lughati) — Term 1"
+    },
+    "subtitle": {
+      "ar": "ثلاثون سؤالًا أصليًا في وحدة قدوات ومثل عليا",
+      "en": "Thirty original questions from the Role models unit"
+    },
+    "grade": 6,
+    "gradeLabel": {
+      "ar": "الصف السادس الابتدائي",
+      "en": "Grade 6"
+    },
+    "stage": "elementary",
+    "subject": "arabic",
+    "subjectLabel": {
+      "ar": "لغتي",
+      "en": "Arabic"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "تدريب للفصل الأول: همزتا الوصل والقطع، ابن، الهمزة المتوسطة والمتطرفة، كان وإنّ وأخواتهما، اسم الفاعل والمفعول واسم الآلة، ومهارات القراءة والتلخيص والتعبير. الأسئلة أصلية ولا تنسخ نصوص الكتاب.",
+      "en": "Term 1 practice: connecting and cutting hamza, ibn, medial and final hamza, kana and inna and their sisters, participles and nouns of instrument, plus reading, summary, and speaking skills. Items are original and do not copy textbook passages."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 2700,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G6A-T1-HAMZA-WASL-QAT",
+      "label": {
+        "ar": "همزتا الوصل والقطع",
+        "en": "Connecting and cutting hamza"
+      },
+      "chapter": {
+        "ar": "الظواهر الإملائية",
+        "en": "Spelling patterns"
+      }
+    },
+    {
+      "id": "G6A-T1-IBN",
+      "label": {
+        "ar": "كتابة ابن وابنة",
+        "en": "Spelling of ibn and ibnah"
+      },
+      "chapter": {
+        "ar": "الظواهر الإملائية",
+        "en": "Spelling patterns"
+      }
+    },
+    {
+      "id": "G6A-T1-HAMZA-MID",
+      "label": {
+        "ar": "الهمزة المتوسطة والمتطرفة",
+        "en": "Medial and final hamza"
+      },
+      "chapter": {
+        "ar": "الظواهر الإملائية",
+        "en": "Spelling patterns"
+      }
+    },
+    {
+      "id": "G6A-T1-KANA",
+      "label": {
+        "ar": "كان وأخواتها",
+        "en": "Kana and its sisters"
+      },
+      "chapter": {
+        "ar": "التراكيب اللغوية",
+        "en": "Grammar structures"
+      }
+    },
+    {
+      "id": "G6A-T1-INNA",
+      "label": {
+        "ar": "إن وأخواتها",
+        "en": "Inna and its sisters"
+      },
+      "chapter": {
+        "ar": "التراكيب اللغوية",
+        "en": "Grammar structures"
+      }
+    },
+    {
+      "id": "G6A-T1-PARTICIPLES",
+      "label": {
+        "ar": "اسم الفاعل واسم المفعول من الثلاثي",
+        "en": "Active and passive participles from the triliteral verb"
+      },
+      "chapter": {
+        "ar": "الصرف",
+        "en": "Morphology"
+      }
+    },
+    {
+      "id": "G6A-T1-INSTRUMENT",
+      "label": {
+        "ar": "اسم الآلة",
+        "en": "The noun of instrument"
+      },
+      "chapter": {
+        "ar": "الصرف",
+        "en": "Morphology"
+      }
+    },
+    {
+      "id": "G6A-T1-SCAN",
+      "label": {
+        "ar": "استراتيجيات القراءة: التصفح والمسح",
+        "en": "Reading strategies: browse and scan"
+      },
+      "chapter": {
+        "ar": "الاستماع والقراءة والتواصل",
+        "en": "Listening, reading, and communication"
+      }
+    },
+    {
+      "id": "G6A-T1-SUMMARY",
+      "label": {
+        "ar": "بناء النص: وصف الشخصية والتلخيص",
+        "en": "Text structure: character description and summary"
+      },
+      "chapter": {
+        "ar": "الاستماع والقراءة والتواصل",
+        "en": "Listening, reading, and communication"
+      }
+    },
+    {
+      "id": "G6A-T1-LISTEN",
+      "label": {
+        "ar": "الاستماع إلى السيرة",
+        "en": "Listening to biography"
+      },
+      "chapter": {
+        "ar": "الاستماع والقراءة والتواصل",
+        "en": "Listening, reading, and communication"
+      }
+    },
+    {
+      "id": "G6A-T1-WRITE-SPEAK",
+      "label": {
+        "ar": "التعبير الشفهي والكتابي",
+        "en": "Oral and written expression"
+      },
+      "chapter": {
+        "ar": "الاستماع والقراءة والتواصل",
+        "en": "Listening, reading, and communication"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G6A-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-WASL-QAT"
+      ],
+      "stem": {
+        "ar": "في أي الكلمات الآتية همزة قطع؟",
+        "en": "In which of the following words is the initial hamza a cutting hamza (hamzat al-qat)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "اسم",
+            "en": "ism (name)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "همزة «اسم» همزة وصل تُنطق في الابتداء وتسقط في الوصل.",
+            "en": "The hamza of ism is a connecting hamza: pronounced at the start of speech and dropped in connected speech."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ابن",
+            "en": "ibn (son of)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "همزة «ابن» همزة وصل.",
+            "en": "The hamza of ibn is a connecting hamza."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "أكل",
+            "en": "akala (he ate)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "استخرج",
+            "en": "istakhraja (he extracted)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "همزة الماضي السداسي «استخرج» همزة وصل.",
+            "en": "The hamza of the six-letter past verb istakhraja is a connecting hamza."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "همزة القطع تُكتب وتُنطق دائمًا، في الابتداء وفي الوصل.",
+            "en": "A cutting hamza is always written and always pronounced, at the start and in connected speech."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كثير من الأفعال الثلاثية الماضية المبدوءة بهمزة تكون همزتها همزة قطع، مثل أكل وأخذ.",
+            "en": "Many triliteral past verbs that begin with hamza have a cutting hamza, such as akala and akhadha."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«أكل» فعل ثلاثي ماضٍ همزته همزة قطع (أَكَلَ). أما «اسم» و«ابن» و«استخرج» فهمزاتها همزات وصل.",
+        "en": "Akala is a triliteral past verb whose hamza is a cutting hamza. Ism, ibn, and istakhraja all begin with a connecting hamza."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-WASL-QAT"
+      ],
+      "stem": {
+        "ar": "همزة كلمة «انطلق» في أولها هي:",
+        "en": "The hamza at the beginning of the word intalaqa (‘he set off’) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "همزة قطع لأنها تُنطق في الوصل كما تُنطق في الابتداء",
+            "en": "A cutting hamza, because it is pronounced in connected speech just as at the start"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "في الوصل تسقط همزة «انطلق» نطقًا: قالَ انطلقَ → تُنطق دون همزة قطع بارزة. فهي همزة وصل.",
+            "en": "In connected speech the hamza of intalaqa is dropped: it is a connecting hamza, not a cutting hamza."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "همزة وصل لأن الفعل خماسي يبدأ بألف وصل",
+            "en": "A connecting hamza, because this five-letter verb begins with a connecting alif"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ليست همزة، بل تاء مربوطة",
+            "en": "Not a hamza at all, but a ta’ marbuta"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أول الكلمة ألف/همزة، وليست تاءً مربوطة (والتاء المربوطة تكون في آخر بعض الأسماء).",
+            "en": "The word begins with an alif/hamza, not a ta’ marbuta (which appears at the end of some nouns)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "همزة متطرفة في آخر الفعل",
+            "en": "A final hamza at the end of the verb"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المطلوب نوع الهمزة في أول الكلمة لا في آخرها. «انطلق» لا تنتهي بهمزة.",
+            "en": "The question is about the hamza at the beginning, not the end. Intalaqa does not end with a hamza."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ماضي الخماسي والسداسي همزته همزة وصل، وكذلك أمرهما ومصدرهما غالبًا.",
+            "en": "The past tense of five- and six-letter verbs has a connecting hamza, and so, typically, do their imperatives and verbal nouns."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مثال خماسي: انطلق، افتتح. مثال سداسي: استخرج، استمع.",
+            "en": "Five-letter examples: intalaqa, iftataha. Six-letter examples: istakhraja, istama‘a."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«انطلق» فعل خماسي ماضٍ، وهمزته همزة وصل: تثبت في الابتداء وتسقط في الوصل.",
+        "en": "Intalaqa is a five-letter past verb, and its hamza is a connecting hamza: kept when starting speech and dropped in connected speech."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-WASL-QAT"
+      ],
+      "stem": {
+        "ar": "أي الجمل الآتية كُتبت فيها همزة القطع بشكل صحيح في أول الاسم؟",
+        "en": "In which sentence is the cutting hamza written correctly at the beginning of the noun?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ذهب احمد إلى المسجد.",
+            "en": "Went ahmad to the mosque. (hamza omitted on Ahmad)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "«أحمد» علم همزته همزة قطع، فتُكتب بالألف المهموزة: أحمد.",
+            "en": "Ahmad is a proper name whose hamza is a cutting hamza, so it is written with a marked alif: أحمد."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ذهب أحمد إلى المسجد.",
+            "en": "Ahmad went to the mosque."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ذهب احمدُ إلى المسجد دون همزة ظاهرة لأنه اسم وصل.",
+            "en": "Went ahmad to the mosque, with no visible hamza, because it is a connecting-hamza name."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اسم «أحمد» ليس من الأسماء التي همزتها وصل (مثل اسم وابن). همزته قطع.",
+            "en": "The name Ahmad is not one of the connecting-hamza nouns (such as ism and ibn). Its hamza is a cutting hamza."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ذهب إحمَد إلى المسجد بهمزة تحت الألف مكسورة دائمًا.",
+            "en": "Went Ihmad to the mosque, with a kasra hamza under the alif always."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "همزة «أحمد» مفتوحة على الألف (أَحمد)، لا مكسورة تحتها (إحمد).",
+            "en": "The hamza of Ahmad is fatha on the alif (Ahmad), not kasra under it (Ihmad)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أكثر الأعلام المبدوءة بهمزة مثل أحمد وإبراهيم همزتها همزة قطع.",
+            "en": "Most proper names that begin with hamza, such as Ahmad and Ibrahim, have a cutting hamza."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "همزة «أحمد» مفتوحة وتُكتب على الألف.",
+            "en": "The hamza of Ahmad is fatha and is written on the alif."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصواب: «ذهب أحمد إلى المسجد». «أحمد» همزته همزة قطع مفتوحة. لا تُحذف، ولا تُكسر إلى «إحمد».",
+        "en": "The correct sentence is ‘Ahmad went to the mosque.’ Ahmad has a cutting hamza with fatha. It is not omitted, and it is not written with kasra as Ihmad."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-WASL-QAT"
+      ],
+      "stem": {
+        "ar": "في الجملة «واستمعْ إلى القصة» همزة «استمع» بعد الواو:",
+        "en": "In the sentence ‘wastami‘ ila al-qissa’ (and listen to the story), the hamza of istami‘ after the waw is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "همزة وصل تسقط في النطق بعد الواو",
+            "en": "A connecting hamza that is dropped in pronunciation after the waw"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "همزة قطع يجب نطقها قوية بعد الواو كهمزة «أكل»",
+            "en": "A cutting hamza that must be pronounced strongly after the waw, like the hamza of akala"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أمر السداسي «استمع» همزته وصل، فلا تُنطق بعد واو العطف كما تُنطق همزة القطع.",
+            "en": "The imperative of the six-letter verb istami‘ has a connecting hamza, so it is not pronounced after the conjunction waw the way a cutting hamza is."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "همزة متوسطة على واو",
+            "en": "A medial hamza written on a waw"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الهمزة هنا في أول الفعل، لا همزة متوسطة في وسط الكلمة.",
+            "en": "The hamza here is at the beginning of the verb, not a medial hamza in the middle of a word."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ليست مكتوبة أصلًا في الفعل السداسي",
+            "en": "Not written at all in a six-letter verb"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "همزة الوصل تُكتب ألفًا، لكنها تسقط نطقًا في الوصل.",
+            "en": "A connecting hamza is written as an alif, but it is dropped in pronunciation in connected speech."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أمر السداسي مثل استمع واستخرج همزته همزة وصل.",
+            "en": "The imperative of a six-letter verb such as istami‘ or istakhrij has a connecting hamza."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بعد حرف عطف متحرك تسقط همزة الوصل في النطق: وَسْتَمِعْ.",
+            "en": "After a vowelled conjunction the connecting hamza is dropped in speech: wastami‘."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«استمع» أمر من سداسي، فهمزته همزة وصل. بعد الواو تُكتب الألف وتسقط في النطق: وَسْتَمِعْ.",
+        "en": "Istami‘ is the imperative of a six-letter verb, so its hamza is a connecting hamza. After the waw the alif is written but dropped in pronunciation: wastami‘."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-IBN"
+      ],
+      "stem": {
+        "ar": "أي الجمل الآتية كُتبت فيها كلمة «ابن» وفق القاعدة حين تقع بين علمين؟",
+        "en": "In which sentence is ibn written according to the rule that applies when it stands between two proper names?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "فاز عمر ابن الخطاب بالسباق. (بألف ثابتة بين العلمين)",
+            "en": "Omar ibn al-Khattab won the race. (alif kept between the two names)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إذا وقعت «ابن» بين علمين وكانت نعتًا ولم تقع أول السطر، تسقط ألفها: عمر بن الخطاب.",
+            "en": "When ibn sits between two proper names as an epithet and is not at the start of the line, its alif is dropped: Omar bn al-Khattab."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "فاز عمر بن الخطاب بالسباق.",
+            "en": "Omar bn al-Khattab won the race."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "فاز عمر بنالخطاب بالسباق. (موصولة بما بعدها)",
+            "en": "Omar bnal-Khattab won the race. (joined to the following word)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "«بن» كلمة مستقلة لا تُلصق بالعلم الذي بعدها.",
+            "en": "Bn is a separate word; it is not joined to the following name."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "فاز بن عمر الخطاب بالسباق. (بتقديم بن على العلم الأول)",
+            "en": "Bn Omar al-Khattab won the race. (bn placed before the first name)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الترتيب الصحيح: العلم الأول ثم بن ثم العلم الثاني.",
+            "en": "The correct order is the first name, then bn, then the second name."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تسقط ألف «ابن» إذا وقعت بين علمين وكانت نعتًا لغير أول السطر.",
+            "en": "The alif of ibn is dropped when it stands between two proper names as an epithet and is not at the start of a line."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فتُكتب: عمر بن الخطاب، محمد بن سالم.",
+            "en": "So we write: Omar bn al-Khattab, Muhammad bn Salim."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصواب: «فاز عمر بن الخطاب بالسباق» بألف محذوفة لأن «بن» وقعت بين علمين. لا تُثبت الألف هنا، ولا تُلصق بما بعدها، ولا تُقدَّم على العلم الأول.",
+        "en": "The correct form is ‘Omar bn al-Khattab won the race’, with the alif dropped because bn stands between two proper names. The alif is not kept here, bn is not joined to the next word, and it is not placed before the first name."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q06",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-IBN"
+      ],
+      "stem": {
+        "ar": "متى تُثبت ألف «ابن» في الكتابة؟",
+        "en": "When is the alif of ibn kept in writing?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "دائمًا حتى إذا وقعت بين علمين في وسط السطر",
+            "en": "Always, even when it stands between two names in the middle of a line"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بين العلمين في وسط السطر تسقط الألف، ولا تُثبت دائمًا.",
+            "en": "Between two names in the middle of a line the alif is dropped; it is not always kept."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "إذا وقعت في أول السطر، أو لم تقع بين علمين",
+            "en": "When it comes at the start of the line, or does not stand between two proper names"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لا تُكتب كلمة ابن في العربية أصلًا",
+            "en": "The word ibn is never written in Arabic at all"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الكلمة مستعملة وتُكتب، مع قاعدة لحذف الألف أو إثباتها.",
+            "en": "The word is used and written; there is simply a rule for dropping or keeping the alif."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "فقط داخل الأرقام الحسابية",
+            "en": "Only inside arithmetic numerals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "القاعدة إملائية في الأسماء، لا علاقة لها بالأرقام.",
+            "en": "The rule is a spelling rule for names, and has nothing to do with numerals."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الحذف ليس في كل موضع، بل في شرط معروف.",
+            "en": "The alif is not dropped in every position; there is a known condition."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إذا بدأت بها السطر، أو قلت: «جاء ابن سالم»، تثبت الألف.",
+            "en": "If it begins the line, or you say ja’a ibn Salim, the alif is kept."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "تُثبت الألف إذا وقعت «ابن» أول السطر، أو لم تقع بين علمين (مثل: جاء ابن سالم، أو ابن خلدون عالم). وتسقط بين علمين نعتًا في وسط السطر.",
+        "en": "The alif is kept when ibn begins the line, or when it does not stand between two proper names (for example ja’a ibn Salim, or Ibn Khaldun is a scholar). It is dropped when it is an epithet between two names in the middle of a line."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q07",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-MID"
+      ],
+      "stem": {
+        "ar": "الكتابة الصحيحة لكلمة بمعنى «طلب معرفة» على وزن فَعَلَ هي:",
+        "en": "The correct spelling of the verb meaning ‘he asked’ on the pattern fa‘ala is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "سأل",
+            "en": "sa’ala (hamza on alif)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "سئل",
+            "en": "su’ila / si’ila written with hamza on ya without the intended fatha pattern"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إذا كانت حركة الهمزة الفتحة وحركة ما قبلها الفتحة كتبت على ألف: سَأَلَ. «سئل» تناسب حركة أخرى (مثل الكسر).",
+            "en": "When the hamza and the letter before it both have fatha, the hamza is written on an alif: sa’ala. A ya seat fits a kasra instead."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "سؤل",
+            "en": "su’l / su’ila with hamza on waw"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الواو تناسب الضمة الأقوى، لا فتح الهمزة وما قبلها في سَأَلَ.",
+            "en": "A waw seat fits a stronger damma, not the two fathas in sa’ala."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "سءل",
+            "en": "s_l with hamza on the line between consonants"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الهمزة المتوسطة لا تُكتب على السطر هنا لأن الحركتين فتحتان، ومقعدها الألف.",
+            "en": "The medial hamza is not written on the line here, because both vowels are fatha and its seat is an alif."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "للهمزة المتوسطة نقارن حركتها بحركة الحرف الذي قبلها، والأقوى يحدد المقعد.",
+            "en": "For a medial hamza, compare its vowel with the vowel of the letter before it; the stronger one chooses the seat."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الكسر أقوى من الضم، والضم أقوى من الفتح، والفتح أقوى من السكون. والفتح يناسبه الألف.",
+            "en": "Kasra outranks damma, damma outranks fatha, and fatha outranks sukun. Fatha takes an alif seat."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في «سَأَلَ» حركة الهمزة الفتحة وحركة السين الفتحة، فالأقوى فتح، وتُكتب الهمزة على ألف: سأل.",
+        "en": "In sa’ala the hamza has fatha and so does the seen before it, so the stronger vowel is fatha, and the hamza is written on an alif: سأل."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q08",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-MID"
+      ],
+      "stem": {
+        "ar": "لماذا تُكتب الهمزة على ياء في كلمة «بئر»؟",
+        "en": "Why is the hamza written on a ya seat in the word bi’r (well)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لأن ما قبلها مكسور، والكسر أقوى من سكون الهمزة، فناسبها النبرة/الياء",
+            "en": "Because the letter before it has kasra, and kasra outranks the hamza’s sukun, so a ya seat is used"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لأن ما قبلها مضموم دائمًا",
+            "en": "Because the letter before it always has damma"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الباء في «بئر» مكسورة (بِـ)، وليست مضمومة.",
+            "en": "The ba’ in bi’r has kasra, not damma."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لأن الهمزة المتطرفة بعد ألف مد",
+            "en": "Because it is a final hamza after a long alif"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الهمزة هنا متوسطة، والكلمة ليست منتهية بهمزة بعد ألف.",
+            "en": "The hamza here is medial, and the word does not end with a hamza after a long alif."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لأن كل همزة في العربية تُكتب على ياء",
+            "en": "Because every hamza in Arabic is written on a ya"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مقعد الهمزة يتغير حسب الحركة الأقوى: ألف أو واو أو ياء أو على السطر.",
+            "en": "The hamza’s seat changes with the strongest vowel: alif, waw, ya, or on the line."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "في «بِئْر» الباء مكسورة والهمزة ساكنة.",
+            "en": "In bi’r the ba’ has kasra and the hamza has sukun."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الكسر أقوى من السكون، والكسر يناسبه رسم الهمزة على ياء.",
+            "en": "Kasra outranks sukun, and kasra takes a ya seat."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "حركة ما قبل الهمزة كسرة، والهمزة ساكنة، والكسر أقوى، فتُكتب على نبرة/ياء: بئر.",
+        "en": "The letter before the hamza has kasra, and the hamza has sukun. Kasra is stronger, so the hamza is written on a ya seat: بئر."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q09",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-MID"
+      ],
+      "stem": {
+        "ar": "الكتابة الصحيحة للكلمة التي تعني «رئيس القوم» من الفعل رأس، والهمزة فيها مكسورة، هي:",
+        "en": "The correct spelling of the word meaning ‘chief’, from the verb ra’sa, in which the hamza has kasra, is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "رءيس",
+            "en": "ra’is with hamza on the line"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الهمزة المكسورة تُكتب على ياء/نبرة، لا على السطر في هذا الموضع.",
+            "en": "A kasra hamza is written on a ya seat, not on the line in this position."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "رئيس",
+            "en": "ra’is with hamza on ya"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "رؤيس",
+            "en": "ru’ays / ra’is with hamza on waw"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مقعد الواو يناسب الضمة. هنا الهمزة مكسورة، والكسر أقوى فيُكتب على ياء.",
+            "en": "A waw seat fits damma. Here the hamza has kasra, which is stronger, so the seat is ya."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "رأسْيس",
+            "en": "ra’sis with an extra consonant"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست الصورة الإملائية الصحيحة للكلمة.",
+            "en": "This is not the correct spelling of the word."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إذا كانت حركة الهمزة كسرة، فالكسر أقوى الحركات، ومقعدها الياء.",
+            "en": "If the hamza itself has kasra, kasra is the strongest vowel, and its seat is ya."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لذلك نكتب: رئيس، سُئل (إذا كُسرت الهمزة)، مئتين.",
+            "en": "So we write ra’is, and similarly other kasra-hamza forms such as su’ila."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في «رئيس» الهمزة مكسورة، والكسر أقوى، فتُكتب على ياء: رئيس. ليست على السطر ولا على واو.",
+        "en": "In ra’is the hamza has kasra, and kasra is strongest, so it is written on a ya seat: رئيس. Not on the line and not on a waw."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q10",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-HAMZA-MID"
+      ],
+      "stem": {
+        "ar": "الهمزة المتطرفة في كلمة «شاطئ» تُكتب على ياء لأن:",
+        "en": "The final hamza in shati’ (shore) is written on a ya because:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ما قبلها مكسور",
+            "en": "The letter before it has kasra"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ما قبلها مفتوح",
+            "en": "The letter before it has fatha"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إذا كان ما قبل الهمزة المتطرفة مفتوحًا كُتبت على ألف، مثل قرأ ونبأ. أما «شاطئ» فما قبلها مكسور (الطاء).",
+            "en": "If the letter before a final hamza has fatha, the hamza is written on an alif, as in qara’a and naba’. In shati’ the letter before it has kasra."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ما قبلها ساكن سكونًا صحيحًا كالدفء",
+            "en": "The letter before it has a true sukun, as in dif’ (warmth)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد الساكن الصحيح تُكتب الهمزة المتطرفة على السطر، مثل دفء وضوء. «شاطئ» ما قبلها مكسور.",
+            "en": "After a true sukun a final hamza is written on the line, as in dif’ and daw’. In shati’ the previous letter has kasra."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ما قبلها مضموم كـ «لؤلؤ» في بعض المواضع",
+            "en": "The letter before it has damma, as in some positions of lu’lu’"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الضم يناسب رسم الهمزة على واو. الطاء في «شاطئ» مكسورة.",
+            "en": "Damma fits a waw seat. The ta’ in shati’ has kasra."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الهمزة المتطرفة يُنظر فيها إلى حركة الحرف الذي قبلها فقط.",
+            "en": "For a final hamza, look only at the vowel of the letter before it."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الكسر: على ياء (شاطئ). الفتح: على ألف (قرأ). الضم: على واو (تنبؤ). السكون: على السطر (دفء).",
+            "en": "Kasra: on ya (shati’). Fatha: on alif (qara’a). Damma: on waw. Sukun: on the line (dif’)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في «شاطئ» الحرف الذي قبل الهمزة مكسور، فتُكتب الهمزة المتطرفة على ياء. ولو كان مفتوحًا لكُتبت على ألف، ولو ساكنًا فعلى السطر.",
+        "en": "In shati’ the letter before the hamza has kasra, so the final hamza is written on a ya. If that letter had fatha, the hamza would be on an alif; if it had sukun, the hamza would be on the line."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q11",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-KANA"
+      ],
+      "stem": {
+        "ar": "في الجملة «كان الجوُّ صحوًا» اسم كان وخبرها هما:",
+        "en": "In the sentence kana al-jawwu sahwan (‘the weather was clear’), the ism and khabar of kana are:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الاسم: الجوُّ (مرفوع) — الخبر: صحوًا (منصوب)",
+            "en": "Ism: al-jawwu (nominative) — khabar: sahwan (accusative)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الاسم: صحوًا — الخبر: الجوُّ",
+            "en": "Ism: sahwan — khabar: al-jawwu"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اسم كان هو المبتدأ الأصلي بعد دخول كان (الجو)، والخبر هو الوصف (صحوًا)، مع عكس الإعراب بعد النسخ.",
+            "en": "The ism of kana is the original subject (al-jaww), and the khabar is the description (sahwan), with the case marking reversed after the copula."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الجوُّ وصحوًا كلاهما اسم كان، ولا خبر لها",
+            "en": "Both words are the ism of kana, and there is no khabar"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كان تحتاج إلى اسم وخبر معًا.",
+            "en": "Kana needs both an ism and a khabar."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الاسم منصوب والخبر مرفوع في كان",
+            "en": "The ism is accusative and the khabar nominative with kana"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا حكم إنّ وأخواتها لا كان وأخواتها. كان ترفع الاسم وتنصب الخبر.",
+            "en": "That is the rule for inna and its sisters, not for kana. Kana raises the ism and sets the khabar in the accusative."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كان وأخواتها تدخل على المبتدأ والخبر: ترفع الاسم وتنصب الخبر.",
+            "en": "Kana and its sisters enter a subject–predicate sentence: they raise the ism and set the khabar in the accusative."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ابحث عن المرفوع بعد كان فهو اسمها، وعن المنصوب فهو خبرها.",
+            "en": "Look for the nominative after kana — that is its ism — and the accusative — that is its khabar."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«الجوُّ» اسم كان مرفوع، و«صحوًا» خبرها منصوب. لا يُعكس الحكمان كما في إنّ.",
+        "en": "Al-jawwu is the nominative ism of kana, and sahwan is its accusative khabar. The cases are not the other way around as they are with inna."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q12",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-KANA"
+      ],
+      "stem": {
+        "ar": "أي الجمل الآتية استُعملت فيها «أصبح» استعمال كان وأخواتها استعمالًا صحيحًا؟",
+        "en": "In which sentence is asbaha used correctly, in the same way as kana and its sisters?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "أصبح الطالبُ نشيطًا.",
+            "en": "The student became energetic. (talib-u nashit-an)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "أصبح الطالبَ نشيطٌ.",
+            "en": "asbaha al-talib-a nashit-un (cases reversed)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا عكس الإعراب. أصبح ككان: ترفع الاسم (الطالبُ) وتنصب الخبر (نشيطًا).",
+            "en": "The cases are reversed. Asbaha, like kana, raises the ism (al-talibu) and sets the khabar in the accusative (nashitan)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "أصبح نشيطٌ الطالبَ.",
+            "en": "asbaha nashit-un al-talib-a (order and cases mixed)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الخبر نُصب في غير موضعه والاسم رُفع خطأ. الأصل: أصبح الطالبُ نشيطًا.",
+            "en": "The khabar and ism have mixed cases. The standard form is asbaha al-talibu nashitan."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أصبحْ الطالبانِ نشيطانِ بالرفع في الخبر.",
+            "en": "asbaha the two students energetic, with the khabar left nominative"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الخبر بعد أصبح يكون منصوبًا: نشيطَيْن، لا مرفوعًا نشيطانِ.",
+            "en": "The khabar after asbaha is accusative: nashitayn, not nominative nashitani."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أصبح من أخوات كان: ترفع الاسم وتنصب الخبر.",
+            "en": "Asbaha is one of kana’s sisters: it raises the ism and sets the khabar in the accusative."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مثال قياسي: أصبح الجوُّ جميلًا / أصبح الطالبُ نشيطًا.",
+            "en": "A standard example: asbaha al-jawwu jamilan / asbaha al-talibu nashitan."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصواب: «أصبح الطالبُ نشيطًا». الاسم مرفوع والخبر منصوب. الخيارات الأخرى تعكس الإعراب أو ترفع الخبر خطأ.",
+        "en": "The correct sentence is asbaha al-talibu nashitan. The ism is nominative and the khabar accusative. The other options reverse the cases or leave the khabar nominative by mistake."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q13",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-KANA"
+      ],
+      "stem": {
+        "ar": "في جملة «ليست السماءُ صافيةً» كلمة «ليست»:",
+        "en": "In the sentence laysat al-sama’u safiyatan (‘the sky is not clear’), the word laysat:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "من أخوات كان، واسمها السماءُ وخبرها صافيةً",
+            "en": "Is one of kana’s sisters; its ism is al-sama’u and its khabar is safiyatan"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "من أخوات إنّ، لذلك السماءَ منصوبة وصافيةٌ مرفوعة",
+            "en": "Is one of inna’s sisters, so al-sama’a would be accusative and safiyatun nominative"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليس من أخوات كان لا إنّ. لذلك ترفع الاسم وتنصب الخبر.",
+            "en": "Laysa belongs with kana, not with inna. So it raises the ism and sets the khabar in the accusative."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "حرف جر يجر السماء",
+            "en": "Is a preposition that puts al-sama’ in the genitive"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليس فعل ناسخ (جامد) من أخوات كان، وليست حرف جر.",
+            "en": "Laysa is a copular (defective) verb from kana’s sisters, not a preposition."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لا عمل لها في الجملة",
+            "en": "Has no grammatical effect in the sentence"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لها عمل النسخ: رفع الاسم ونصب الخبر.",
+            "en": "It does have an effect: it raises the ism and sets the khabar in the accusative."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ليس / ليست من أخوات كان، وتفيد النفي.",
+            "en": "Laysa / laysat is one of kana’s sisters and expresses negation."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اعمل عمل كان: اسم مرفوع وخبر منصوب.",
+            "en": "It works like kana: nominative ism and accusative khabar."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«ليست» من أخوات كان. اسمها «السماءُ» مرفوع، وخبرها «صافيةً» منصوب. ليست من أخوات إنّ ولا حرف جر.",
+        "en": "Laysat is one of kana’s sisters. Its ism al-sama’u is nominative, and its khabar safiyatan is accusative. It is not one of inna’s sisters and not a preposition."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q14",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-KANA"
+      ],
+      "stem": {
+        "ar": "خبر «ما زال» في جملة «ما زال البابُ مفتوحًا» هو:",
+        "en": "The khabar of ma zala in the sentence ma zala al-babu maftuhan (‘the door is still open’) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "البابُ",
+            "en": "al-babu (the door)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "«البابُ» اسم ما زال لأنه مرفوع وهو المبتدأ الأصلي.",
+            "en": "Al-babu is the ism of ma zala, because it is nominative and is the original subject."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مفتوحًا",
+            "en": "maftuhan (open)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ما",
+            "en": "ma"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "«ما» جزء من الناسخ «ما زال»، وليست الخبر.",
+            "en": "Ma is part of the copula ma zala, not the khabar."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "زال فقط من غير اسم وخبر",
+            "en": "zala alone, with no ism or khabar"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ما زال ناسخ يحتاج إلى اسم وخبر.",
+            "en": "Ma zala is a copula that needs an ism and a khabar."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ما زال من أخوات كان، وتفيد استمرار الاتصاف.",
+            "en": "Ma zala is one of kana’s sisters, and it means that the description still holds."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الخبر هو الوصف المنصوب بعد الاسم المرفوع.",
+            "en": "The khabar is the accusative description after the nominative ism."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "اسم ما زال هو «البابُ»، وخبرها «مفتوحًا» منصوب.",
+        "en": "The ism of ma zala is al-babu, and its khabar is the accusative maftuhan."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q15",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-KANA"
+      ],
+      "stem": {
+        "ar": "أي الكلمات الآتية ليست من أخوات كان؟",
+        "en": "Which of the following is not one of kana’s sisters?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "صار",
+            "en": "sara (became)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صار من أخوات كان المشهورة.",
+            "en": "Sara is one of the well-known sisters of kana."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ظل",
+            "en": "zalla (remained / kept on)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ظل من أخوات كان.",
+            "en": "Zalla is one of kana’s sisters."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لعل",
+            "en": "la‘alla (perhaps)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "بات",
+            "en": "bata (became / spent the night being)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بات من أخوات كان.",
+            "en": "Bata is one of kana’s sisters."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أخوات كان أشهرها: كان، أصبح، أضحى، ظل، بات، صار، ليس، ما زال، ما دام، ما برح، ما انفك، ما فتئ.",
+            "en": "The best-known sisters of kana include kana, asbaha, adha, zalla, bata, sara, laysa, ma zala, ma dama, ma bariha, ma infakka, ma fati’a."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لعل من أخوات إنّ، لا من أخوات كان.",
+            "en": "La‘alla belongs with inna, not with kana."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«لعل» من أخوات إنّ (تنصب الاسم وترفع الخبر). أما صار وظل وبات فمن أخوات كان.",
+        "en": "La‘alla is one of inna’s sisters (it sets the ism in the accusative and raises the khabar). Sara, zalla, and bata belong with kana."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q16",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-INNA"
+      ],
+      "stem": {
+        "ar": "في الجملة «إن العلمَ نورٌ» اسم إنّ وخبرها هما:",
+        "en": "In the sentence inna al-‘ilma nurun (‘knowledge is light’), the ism and khabar of inna are:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الاسم: العلمَ (منصوب) — الخبر: نورٌ (مرفوع)",
+            "en": "Ism: al-‘ilma (accusative) — khabar: nurun (nominative)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الاسم: نورٌ — الخبر: العلمَ",
+            "en": "Ism: nurun — khabar: al-‘ilma"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اسم إنّ هو ما كان مبتدأ (العلم)، ويُنصب. والخبر (نورٌ) يبقى مرفوعًا.",
+            "en": "The ism of inna is the original subject (al-‘ilm), now accusative. The khabar (nurun) stays nominative."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "كلاهما منصوب",
+            "en": "Both are accusative"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إنّ تنصب الاسم فقط وترفع الخبر.",
+            "en": "Inna sets only the ism in the accusative and raises the khabar."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "كلاهما مرفوع كحكم كان",
+            "en": "Both are nominative, as with the rule for kana"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حكم كان عكس هذا في الخبر: كان ترفع الاسم وتنصب الخبر.",
+            "en": "Kana’s rule is the other way around for the khabar: kana raises the ism and sets the khabar in the accusative."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إنّ وأخواتها تنصب الاسم وترفع الخبر.",
+            "en": "Inna and its sisters set the ism in the accusative and raise the khabar."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هذا عكس عمل كان وأخواتها.",
+            "en": "This is the opposite of what kana and its sisters do."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«العلمَ» اسم إنّ منصوب، و«نورٌ» خبرها مرفوع.",
+        "en": "Al-‘ilma is the accusative ism of inna, and nurun is its nominative khabar."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q17",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-INNA"
+      ],
+      "stem": {
+        "ar": "أي الجمل صحيحة في استعمال «ليت»؟",
+        "en": "Which sentence uses layta correctly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "ليت الامتحانَ سهلٌ.",
+            "en": "layta al-imtihana sahlun (If only the exam were easy.)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ليت الامتحانُ سهلًا.",
+            "en": "layta al-imtihanu sahlan (cases reversed)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليت من أخوات إنّ: تنصب الاسم (الامتحانَ) وترفع الخبر (سهلٌ).",
+            "en": "Layta is one of inna’s sisters: it sets the ism in the accusative (al-imtihana) and raises the khabar (sahlun)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ليت الامتحانِ سهلٍ بالجر فيهما.",
+            "en": "layta al-imtihani sahlin, both in the genitive"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليت ليست حرف جر، ولا تجر الاسم والخبر.",
+            "en": "Layta is not a preposition, and it does not put the ism and khabar in the genitive."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ليت سهلٌ الامتحانَ برفع الاسم ونصب الخبر.",
+            "en": "layta sahlun al-imtihana, raising the ism and setting the khabar in the accusative"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا عمل كان لا عمل ليت.",
+            "en": "That is the work of kana, not of layta."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ليت من أخوات إنّ، وتفيد التمني.",
+            "en": "Layta is one of inna’s sisters and expresses a wish."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فتأتي: ليت + اسمًا منصوبًا + خبرًا مرفوعًا.",
+            "en": "So the pattern is layta + accusative ism + nominative khabar."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصواب: «ليت الامتحانَ سهلٌ». الاسم منصوب والخبر مرفوع. لا يُعكس الإعراب ولا يُجر الاسمان.",
+        "en": "The correct sentence is layta al-imtihana sahlun. The ism is accusative and the khabar nominative. The cases are not reversed, and the two nouns are not put in the genitive."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q18",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-INNA"
+      ],
+      "stem": {
+        "ar": "«كأن» في جملة «كأن القمرَ مصباحٌ» تفيد:",
+        "en": "In the sentence ka-anna al-qamara misbahun (‘it is as if the moon were a lamp’), ka-anna expresses:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "التشبيه",
+            "en": "Likeness / comparison (tashbih)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "النفي كليس",
+            "en": "Negation, as laysa does"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النفي من معاني ليس، لا من معنى كأن.",
+            "en": "Negation is a meaning of laysa, not of ka-anna."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "التمني كليت",
+            "en": "A wish, as layta does"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التمني معنى ليت. كأن للتشبيه.",
+            "en": "A wish is the meaning of layta. Ka-anna is for likeness."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الترجي كلعل",
+            "en": "Hope / expectation, as la‘alla does"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الترجي معنى لعل. كأن للتشبيه.",
+            "en": "Hope is the meaning of la‘alla. Ka-anna is for likeness."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "لكل أخت من أخوات إنّ معنى يميزها.",
+            "en": "Each of inna’s sisters has a meaning that distinguishes it."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إنّ/أنّ للتوكيد، كأن للتشبيه، لكنّ للاستدراك، ليت للتمني، لعل للترجي.",
+            "en": "Inna/anna emphasise, ka-anna likens, lakinna qualifies, layta wishes, and la‘alla hopes."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«كأن» من أخوات إنّ وتفيد التشبيه. عملها: نصب الاسم (القمرَ) ورفع الخبر (مصباحٌ).",
+        "en": "Ka-anna is one of inna’s sisters and expresses likeness. It sets the ism (al-qamara) in the accusative and raises the khabar (misbahun)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q19",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6A-T1-INNA"
+      ],
+      "stem": {
+        "ar": "أي الكلمات ليست من أخوات إنّ؟",
+        "en": "Which of the following is not one of inna’s sisters?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لكنّ",
+            "en": "lakinna (but / however)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لكنّ من أخوات إنّ وتفيد الاستدراك.",
+            "en": "Lakinna is one of inna’s sisters and expresses contrast or qualification."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لعل",
+            "en": "la‘alla (perhaps / I hope)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لعل من أخوات إنّ وتفيد الترجي.",
+            "en": "La‘alla is one of inna’s sisters and expresses hope or expectation."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "صار",
+            "en": "sara (became)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أنّ",
+            "en": "anna (that)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أنّ من أخوات إنّ وتفيد التوكيد وربط الجملة.",
+            "en": "Anna is one of inna’s sisters; it emphasises and links a clause."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أخوات إنّ: إنّ، أنّ، كأنّ، لكنّ، ليت، لعل.",
+            "en": "Inna’s sisters are inna, anna, ka-anna, lakinna, layta, and la‘alla."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صار من أخوات كان.",
+            "en": "Sara belongs with kana."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«صار» من أخوات كان (ترفع الاسم وتنصب الخبر). لكنّ ولعل وأنّ من أخوات إنّ.",
+        "en": "Sara is one of kana’s sisters (it raises the ism and sets the khabar in the accusative). Lakinna, la‘alla, and anna belong with inna."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q20",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-PARTICIPLES"
+      ],
+      "stem": {
+        "ar": "اسم الفاعل من الفعل الثلاثي «كتب» هو:",
+        "en": "The active participle of the triliteral verb kataba (‘he wrote’) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مكتوب",
+            "en": "maktub"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مكتوب اسم مفعول على وزن مفعول، لا اسم فاعل.",
+            "en": "Maktub is the passive participle on the pattern maf‘ul, not the active participle."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "كاتب",
+            "en": "katib"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مِكتاب",
+            "en": "miktab"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه صورة تشبه اسم آلة أو بناءً غير المطلوب. اسم الفاعل من الثلاثي على وزن فاعل.",
+            "en": "This looks like an instrument-noun pattern, not the required form. The active participle of a triliteral verb is on the pattern faa‘il."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "كِتابة",
+            "en": "kitaba"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كتابة مصدر، وليست اسم فاعل.",
+            "en": "Kitaba is a verbal noun (masdar), not an active participle."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسم الفاعل من الثلاثي على وزن فاعِل.",
+            "en": "The active participle of a triliteral verb is on the pattern faa‘il."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كتب → كاتب، قرأ → قارئ، شرب → شارب.",
+            "en": "Kataba → katib, qara’a → qari’, shariba → sharib."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "على وزن فاعل: كتب → كاتب. مكتوب اسم مفعول، وكتابة مصدر.",
+        "en": "On the pattern faa‘il: kataba → katib. Maktub is the passive participle, and kitaba is a verbal noun."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q21",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-PARTICIPLES"
+      ],
+      "stem": {
+        "ar": "اسم المفعول من الفعل الثلاثي «فتح» هو:",
+        "en": "The passive participle of the triliteral verb fataha (‘he opened’) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "فاتح",
+            "en": "fatih"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "فاتح اسم فاعل على وزن فاعل.",
+            "en": "Fatih is the active participle on the pattern faa‘il."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مفتوح",
+            "en": "maftuh"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مِفتاح",
+            "en": "miftah"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مفتاح اسم آلة على وزن مفعال، لا اسم مفعول.",
+            "en": "Miftah is a noun of instrument on the pattern mif‘aal, not a passive participle."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "فَتْح",
+            "en": "fath"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "فتح مصدر، وليس اسم مفعول.",
+            "en": "Fath is a verbal noun, not a passive participle."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسم المفعول من الثلاثي الصحيح على وزن مفعول.",
+            "en": "The passive participle of a sound triliteral verb is on the pattern maf‘ul."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فتح → مفتوح، كتب → مكتوب، شرب → مشروب.",
+            "en": "Fataha → maftuh, kataba → maktub, shariba → mashrub."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "فتح → مفتوح على وزن مفعول. فاتح اسم فاعل، ومفتاح اسم آلة، وفتح مصدر.",
+        "en": "Fataha → maftuh on the pattern maf‘ul. Fatih is the active participle, miftah is a noun of instrument, and fath is a verbal noun."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q22",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-PARTICIPLES"
+      ],
+      "stem": {
+        "ar": "اسم الفاعل من «قرأ» هو:",
+        "en": "The active participle of qara’a (‘he read’) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مقروء",
+            "en": "maqru’"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مقروء اسم مفعول (ما يُقرأ).",
+            "en": "Maqru’ is the passive participle (what is read)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "قارئ",
+            "en": "qari’"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "قراءة",
+            "en": "qira’a"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قراءة مصدر.",
+            "en": "Qira’a is a verbal noun."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مِقْرَأ",
+            "en": "miqra"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست صيغة اسم الفاعل من الثلاثي.",
+            "en": "This is not the active-participle form of the triliteral verb."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طبق وزن فاعل، مع بقاء الهمزة في لام الفعل.",
+            "en": "Apply the pattern faa‘il, keeping the hamza that is the verb’s final root letter."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قرأ → قارِئ.",
+            "en": "Qara’a → qari’."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "اسم الفاعل: قارئ. أما مقروء فاسم مفعول، وقراءة مصدر.",
+        "en": "The active participle is qari’. Maqru’ is the passive participle, and qira’a is a verbal noun."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q23",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-PARTICIPLES"
+      ],
+      "stem": {
+        "ar": "في جملة «الدرسُ مكتوبٌ على السبورة» كلمة «مكتوب» هي:",
+        "en": "In the sentence al-darsu maktubun ‘ala al-sabburati (‘the lesson is written on the board’), the word maktub is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "اسم فاعل من كتب",
+            "en": "An active participle from kataba"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اسم الفاعل من كتب هو كاتب. مكتوب على وزن مفعول.",
+            "en": "The active participle of kataba is katib. Maktub is on the pattern maf‘ul."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "اسم مفعول من كتب",
+            "en": "A passive participle from kataba"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "اسم آلة",
+            "en": "A noun of instrument"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "اسم الآلة مثل مفتاح ومبراة، لا مكتوب.",
+            "en": "Nouns of instrument include miftah and mibrah, not maktub."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "فعل ماضٍ",
+            "en": "A past-tense verb"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مكتوب اسم مشتق، والفعل الماضي هو كتب.",
+            "en": "Maktub is a derived noun; the past verb is kataba."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وزن مفعول يدل غالبًا على ما وقع عليه الفعل.",
+            "en": "The pattern maf‘ul usually refers to what the action fell upon."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الدرس مكتوب أي: كُتب، فهو اسم مفعول.",
+            "en": "Al-darsu maktub means it has been written, so the word is a passive participle."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«مكتوب» اسم مفعول من الثلاثي كتب على وزن مفعول، ومعناه أن الفعل وقع على الدرس.",
+        "en": "Maktub is the passive participle of the triliteral verb kataba, on the pattern maf‘ul, meaning the action fell upon the lesson."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q24",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-INSTRUMENT"
+      ],
+      "stem": {
+        "ar": "اسم الآلة من الفعل «فتح» على وزن مِفعال هو:",
+        "en": "The noun of instrument from fataha (‘he opened’) on the pattern mif‘aal is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مفتوح",
+            "en": "maftuh"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مفتوح اسم مفعول.",
+            "en": "Maftuh is a passive participle."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "فاتح",
+            "en": "fatih"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "فاتح اسم فاعل.",
+            "en": "Fatih is an active participle."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مفتاح",
+            "en": "miftah"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "فتحة",
+            "en": "fatha / fathah"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "فتحة ليست صيغة مِفعال لاسم الآلة هنا.",
+            "en": "Fathah is not the mif‘aal instrument form here."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "من أوزان اسم الآلة القياسية: مِفعال، مِفعل، مِفعلة.",
+            "en": "Standard patterns for the noun of instrument include mif‘aal, mif‘al, and mif‘alah."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فتح → مِفتاح على وزن مفعال.",
+            "en": "Fataha → miftah on the pattern mif‘aal."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "اسم الآلة القياسي: مفتاح. مفتوح اسم مفعول، وفاتح اسم فاعل.",
+        "en": "The standard noun of instrument is miftah. Maftuh is a passive participle, and fatih is an active participle."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q25",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-INSTRUMENT"
+      ],
+      "stem": {
+        "ar": "«مكنسة» اسم آلة على وزن:",
+        "en": "Miknasah (broom) is a noun of instrument on the pattern:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مِفعلة",
+            "en": "mif‘alah"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "فاعل",
+            "en": "faa‘il"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "فاعل وزن اسم الفاعل، مثل كانس.",
+            "en": "Faa‘il is the active-participle pattern, as in kanis."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مفعول",
+            "en": "maf‘ul"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مفعول وزن اسم المفعول، مثل مكنوس.",
+            "en": "Maf‘ul is the passive-participle pattern, as in maknus."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أفعل",
+            "en": "af‘al"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أفعل وزن يرد في التفضيل أو في أفعال، لا في مكنسة.",
+            "en": "Af‘al is a pattern used for the elative or for some verbs, not for miknasah."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انظر إلى هيكل الكلمة: مِـ + كنس + ة.",
+            "en": "Look at the shape of the word: mi- + knas + -ah."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هذا وزن مِفعلة، مثل مِلعقة ومِبراة.",
+            "en": "That is the pattern mif‘alah, like mil‘aqah (spoon) and mibrah (sharpener)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "مكنسة على وزن مِفعلة، وهو من أوزان اسم الآلة القياسية.",
+        "en": "Miknasah is on the pattern mif‘alah, one of the standard instrument-noun patterns."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q26",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-INSTRUMENT"
+      ],
+      "stem": {
+        "ar": "أي الكلمات الآتية اسم آلة؟",
+        "en": "Which of the following words is a noun of instrument?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "كاتب",
+            "en": "katib (writer)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كاتب اسم فاعل من كتب.",
+            "en": "Katib is the active participle of kataba."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مكتوب",
+            "en": "maktub (written)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مكتوب اسم مفعول.",
+            "en": "Maktub is a passive participle."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مِبرد",
+            "en": "mibrad (file / rasp)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "بردٌ (المصدر)",
+            "en": "bard (the verbal noun ‘filing’ / ‘cold’ as a masdar-like form)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المصدر يدل على الحدث، لا على الأداة. مبرد هو اسم الآلة على وزن مِفعل.",
+            "en": "The verbal noun names the event, not the tool. Mibrad is the instrument noun on the pattern mif‘al."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسم الآلة اسم يدل على الأداة التي يُفعل بها.",
+            "en": "A noun of instrument names the tool with which the action is done."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مبرد على وزن مِفعل من برد، مثل مِقصّ.",
+            "en": "Mibrad is on the pattern mif‘al from barada, like miqass (scissors)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "مِبرد اسم آلة على وزن مِفعل. كاتب اسم فاعل، ومكتوب اسم مفعول، والمصدر ليس أداة.",
+        "en": "Mibrad is a noun of instrument on the pattern mif‘al. Katib is an active participle, maktub is a passive participle, and the verbal noun is not a tool."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q27",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-SCAN"
+      ],
+      "stem": {
+        "ar": "إذا أردت أن تعرف بسرعة في أي فقرة ورد تاريخ محدد في مقال، فالاستراتيجية الأنسب هي:",
+        "en": "If you want to find quickly which paragraph of an article contains a specific date, the most suitable strategy is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "المسح (البحث عن معلومة محددة كرقم أو اسم)",
+            "en": "Scanning (searching for a specific detail such as a number or a name)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "حفظ المقال عن ظهر قلب قبل البحث",
+            "en": "Memorising the article by heart before searching"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحفظ الكامل ليس لازمًا لاستخراج تاريخ واحد.",
+            "en": "Full memorisation is not needed to extract a single date."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "إغلاق النص وتخمين التاريخ من غير قراءة",
+            "en": "Closing the text and guessing the date without reading"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التخمين من غير رجوع إلى النص لا يضمن المعلومة.",
+            "en": "Guessing without returning to the text does not secure the information."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "كتابة القصة من جديد بدل تحديد الموضع",
+            "en": "Rewriting the story instead of locating the detail"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إعادة الكتابة مهارة إنتاج، لا استراتيجية بحث سريع عن تفصيل.",
+            "en": "Rewriting is a production skill, not a strategy for quickly locating a detail."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التصفح نظرة عامة سريعة لأخذ فكرة عن النص.",
+            "en": "Browsing (skimming) is a quick overall look to get the gist of a text."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المسح بحث موجه عن كلمة أو رقم أو اسم محدد.",
+            "en": "Scanning is a targeted search for a particular word, number, or name."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "البحث عن تاريخ محدد يناسب المسح: تمر العين على الأرقام والكلمات المفتاحية حتى تجد المعلومة. التصفح أصلح لأخذ الفكرة العامة.",
+        "en": "Looking for a specific date suits scanning: the eye moves over figures and key words until the detail is found. Browsing is better for getting the general idea."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q28",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-SCAN"
+      ],
+      "stem": {
+        "ar": "التصفح (أخذ فكرة عامة عن النص) يناسب أن تبدأ به حين:",
+        "en": "Browsing (getting a general idea of a text) is a good first step when:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تريد معرفة موضوع النص وغرضه قبل القراءة الدقيقة",
+            "en": "You want to know the topic and purpose of the text before a close reading"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "تبحث فقط عن رقم هاتف واحد في دليل",
+            "en": "You are looking only for a single phone number in a directory"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "البحث عن رقم واحد يناسب المسح لا التصفح العام.",
+            "en": "Looking for a single number suits scanning, not general browsing."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تنسخ النص حرفًا حرفًا من غير فهم",
+            "en": "You copy the text letter by letter with no understanding"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النسخ الآلي ليس تصفحًا قرائيًا.",
+            "en": "Mechanical copying is not a reading-browse strategy."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تلغي العنوان والمقدمة عمدًا",
+            "en": "You deliberately skip the title and the introduction"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "العنوان والمقدمة من أهم ما يُنظر إليه عند التصفح.",
+            "en": "The title and introduction are among the first things to look at when browsing."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التصفح يعتمد على العنوان والعناوين الفرعية ومقدمة الفقرات.",
+            "en": "Browsing relies on the title, subheadings, and the openings of paragraphs."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الغاية فكرة عامة، لا استخراج رقم واحد.",
+            "en": "The aim is a general idea, not extracting a single figure."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التصفح مناسب قبل القراءة الدقيقة لمعرفة الموضوع والغرض. أما البحث عن رقم محدد فيُستخدم له المسح.",
+        "en": "Browsing is suitable before a close reading, to learn the topic and purpose. Scanning is used when you need a specific number."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q29",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6A-T1-SUMMARY"
+      ],
+      "stem": {
+        "ar": "عند تلخيص فقرة من سيرة شخصية، يُفضل أن:",
+        "en": "When summarizing a paragraph from a biography, it is best to:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تبقي الأفكار الرئيسة وتستغني عن التفاصيل المكررة",
+            "en": "Keep the main ideas and leave out repeated details"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "تنسخ كل جملة كما هي من غير اختصار",
+            "en": "Copy every sentence as it is, with no shortening"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التلخيص اختصار منظم، لا نسخ كامل.",
+            "en": "A summary is an organised shortening, not a complete copy."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تضيف أحداثًا لم ترد في النص حتى يطول",
+            "en": "Add events that are not in the text in order to make it longer"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التلخيص لا يزيد النص بأحداث غائبة.",
+            "en": "A summary does not lengthen the text with events that were not there."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تحذف الفكرة الرئيسة وتبقي مثالًا واحدًا فقط",
+            "en": "Delete the main idea and keep only a single example"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حذف الفكرة الرئيسة يُخلّ بالتلخيص.",
+            "en": "Dropping the main idea undermines the summary."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التلخيص نقل جوهر المعنى بكلامك في حيز أقصر.",
+            "en": "A summary retells the core meaning in your own words in a shorter space."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يُحافظ على الترتيب المنطقي وعلى أهم الصفات أو الأحداث.",
+            "en": "It keeps a logical order and the most important traits or events."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التلخيص الجيد يستبقي الأفكار الرئيسة ويحذف التكرار والتفاصيل الزائدة، من غير نسخ حرفي ومن غير إضافة أحداث ليست في النص.",
+        "en": "A good summary keeps the main ideas and drops repetition and extra detail, without verbatim copying and without adding events that are not in the text."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6A-Q30",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6A-T1-WRITE-SPEAK",
+        "G6A-T1-LISTEN"
+      ],
+      "stem": {
+        "ar": "عند تقديم حديث قصير عن قدوة، من العناصر المناسبة أن تذكر:",
+        "en": "When giving a short talk about a role model, a suitable set of elements to include is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "صفة بارزة، وعملًا قام به، وأثرًا يمكن الاقتداء به",
+            "en": "A distinctive trait, something the person did, and an effect others can follow"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ألوان جدار الغرفة فقط من غير ذكر الشخص",
+            "en": "Only the colours of the room walls, with no mention of the person"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ألوان الجدار ليست محور حديث القدوة.",
+            "en": "Wall colours are not the focus of a talk about a role model."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "قائمة طعام يوم واحد من غير ربط بصفة",
+            "en": "A single day’s menu, with no link to a trait"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قائمة الطعام لا تكفي وحدها لبناء صورة قدوة.",
+            "en": "A menu alone is not enough to build a picture of a role model."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أرقام صفحات فارغة في دفتر الرياضيات",
+            "en": "The page numbers of blank sheets in a maths notebook"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه تفاصيل لا تصف الشخصية ولا أثرها.",
+            "en": "Those details describe neither the person nor their influence."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وصف القدوة يقوم على الصفات والأعمال والأثر.",
+            "en": "A description of a role model is built on traits, deeds, and influence."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رتب الحديث: من هو / هي، ماذا فعل، ولماذا يُعد قدوة.",
+            "en": "Organise the talk: who the person is, what they did, and why they are a role model."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الحديث المناسب عن قدوة يذكر صفة واضحة وعملًا ملموسًا وأثرًا يمكن الاقتداء به. التفاصيل العشوائية عن الجدران أو الطعام أو الصفحات الفارغة لا تبني هذا الوصف.",
+        "en": "A suitable talk about a role model names a clear trait, a concrete deed, and an effect others can follow. Random details about walls, food, or blank pages do not build that description."
+      },
+      "points": 1
+    }
+  ]
+}

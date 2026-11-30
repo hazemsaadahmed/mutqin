@@ -1,0 +1,15 @@
+{
+  "name": "مُتقِن — Mutqin",
+  "short_name": "مُتقِن",
+  "description": "رفيق التدريب الذكي والتشخيص التفاعلي للاختبارات. Your smart practice companion and interactive exam diagnostic.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "lang": "ar",
+  "dir": "rtl",
+  "theme_color": "#1B2A4A",
+  "background_color": "#F8FAFC",
+  "icons": [
+    { "src": "favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+  ]
+}

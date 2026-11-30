@@ -1,0 +1,2688 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g9-arabic-t1",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "لغتي الخالدة للثالث المتوسط — الفصل الدراسي الأول",
+      "en": "Grade 9 Arabic — Term 1"
+    },
+    "subtitle": {
+      "ar": "ثلاثون سؤالًا أصليًا في وحدات الجزء الأول الثلاثة",
+      "en": "Thirty original questions covering the three units in Part 1"
+    },
+    "grade": 9,
+    "gradeLabel": {
+      "ar": "الصف الثالث المتوسط",
+      "en": "Grade 9 (3rd Intermediate)"
+    },
+    "stage": "intermediate",
+    "subject": "arabic",
+    "subjectLabel": {
+      "ar": "لغتي الخالدة",
+      "en": "Arabic"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "تدريب للفصل الأول: الألف اللينة، اسم الفاعل والمفعول، القسم والحال، الشرط والتمييز، صيغ المبالغة والتفضيل والمستثنى، مع مهارات الخطابة والسيرة وتوسيع الملخص. الأسئلة أصلية، وحدود الوحدات الثلاث في الجزء الأول تحتاج تأكيد المعلم.",
+      "en": "Term 1 practice: the soft alif, active and passive participles, the oath and the haal, conditionals and tamyiz, intensives, the elative and exception, plus formal speech, biography, and expanding a summary. Items are original; whether all three Part 1 units are taught in Term 1 needs teacher confirmation."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 2700,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G9A-T1-ALIF-LAYYINA",
+      "label": {
+        "ar": "الألف اللينة في الأفعال الثلاثية",
+        "en": "The soft alif in triliteral verbs"
+      },
+      "chapter": {
+        "ar": "الوحدة 1: حقوق وواجبات",
+        "en": "Unit 1: Rights and duties"
+      }
+    },
+    {
+      "id": "G9A-T1-RUQAH",
+      "label": {
+        "ar": "خط الرقعة: اللام و ال",
+        "en": "Ruq'ah handwriting: lam and al-"
+      },
+      "chapter": {
+        "ar": "الوحدة 1: حقوق وواجبات",
+        "en": "Unit 1: Rights and duties"
+      }
+    },
+    {
+      "id": "G9A-T1-ISM-FAIL",
+      "label": {
+        "ar": "اسم الفاعل",
+        "en": "The active participle"
+      },
+      "chapter": {
+        "ar": "الوحدة 1: حقوق وواجبات",
+        "en": "Unit 1: Rights and duties"
+      }
+    },
+    {
+      "id": "G9A-T1-OATH",
+      "label": {
+        "ar": "أسلوب القسم",
+        "en": "The oath construction"
+      },
+      "chapter": {
+        "ar": "الوحدة 1: حقوق وواجبات",
+        "en": "Unit 1: Rights and duties"
+      }
+    },
+    {
+      "id": "G9A-T1-HAAL",
+      "label": {
+        "ar": "الحال",
+        "en": "The circumstantial accusative (haal)"
+      },
+      "chapter": {
+        "ar": "الوحدة 1: حقوق وواجبات",
+        "en": "Unit 1: Rights and duties"
+      }
+    },
+    {
+      "id": "G9A-T1-SPEECH",
+      "label": {
+        "ar": "الخطابة والكلمة الرسمية",
+        "en": "Ceremonial / formal speech"
+      },
+      "chapter": {
+        "ar": "الوحدة 1: حقوق وواجبات",
+        "en": "Unit 1: Rights and duties"
+      }
+    },
+    {
+      "id": "G9A-T1-ISM-MAFUL",
+      "label": {
+        "ar": "اسم المفعول",
+        "en": "The passive participle"
+      },
+      "chapter": {
+        "ar": "الوحدة 2: أعلام معاصرون",
+        "en": "Unit 2: Contemporary figures"
+      }
+    },
+    {
+      "id": "G9A-T1-SHART",
+      "label": {
+        "ar": "أسلوب الشرط",
+        "en": "The conditional construction"
+      },
+      "chapter": {
+        "ar": "الوحدة 2: أعلام معاصرون",
+        "en": "Unit 2: Contemporary figures"
+      }
+    },
+    {
+      "id": "G9A-T1-TAMYIZ",
+      "label": {
+        "ar": "التمييز",
+        "en": "The specifying accusative (tamyiz)"
+      },
+      "chapter": {
+        "ar": "الوحدة 2: أعلام معاصرون",
+        "en": "Unit 2: Contemporary figures"
+      }
+    },
+    {
+      "id": "G9A-T1-BIOGRAPHY",
+      "label": {
+        "ar": "كتابة السيرة",
+        "en": "Biography writing"
+      },
+      "chapter": {
+        "ar": "الوحدة 2: أعلام معاصرون",
+        "en": "Unit 2: Contemporary figures"
+      }
+    },
+    {
+      "id": "G9A-T1-MUBALAGHA",
+      "label": {
+        "ar": "صيغ المبالغة",
+        "en": "Intensive forms"
+      },
+      "chapter": {
+        "ar": "الوحدة 3: أمن وازدهار",
+        "en": "Unit 3: Security and prosperity"
+      }
+    },
+    {
+      "id": "G9A-T1-TAFDIL",
+      "label": {
+        "ar": "اسم التفضيل",
+        "en": "The elative / comparative noun"
+      },
+      "chapter": {
+        "ar": "الوحدة 3: أمن وازدهار",
+        "en": "Unit 3: Security and prosperity"
+      }
+    },
+    {
+      "id": "G9A-T1-ISTITHNA",
+      "label": {
+        "ar": "المستثنى",
+        "en": "The excepted element"
+      },
+      "chapter": {
+        "ar": "الوحدة 3: أمن وازدهار",
+        "en": "Unit 3: Security and prosperity"
+      }
+    },
+    {
+      "id": "G9A-T1-EXPAND",
+      "label": {
+        "ar": "توسيع الملخص",
+        "en": "Expanding a summary"
+      },
+      "chapter": {
+        "ar": "الوحدة 3: أمن وازدهار",
+        "en": "Unit 3: Security and prosperity"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G9A-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-ALIF-LAYYINA"
+      ],
+      "stem": {
+        "ar": "الكتابة الصحيحة للفعل الماضي الثلاثي الذي مضارعه «يدعو» هي:",
+        "en": "The correct spelling of the triliteral past verb whose imperfect is yad‘u is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "دعا",
+            "en": "da‘a (alif maqsura written as ا)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "دعى",
+            "en": "da‘a written with ى"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المضارع يدعو بواو، فأصل الألف واو، وتُكتب ألفًا قائمة: دعا لا دعى.",
+            "en": "The imperfect yad‘u has a waw, so the alif comes from waw and is written as a tall alif: دعا, not ى."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "دعيَ بياء ظاهرة في الماضي الثلاثي على وزن رمى خطأ",
+            "en": "du‘iya, with a visible ya as if it were like rama"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست صورة الماضي الثلاثي المبني للمعلوم من يدعو.",
+            "en": "This is not the active triliteral past of yad‘u."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "دعو في الماضي بألف لينة محذوفة",
+            "en": "da‘aw in the past, with the soft alif omitted"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الماضي يُكتب بألف لينة تظهر في آخره: دعا.",
+            "en": "The past is written with a visible soft alif at the end: دعا."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إذا ظهر حرف العلة واوًا في المضارع فالألف في الماضي تُكتب ا.",
+            "en": "If the weak letter appears as waw in the imperfect, the alif in the past is written ا."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يدعو → دعا، كما يسمو → سما.",
+            "en": "Yad‘u → da‘a, just as yasmu → sama."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "مضارع «يدعو» يدل على أن أصل الألف واو، فتُكتب: دعا.",
+        "en": "The imperfect yad‘u shows that the alif comes from waw, so it is written دعا."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-ALIF-LAYYINA"
+      ],
+      "stem": {
+        "ar": "الكتابة الصحيحة للفعل الماضي الثلاثي الذي مضارعه «يرمي» هي:",
+        "en": "The correct spelling of the triliteral past verb whose imperfect is yarmi is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "رما",
+            "en": "rama written with tall alif ا"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المضارع يرمي بياء، فأصل الألف ياء، وتُكتب ألفًا لينة على صورة الياء: رمى.",
+            "en": "The imperfect yarmi has a ya, so the alif comes from ya and is written as ى: رمى."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "رمى",
+            "en": "rama (written رمى)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "رمو",
+            "en": "ramu"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست الكتابة القياسية للماضي الثلاثي.",
+            "en": "This is not the standard spelling of the triliteral past."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "رمٍ بحذف الألف اللينة",
+            "en": "ram, with the soft alif deleted"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الألف اللينة تُكتب في آخر الماضي.",
+            "en": "The soft alif is written at the end of the past verb."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إذا ظهر حرف العلة ياءً في المضارع كُتبت الألف اللينة ى.",
+            "en": "If the weak letter appears as ya in the imperfect, the soft alif is written ى."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يرمي → رمى، ويقضي → قضى، ويسعى → سعى.",
+            "en": "Yarmi → rama, yaqdi → qada, yas‘a → sa‘a."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "مضارع «يرمي» بياء، فأصل الألف ياء، والصواب: رمى.",
+        "en": "The imperfect yarmi has a ya, so the alif comes from ya, and the correct spelling is رمى."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-ALIF-LAYYINA"
+      ],
+      "stem": {
+        "ar": "أي الأفعال الآتية تُكتب ألفه اللينة ألفًا قائمة (ا) لأن أصلها واو؟",
+        "en": "Which of the following verbs is written with a tall alif (ا) because the alif comes from waw?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "سعى",
+            "en": "sa‘a"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يسعى بالياء، فتُكتب سعى بـ ى.",
+            "en": "Yas‘a has a ya, so sa‘a is written with ى."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "قضى",
+            "en": "qada"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يقضي بالياء، فتُكتب قضى بـ ى.",
+            "en": "Yaqdi has a ya, so qada is written with ى."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "سما",
+            "en": "sama"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "بنى",
+            "en": "bana"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يبني بالياء، فتُكتب بنى بـ ى.",
+            "en": "Yabni has a ya, so bana is written with ى."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أعد الفعل إلى المضارع أو المصدر لتعرف أصل الألف.",
+            "en": "Return the verb to the imperfect or the verbal noun to find the origin of the alif."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يسمو / السمو → الأصل واو → سما.",
+            "en": "Yasmu / al-sumuww → waw origin → sama."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "مضارع سما هو يسمو، فالأصل واو وتُكتب ألفًا قائمة: سما. أما سعى وقضى وبنى فأصلها ياء.",
+        "en": "The imperfect of sama is yasmu, so the origin is waw and it is written with a tall alif: سما. Sa‘a, qada, and bana come from ya."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q04",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-RUQAH"
+      ],
+      "stem": {
+        "ar": "عند كتابة اللام مع أل التعريف في خط الرقعة يُراعى أن:",
+        "en": "When writing lam with the definite article in Ruq'ah script, one should observe that:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الحروف تتصل وفق قواعد الوصل في الرقعة، مع تمييز اللام عن ألف أل بوضوح",
+            "en": "The letters join according to Ruq'ah joining rules, with lam clearly distinguished from the alif of al-"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "تُفكّك كل الحروف وتُكتب منفصلة كالأرقام دائمًا",
+            "en": "Every letter is detached and always written separately, like numerals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الرقعة خط متصلة حروفه في مواضع الوصل، وليست أرقامًا مفككة.",
+            "en": "Ruq'ah is a cursive hand whose letters join in their joining positions; it is not detached like numerals."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تُحذف اللام وأل معًا من كل اسم",
+            "en": "Lam and al- are both dropped from every noun"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أل التعريف تُكتب، والمطلوب جودة الوصل لا الحذف.",
+            "en": "The definite article is written; the point is to join it well, not to delete it."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "يُستبدل خط الرقعة بأرقام هندسية فقط",
+            "en": "Ruq'ah is replaced by geometric numerals only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السؤال عن خصائص وصل اللام وأل في الرقعة.",
+            "en": "The question is about how lam and al- join in Ruq'ah."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الرقعة خط سريع مترابط، لا نسخ مفكك.",
+            "en": "Ruq'ah is a swift, connected hand, not a detached naskh."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المطلوب وضوح اللام وألف أل عند الوصل.",
+            "en": "The point is that lam and the alif of al- stay clear when they join."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في الرقعة تُوصل اللام وأل التعريف وصلًا واضحًا يميّز الحروف، من غير حذف ومن غير تفكيك تام.",
+        "en": "In Ruq'ah, lam and the definite article are joined clearly so the letters stay distinct, without deletion and without fully detaching them."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-ISM-FAIL"
+      ],
+      "stem": {
+        "ar": "اسم الفاعل من الفعل الثلاثي «كتب» هو:",
+        "en": "The active participle of the triliteral verb kataba is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "كاتب",
+            "en": "katib"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مكتوب",
+            "en": "maktub"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مكتوب اسم مفعول على وزن مفعول.",
+            "en": "Maktub is the passive participle on the pattern maf‘ul."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مُكتِب",
+            "en": "muktib"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صيغة مُفعِل تناسب غير الثلاثي (مثل أكتب → مُكتِب)، لا الثلاثي المجرد كتب.",
+            "en": "The pattern muf‘il fits a non-triliteral verb (such as aktaba → muktib), not the bare triliteral kataba."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "كتابة",
+            "en": "kitaba"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كتابة مصدر.",
+            "en": "Kitaba is a verbal noun."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسم الفاعل من الثلاثي على وزن فاعل.",
+            "en": "The active participle of a triliteral verb is on the pattern faa‘il."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كتب → كاتب.",
+            "en": "Kataba → katib."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "على وزن فاعل: كتب → كاتب. مكتوب اسم مفعول، وكتابة مصدر.",
+        "en": "On the pattern faa‘il: kataba → katib. Maktub is a passive participle, and kitaba is a verbal noun."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-ISM-FAIL"
+      ],
+      "stem": {
+        "ar": "اسم الفاعل من «استخرج» هو:",
+        "en": "The active participle of istakhraja is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مُستخرَج",
+            "en": "mustakhraj (fatha before the last letter)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مُستخرَج اسم مفعول (بفتح ما قبل الآخر). اسم الفاعل يُكسر فيه ما قبل الآخر: مُستخرِج.",
+            "en": "Mustakhraj (fatha before the last letter) is the passive participle. The active participle has kasra before the last letter: mustakhrij."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مُستخرِج",
+            "en": "mustakhrij"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مُستخرِجِيّ على صيغة نسبة فقط",
+            "en": "mustakhriji, only as a nisba form"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المطلوب اسم الفاعل القياسي لا صيغة نسب.",
+            "en": "The question asks for the standard active participle, not a nisba form."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "استخراج",
+            "en": "istikhraj"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "استخراج مصدر.",
+            "en": "Istikhraj is a verbal noun."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "لغير الثلاثي: ابدأ بالمضارع، أبدل حرف المضارعة ميمًا مضمومة، واكسر ما قبل الآخر.",
+            "en": "For a non-triliteral verb: start from the imperfect, replace the prefix with a dammah-meem, and put kasra on the letter before last."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يستخرِج → مُستخرِج.",
+            "en": "Yastakhrij → mustakhrij."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المضارع يستخرِج، فاسم الفاعل مُستخرِج (كسر ما قبل الآخر). مُستخرَج اسم مفعول، واستخراج مصدر.",
+        "en": "The imperfect is yastakhrij, so the active participle is mustakhrij (kasra before the last letter). Mustakhraj is the passive participle, and istikhraj is a verbal noun."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q07",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-ISM-FAIL"
+      ],
+      "stem": {
+        "ar": "اسم الفاعل من «أكرم» هو:",
+        "en": "The active participle of akrama is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مُكرِم",
+            "en": "mukrim"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مُكرَم",
+            "en": "mukram"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مُكرَم اسم مفعول (فتح ما قبل الآخر).",
+            "en": "Mukram is the passive participle (fatha before the last letter)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "كارم",
+            "en": "karim / karim-like faa‘il form"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "وزن فاعل للثلاثي المجرد (كرم → كارم إن صيغ)، أما أكرم فغير ثلاثي على وزن أفعل، فيُصاغ منه مُكرِم.",
+            "en": "The pattern faa‘il is for the bare triliteral. Akrama is non-triliteral (af‘ala), so the participle is mukrim."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "إكرام",
+            "en": "ikram"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إكرام مصدر.",
+            "en": "Ikram is a verbal noun."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أكرم غير ثلاثي. خذ المضارع يُكرِم.",
+            "en": "Akrama is non-triliteral. Take the imperfect yukrim."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أبدل الياء ميمًا مضمومة وابقِ الكسر قبل الآخر: مُكرِم.",
+            "en": "Replace the prefix with a dammah-meem and keep kasra before the last letter: mukrim."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "يُكرِم → مُكرِم. أما مُكرَم فاسم مفعول، وإكرام مصدر.",
+        "en": "Yukrim → mukrim. Mukram is the passive participle, and ikram is a verbal noun."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q08",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-OATH"
+      ],
+      "stem": {
+        "ar": "في جملة «واللهِ ليحضرنَّ عليّ» أداة القسم والمقسم به هما:",
+        "en": "In the sentence wallahi la-yhduranna ‘Aliyy (By God, Ali will certainly attend), the oath particle and the thing sworn by are:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الأداة الواو، والمقسم به لفظ الجلالة «الله»",
+            "en": "The particle is waw, and the thing sworn by is the word Allah"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الأداة «ليحضرنّ»، والمقسم به عليّ",
+            "en": "The particle is la-yhduranna, and the thing sworn by is Ali"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليحضرنّ جواب القسم، وعليّ فاعل في الجواب، لا مقسم به.",
+            "en": "La-yhduranna is the oath complement (the result clause), and Ali is the subject of that clause, not the thing sworn by."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لا يوجد قسم في الجملة",
+            "en": "There is no oath in the sentence"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الواو قبل لفظ الجلالة من أشهر أدوات القسم.",
+            "en": "The waw before the word Allah is one of the best-known oath particles."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الأداة تاء القسم في «تالله» رغم أنها غير مكتوبة",
+            "en": "The particle is the ta of the oath in tallahi, even though it is not written"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المكتوب واو القسم لا تاءه.",
+            "en": "What is written is the waw of the oath, not the ta."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أدوات القسم الأشهر: الواو والباء والتاء.",
+            "en": "The best-known oath particles are waw, ba, and ta."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ما بعد الأداة هو المقسم به، وما يُؤكَّد بعدها هو جواب القسم.",
+            "en": "What follows the particle is the thing sworn by, and the clause that is confirmed after it is the oath complement."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الواو أداة قسم، و«اللهِ» مقسم به مجرور، و«ليحضرنَّ عليّ» جواب القسم.",
+        "en": "The waw is the oath particle, Allah is the thing sworn by (in the genitive), and la-yhduranna ‘Aliyy is the oath complement."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q09",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-OATH"
+      ],
+      "stem": {
+        "ar": "جواب القسم في جملة «تاللهِ إنّ الصدقَ منجاةٌ» هو:",
+        "en": "The oath complement in the sentence tallahi inna al-sidqa manjatun (By God, truthfulness is a deliverance) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "«إنّ الصدقَ منجاةٌ»",
+            "en": "inna al-sidqa manjatun"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "«تاللهِ» فقط",
+            "en": "tallahi only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تاللهِ أداة ومقسم به، لا جواب القسم.",
+            "en": "Tallahi is the particle plus the thing sworn by, not the complement."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "التاء وحدها",
+            "en": "The letter ta alone"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التاء أداة القسم فقط.",
+            "en": "The ta is only the oath particle."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لا جواب للقسم في الأسلوب",
+            "en": "The oath construction has no complement"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "القسم يحتاج إلى جواب يؤكَّد به المعنى.",
+            "en": "An oath needs a complement that confirms the meaning."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "القسم ثلاثة أركان غالبًا: أداة، ومقسم به، وجواب.",
+            "en": "An oath usually has three parts: a particle, the thing sworn by, and a complement."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الجواب هو الجملة المؤكَّدة بعد المقسم به.",
+            "en": "The complement is the confirmed clause after the thing sworn by."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التاء أداة، ولفظ الجلالة مقسم به، وجواب القسم «إنّ الصدقَ منجاةٌ».",
+        "en": "The ta is the particle, the word Allah is the thing sworn by, and the complement is inna al-sidqa manjatun."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q10",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-HAAL"
+      ],
+      "stem": {
+        "ar": "في جملة «جاء الطالبُ مسرورًا» الحال وصاحبها هما:",
+        "en": "In the sentence ja’a al-talibu masruran (the student came joyful), the haal and its owner are:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الحال: مسرورًا (منصوب) — صاحب الحال: الطالبُ",
+            "en": "Haal: masruran (accusative) — owner: al-talibu"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الحال: الطالبُ — صاحب الحال: مسرورًا",
+            "en": "Haal: al-talibu — owner: masruran"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحال وصف هيئة صاحبها حين وقوع الفعل، وهي هنا «مسرورًا» المنصوبة.",
+            "en": "The haal describes the owner’s manner when the action happens, and here that is the accusative masruran."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لا حال في الجملة لأن الفعل لازم",
+            "en": "There is no haal because the verb is intransitive"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفعل اللازم قد يأتي بعده حال، كجاء قادمًا / مسرورًا.",
+            "en": "An intransitive verb may still be followed by a haal, as in ja’a… masruran."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الحال مرفوعة في هذه الجملة: مسرورٌ",
+            "en": "The haal is nominative in this sentence: masrurun"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحال منصوبة: مسرورًا.",
+            "en": "The haal is accusative: masruran."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الحال منصوبة، وتبيّن هيئة صاحبها.",
+            "en": "The haal is accusative and shows the owner’s manner."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ابحث عن اسم منصوب يصف هيئة الفاعل أو المفعول وقت الفعل.",
+            "en": "Look for an accusative noun that describes the subject or object at the time of the action."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«مسرورًا» حال منصوب، وصاحب الحال «الطالبُ» فاعل مرفوع.",
+        "en": "Masruran is an accusative haal, and its owner is al-talibu, the nominative subject."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q11",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-HAAL"
+      ],
+      "stem": {
+        "ar": "أي الجمل تحتوي حالًا جملة فعلية؟",
+        "en": "Which sentence contains a verbal-clause haal?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "رجع المسافرُ وهو متعبٌ.",
+            "en": "The traveller returned while he was tired. (nominal-clause haal)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "«وهو متعبٌ» حال جملة اسمية، لا فعلية.",
+            "en": "Wa-huwa mut‘abun is a nominal-clause haal, not a verbal one."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "رجع المسافرُ يضحكُ.",
+            "en": "The traveller returned laughing."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "رجع المسافرُ متعبًا.",
+            "en": "The traveller returned tired. (single-word haal)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "«متعبًا» حال مفردة لا جملة.",
+            "en": "Mut‘aban is a single-word haal, not a clause."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "المسافرُ متعبٌ.",
+            "en": "The traveller is tired."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه جملة اسمية خبرية بلا حال يبيّن هيئة مع فعل.",
+            "en": "This is a nominal sentence with a predicate, not a haal attached to a verb."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الحال الجملة الفعلية تكون فعلًا وفاعله في محل نصب حال.",
+            "en": "A verbal-clause haal is a verb and its subject, in the position of an accusative haal."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مثال: جاء عليّ يركض / رجع يضحك.",
+            "en": "Example: ‘Ali came running / he returned laughing."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«يضحكُ» جملة فعلية في محل نصب حال من المسافر. «وهو متعبٌ» حال جملة اسمية، و«متعبًا» حال مفردة.",
+        "en": "Yadhaku is a verbal clause in the position of an accusative haal for the traveller. Wa-huwa mut‘abun is a nominal-clause haal, and mut‘aban is a single-word haal."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q12",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-HAAL"
+      ],
+      "stem": {
+        "ar": "الحال في جملة «رأيت الهلالَ بين السحابِ» نوعها:",
+        "en": "In the sentence ra’aytu al-hilala bayna al-sahabi (I saw the crescent among the clouds), the haal is of the type:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "شبه جملة (ظرف أو جار ومجرور) في محل نصب حال",
+            "en": "A phrase (adverbial or prepositional) in the position of an accusative haal"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "حال مفردة على وزن مفعول فقط",
+            "en": "A single-word haal only on the pattern maf‘ul"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليس في الجملة حال مفردة مثل ظاهرًا أو ساطعًا؛ «بين السحاب» شبه جملة.",
+            "en": "There is no single-word haal such as zahiran; bayna al-sahabi is a phrase."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تمييز منصوب لا حال",
+            "en": "An accusative tamyiz, not a haal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "شبه الجملة هنا يبيّن هيئة الرؤية/الهلال لا مقدارًا مبهمًا كما في التمييز.",
+            "en": "The phrase here shows the manner of the seeing / the crescent, not an unspecified measure as in tamyiz."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "جواب قسم",
+            "en": "An oath complement"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا أداة قسم في الجملة.",
+            "en": "There is no oath particle in the sentence."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الحال قد تكون مفردة أو جملة أو شبه جملة.",
+            "en": "A haal may be a single word, a clause, or a phrase."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "«بين السحاب» ظرف ومضاف إليه، شبه جملة.",
+            "en": "Bayna al-sahabi is an adverbial of place plus its genitive, i.e. a phrase."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«بين السحابِ» شبه جملة في محل نصب حال (من الهلال أو من هيئة الرؤية).",
+        "en": "Bayna al-sahabi is a phrase in the position of an accusative haal (describing the crescent or the manner of seeing it)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q13",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-SPEECH"
+      ],
+      "stem": {
+        "ar": "الترتيب الأنسب لعناصر كلمة رسمية قصيرة هو:",
+        "en": "The most suitable order of parts in a short formal speech is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مقدمة (تحية وغرض) ثم عرض الأفكار ثم خاتمة تُلخّص أو تدعو",
+            "en": "An opening (greeting and purpose), then the body of ideas, then a close that summarises or appeals"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "خاتمة ثم عرض ثم مقدمة",
+            "en": "A close, then the body, then an opening"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يعكس الترتيب المألوف للمستمع.",
+            "en": "This reverses the familiar order for a listener."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "أرقام عشوائية بلا تحية ولا خاتمة",
+            "en": "Random figures with no greeting and no close"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الكلمة الرسمية تقوم على إطار واضح يبدأ بمقدمة ويُختتم بخاتمة.",
+            "en": "A formal speech is built on a clear frame that starts with an opening and ends with a close."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "خاتمة مكررة ثلاث مرات من غير عرض",
+            "en": "A close repeated three times with no body"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "من غير عرض لا تكتمل الرسالة.",
+            "en": "Without a body the message is incomplete."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المستمع يحتاج أولًا أن يعرف من يتكلم ولماذا.",
+            "en": "A listener first needs to know who is speaking and why."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ثم تُعرض الأفكار، ثم تُقفل الكلمة بعبارة ختامية.",
+            "en": "Then the ideas are presented, and the speech is closed with a final remark."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الكلمة الرسمية تُرتَّب: مقدمة، فعرض، فخاتمة. لا يُبدأ بالخاتمة ولا يُحذف الإطار.",
+        "en": "A formal speech is ordered: opening, body, close. It does not start with the close, and the frame is not dropped."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q14",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-ISM-MAFUL"
+      ],
+      "stem": {
+        "ar": "اسم المفعول من الثلاثي «فتح» هو:",
+        "en": "The passive participle of the triliteral verb fataha is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "فاتح",
+            "en": "fatih"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "فاتح اسم فاعل.",
+            "en": "Fatih is the active participle."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مفتوح",
+            "en": "maftuh"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مِفتاح",
+            "en": "miftah"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مفتاح اسم آلة.",
+            "en": "Miftah is a noun of instrument."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مُفتِّح",
+            "en": "mufattih"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه صيغة من غير الثلاثي المجرد (فعّل).",
+            "en": "This is a form from a non-bare-triliteral pattern (fa‘‘ala)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اسم المفعول من الثلاثي الصحيح على وزن مفعول.",
+            "en": "The passive participle of a sound triliteral verb is on the pattern maf‘ul."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فتح → مفتوح.",
+            "en": "Fataha → maftuh."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "فتح → مفتوح. فاتح اسم فاعل، ومفتاح اسم آلة.",
+        "en": "Fataha → maftuh. Fatih is the active participle, and miftah is a noun of instrument."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q15",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-ISM-MAFUL"
+      ],
+      "stem": {
+        "ar": "اسم المفعول من «استخرج» هو:",
+        "en": "The passive participle of istakhraja is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مُستخرِج",
+            "en": "mustakhrij"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مُستخرِج اسم فاعل (كسر ما قبل الآخر).",
+            "en": "Mustakhrij is the active participle (kasra before the last letter)."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مُستخرَج",
+            "en": "mustakhraj"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "استخراج",
+            "en": "istikhraj"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "استخراج مصدر.",
+            "en": "Istikhraj is a verbal noun."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مُستخرَجات بوصفها جمعًا واجبًا للصياغة",
+            "en": "mustakhrajat, as if the plural were required to form the word"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الصياغة المطلوبة للمفرد القياسي: مُستخرَج.",
+            "en": "The required form is the standard singular: mustakhraj."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "لغير الثلاثي: كالمضارع المبني للمجهول، مع ميم مضمومة وفتح ما قبل الآخر.",
+            "en": "For a non-triliteral verb: like the passive imperfect, with a dammah-meem and fatha before the last letter."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يُستخرَج → مُستخرَج.",
+            "en": "Yustakhraj → mustakhraj."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "يُستخرَج → مُستخرَج (فتح ما قبل الآخر). مُستخرِج اسم فاعل.",
+        "en": "Yustakhraj → mustakhraj (fatha before the last letter). Mustakhrij is the active participle."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q16",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-ISM-MAFUL"
+      ],
+      "stem": {
+        "ar": "اسم المفعول من «أكرم» هو:",
+        "en": "The passive participle of akrama is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مُكرَم",
+            "en": "mukram"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مُكرِم",
+            "en": "mukrim"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مُكرِم اسم فاعل (كسر ما قبل الآخر).",
+            "en": "Mukrim is the active participle (kasra before the last letter)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "كريم",
+            "en": "karim"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كريم صفة مشبهة أو صيغة مبالغة/وصف، وليست صياغة اسم المفعول من أكرم.",
+            "en": "Karim is an adjective (or an intensive/descriptive form), not the passive participle formed from akrama."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "إكرام",
+            "en": "ikram"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إكرام مصدر.",
+            "en": "Ikram is a verbal noun."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "يُكرَم → مُكرَم بفتح ما قبل الآخر.",
+            "en": "Yukram → mukram, with fatha before the last letter."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فرّق بين مُكرِم (فاعل) ومُكرَم (مفعول).",
+            "en": "Distinguish mukrim (active) from mukram (passive)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "اسم المفعول: مُكرَم. مُكرِم اسم فاعل، وإكرام مصدر.",
+        "en": "The passive participle is mukram. Mukrim is the active participle, and ikram is a verbal noun."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q17",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-SHART"
+      ],
+      "stem": {
+        "ar": "في جملة «إن تجتهدْ تنجحْ» أداة الشرط وفعله وجوابه هي:",
+        "en": "In the sentence in tajtahid tanjah (If you work hard, you succeed), the conditional particle, the condition, and the result are:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الأداة: إنْ — الفعل: تجتهدْ — الجواب: تنجحْ",
+            "en": "Particle: in — condition: tajtahid — result: tanjah"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الأداة: تجتهدْ — الفعل: إنْ — الجواب: إنْ",
+            "en": "Particle: tajtahid — condition: in — result: in"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "«إن» هي الأداة، وليست الجواب.",
+            "en": "In is the particle, not the result."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لا شرط في الجملة لأنها قصيرة",
+            "en": "There is no condition because the sentence is short"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قصر الجملة لا يلغي أسلوب الشرط.",
+            "en": "The shortness of the sentence does not cancel the conditional construction."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الأداة: تنجحْ فقط",
+            "en": "The particle is tanjah only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تنجحْ جواب الشرط.",
+            "en": "Tanjah is the result clause."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بعد أداة الشرط يأتي فعل الشرط ثم جوابه.",
+            "en": "After the conditional particle come the condition verb and then the result."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إنْ من أدوات الشرط الجازمة.",
+            "en": "In is one of the particles that jussive-mark the condition."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "إنْ أداة شرط، وتجتهدْ فعل الشرط، وتنجحْ جوابه (مجزومان).",
+        "en": "In is the conditional particle, tajtahid is the condition, and tanjah is the result (both jussive)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q18",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-SHART"
+      ],
+      "stem": {
+        "ar": "أي الأدوات الآتية شرطية غير جازمة (لا تجزم الفعل)؟",
+        "en": "Which of the following is a conditional particle that does not jussive-mark the verb?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "إنْ",
+            "en": "in"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "إنْ شرطية جازمة.",
+            "en": "In is a jussive conditional particle."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مهما",
+            "en": "mahma"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مهما من أدوات الشرط الجازمة.",
+            "en": "Mahma is a jussive conditional particle."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "إذا",
+            "en": "idha"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "منْ الشرطية",
+            "en": "the conditional man"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مَن الشرطية جازمة.",
+            "en": "Conditional man is jussive."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "من الجوازم: إنْ، مَن، ما، مهما، متى…",
+            "en": "Jussive particles include in, man, ma, mahma, mata…"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إذا ولو من أشهر أدوات الشرط غير الجازمة.",
+            "en": "Idha and law are among the best-known non-jussive conditional particles."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "إذا شرطية غير جازمة. إنْ ومهما ومَن جازمات.",
+        "en": "Idha is a non-jussive conditional particle. In, mahma, and man are jussive."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q19",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-SHART"
+      ],
+      "stem": {
+        "ar": "في جملة «لو حضرَ المعلمُ لبدأنَا الدرسَ» تفيد «لو» غالبًا:",
+        "en": "In the sentence law hadara al-mu‘allimu la-bada’na al-darsa (If the teacher had come, we would have started the lesson), law most often expresses:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "امتناع الجواب لامتناع الشرط (تعليق في الماضي)",
+            "en": "The result did not happen because the condition did not happen (a past counterfactual)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "توكيد قسم",
+            "en": "Emphasis of an oath"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لو ليست أداة قسم.",
+            "en": "Law is not an oath particle."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تمييز عدد",
+            "en": "A numerical tamyiz"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لو حرف شرط.",
+            "en": "Law is a conditional particle."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "حالًا مفردة",
+            "en": "A single-word haal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لو ليست حالًا.",
+            "en": "Law is not a haal."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "لو تعلق أمرًا بأمر في الماضي، وكثيرًا ما يمتنع الجواب لامتناع الشرط.",
+            "en": "Law ties one past event to another, and often the result fails because the condition failed."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الجملة تعني: لم يحضر فلم نبدأ.",
+            "en": "The sentence means: he did not come, so we did not start."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«لو» شرطية غير جازمة، وتفيد هنا امتناع البدء لامتناع الحضور.",
+        "en": "Law is a non-jussive conditional particle, and here it means the start did not happen because the arrival did not happen."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q20",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-TAMYIZ"
+      ],
+      "stem": {
+        "ar": "في جملة «اشتريتُ عشرين كتابًا» كلمة «كتابًا» هي:",
+        "en": "In the sentence ishtaraytu ‘ishrina kitaban (I bought twenty books), the word kitaban is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تمييزًا منصوبًا (تمييز عدد / ذات)",
+            "en": "An accusative tamyiz (numerical / self-specifying)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "حالًا لأن العدد يبيّن هيئة",
+            "en": "A haal, because the number shows a manner"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "«كتابًا» يفسّر المبهم بعد العدد، وهذا تمييز لا حال.",
+            "en": "Kitaban explains what is left vague after the number; that is tamyiz, not haal."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "خبرًا مرفوعًا",
+            "en": "A nominative predicate"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الكلمة منصوبة بعد عشرين، وليست خبرًا.",
+            "en": "The word is accusative after ‘ishrina, and is not a predicate."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مضافًا إليه مجرورًا: كتابٍ",
+            "en": "A genitive annex: kitabin"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تمييز الأعداد من 11 إلى 99 يكون مفردًا منصوبًا: كتابًا.",
+            "en": "The tamyiz of the numbers 11 to 99 is a singular accusative: kitaban."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بعد أحد عشر إلى تسعة وتسعين يأتي تمييز مفرد منصوب.",
+            "en": "After 11 to 99 comes a singular accusative tamyiz."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "العشرون من هذا الباب: عشرين كتابًا.",
+            "en": "Twenty belongs to this group: ‘ishrina kitaban."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«كتابًا» تمييز عدد منصوب يبيّن نوع المعدود. ليس حالًا ولا خبرًا ولا مضافًا إليه مجرورًا في هذه الصيغة.",
+        "en": "Kitaban is an accusative numerical tamyiz that specifies what is being counted. It is not a haal, a predicate, or a genitive annex in this pattern."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q21",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-TAMYIZ"
+      ],
+      "stem": {
+        "ar": "في جملة «طابَ المكانُ هواءً» كلمة «هواءً» تُعرب:",
+        "en": "In the sentence taba al-makanu hawa’an (the place was sweet in its air), the word hawa’an is parsed as:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تمييز نسبة منصوبًا",
+            "en": "An accusative clausal / ratio tamyiz (tamyiz al-nisba)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "فاعلًا مرفوعًا",
+            "en": "A nominative subject"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفاعل هو المكانُ. «هواءً» منصوب يفسّر جهة الطيب.",
+            "en": "The subject is al-makanu. Hawa’an is accusative and explains in what respect it is sweet."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مفعولًا مطلقًا",
+            "en": "A cognate accusative (maf‘ul mutlaq)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المفعول المطلق مصدر من لفظ الفعل غالبًا (طيبًا طِيبًا). هنا تمييز للنسبة.",
+            "en": "A cognate accusative is usually a verbal noun of the same root (e.g. tiban). Here it is a specifying tamyiz."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "حالاً جملة",
+            "en": "A clausal haal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هواءً مفرد منصوب يرفع إبهامًا في نسبة الطيب إلى المكان، وهذا تمييز نسبة.",
+            "en": "Hawa’an is a single accusative that clears up in what respect the place is sweet; that is tamyiz al-nisba."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تمييز النسبة يبيّن جهة الإبهام في الجملة (طاب، كثر، حسن…).",
+            "en": "Tamyiz al-nisba clears up a vague respect in the clause (was sweet, increased, was good…)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مثال مدرسي: طاب محمدٌ نفسًا / ازداد علمًا.",
+            "en": "School examples: taba Muhammadu nafsan / izdada ‘ilman."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "«هواءً» تمييز نسبة منصوب، والفاعل «المكانُ».",
+        "en": "Hawa’an is an accusative tamyiz al-nisba, and the subject is al-makanu."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q22",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-BIOGRAPHY"
+      ],
+      "stem": {
+        "ar": "عند كتابة فقرة سيرة قصيرة عن علم معاصر، الترتيب الأنسب هو أن تتضمن:",
+        "en": "When writing a short biographical paragraph about a contemporary figure, the most suitable order is to include:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "نبذة عن النشأة، ثم أبرز الأعمال، ثم الصفات، ثم الأثر",
+            "en": "A note on background, then the main work, then traits, then impact"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "قائمة طعام يوم واحد فقط",
+            "en": "A single day’s menu only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قائمة الطعام لا تبني سيرة.",
+            "en": "A menu does not build a biography."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "أرقام صفحات فارغة بلا أحداث",
+            "en": "The numbers of blank pages, with no events"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السيرة تقوم على أحداث وأعمال وأثر.",
+            "en": "A biography is built on events, work, and impact."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "خاتمة فقط من غير نشأة ولا أعمال",
+            "en": "A close only, with no background and no work"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "من غير عناصر السيرة الأساسية تضيع الصورة.",
+            "en": "Without the basic biographical elements the picture is lost."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "السيرة تعرض حياة شخص وأعماله لا تفاصيل عشوائية.",
+            "en": "A biography presents a person’s life and work, not random details."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رتّب: من هو، ماذا عمل، بماذا اتّصف، ماذا ترك من أثر.",
+            "en": "Order it as: who the person is, what they did, what they were like, and what impact they left."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "فقرة السيرة تُبنى على نشأة وأعمال وصفات وأثر، بهذا الترتيب المنطقي تقريبًا.",
+        "en": "A biographical paragraph is built on background, work, traits, and impact, in roughly that logical order."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q23",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-MUBALAGHA"
+      ],
+      "stem": {
+        "ar": "صيغة المبالغة من «غفر» على وزن فعّال هي:",
+        "en": "The intensive form of ghafara on the pattern fa‘‘aal is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "غفّار",
+            "en": "ghaffar"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "غافر",
+            "en": "ghafir"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "غافر اسم فاعل على وزن فاعل، لا صيغة مبالغة على فعّال.",
+            "en": "Ghafir is an active participle on the pattern faa‘il, not an intensive on fa‘‘aal."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مغفور",
+            "en": "maghfur"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مغفور اسم مفعول.",
+            "en": "Maghfur is a passive participle."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "استغفار",
+            "en": "istighfar"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "استغفار مصدر.",
+            "en": "Istighfar is a verbal noun."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "من أوزان المبالغة القياسية: فعّال، مفعال، فعول، فعيل، فَعِل.",
+            "en": "Standard intensive patterns include fa‘‘aal, mif‘aal, fa‘ul, fa‘il, and fa‘il (fa‘il with kasra)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فعّال من غفر: غفّار.",
+            "en": "Fa‘‘aal from ghafara is ghaffar."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "غفر → غفّار على وزن فعّال. غافر اسم فاعل، ومغفور اسم مفعول.",
+        "en": "Ghafara → ghaffar on the pattern fa‘‘aal. Ghafir is an active participle, and maghfur is a passive participle."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q24",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-MUBALAGHA"
+      ],
+      "stem": {
+        "ar": "كلمة «شكور» صيغة مبالغة على وزن:",
+        "en": "The word shakur is an intensive form on the pattern:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "فعول",
+            "en": "fa‘ul"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "فعّال",
+            "en": "fa‘‘aal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "فعّال نحو شكّار أو غفّار. شكور على فعول.",
+            "en": "Fa‘‘aal would be like shakkar or ghaffar. Shakur is on fa‘ul."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مفعال",
+            "en": "mif‘aal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مفعال نحو مقدام أو معوان.",
+            "en": "Mif‘aal is like miqdam or mi‘wan."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "فاعل",
+            "en": "faa‘il"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "فاعل وزن اسم الفاعل: شاكر.",
+            "en": "Faa‘il is the active-participle pattern: shakir."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انظر إلى هيكل الكلمة: شَكُور.",
+            "en": "Look at the shape of the word: shakur."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هذا وزن فَعول.",
+            "en": "That is the pattern fa‘ul."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "شكور على وزن فعول، من أوزان المبالغة. شاكر اسم فاعل.",
+        "en": "Shakur is on the pattern fa‘ul, one of the intensive patterns. Shakir is an active participle."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q25",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-MUBALAGHA"
+      ],
+      "stem": {
+        "ar": "أي الكلمات صيغة مبالغة على وزن مِفعال؟",
+        "en": "Which word is an intensive form on the pattern mif‘aal?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مِقدام",
+            "en": "miqdam"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "قادم",
+            "en": "qadim / qadim as faa‘il"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "قادم اسم فاعل من قدم.",
+            "en": "Qadim is an active participle from qadama."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مَقدوم",
+            "en": "maqdum"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه تقارب اسم مفعول لا وزن مفعال.",
+            "en": "This is closer to a passive participle, not the pattern mif‘aal."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تقديم",
+            "en": "taqdim"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تقديم مصدر.",
+            "en": "Taqdim is a verbal noun."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مِفعال يبدأ بميم مكسورة ثم ألف بعد العين.",
+            "en": "Mif‘aal begins with a kasra-meem and has an alif after the second root letter."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مِقدام، مِعوان، مِعطاء من الأمثلة الشائعة.",
+            "en": "Miqdam, mi‘wan, and mi‘ta’ are familiar examples."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "مِقدام على وزن مِفعال. قادم اسم فاعل، وتقديم مصدر.",
+        "en": "Miqdam is on the pattern mif‘aal. Qadim is an active participle, and taqdim is a verbal noun."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q26",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-TAFDIL"
+      ],
+      "stem": {
+        "ar": "اسم التفضيل القياسي من «كبر» هو:",
+        "en": "The regular elative of kabura / kabura (‘to be great’) is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "أكبر",
+            "en": "akbar"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "كابر",
+            "en": "kabir as faa‘il-like kaber"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كابر ليست صيغة أفعل للتفضيل.",
+            "en": "Kaber is not the af‘al elative form."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "مكبور",
+            "en": "makbur"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه تشبه اسم مفعول، لا أفعل التفضيل.",
+            "en": "This looks like a passive participle, not the elative af‘al."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "كِبار بوصفها جمعًا واجبًا للصياغة",
+            "en": "kibar, as if the plural were required to form it"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الصيغة القياسية المفردة: أفعل → أكبر.",
+            "en": "The standard singular pattern is af‘al → akbar."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "القياسي من الثلاثي المستوفي للشروط على وزن أفعل.",
+            "en": "The regular form from a qualifying triliteral verb is on the pattern af‘al."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كبر → أكبر، كرم → أكرم، طول → أطول.",
+            "en": "Kabura → akbar, karuma → akram, tala → atwal."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "اسم التفضيل: أكبر على وزن أفعل.",
+        "en": "The elative is akbar, on the pattern af‘al."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q27",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-TAFDIL"
+      ],
+      "stem": {
+        "ar": "لماذا لا يُصاغ اسم التفضيل مباشرة على وزن أفعل من فعل يدل على لون مثل «حمر» في الاستعمال المدرسي المعتاد، بل يُقال «أشدُّ حمرةً»؟",
+        "en": "Why, in usual school usage, is the elative not formed directly on the pattern af‘al from a verb of colour such as hamira, and why do we say ashaddu humratan instead?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لأن الوصف من اللون (ونحوه من العيوب الظاهرة) يأتي على أفعل فَعلاء، فيُتوصل بـ أشد أو أكثر وتمييز",
+            "en": "Because the adjective of colour (and similar visible traits) already comes on the pattern af‘al / fa‘la’, so we use ashaddu or aktharu plus a tamyiz"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لأن العربية ليس فيها تفضيل أبدًا",
+            "en": "Because Arabic never has an elative at all"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التفضيل موجود، نحو أكبر وأطول، لكن للألوان طريق خاص.",
+            "en": "The elative exists, as in akbar and atwal, but colours have a special route."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لأن «أشد» اسم آلة",
+            "en": "Because ashaddu is a noun of instrument"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "أشد اسم تفضيل من شدّ، يُستعمل للتوصل.",
+            "en": "Ashaddu is itself an elative from shadda, used as a helper."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لأن التمييز ممنوع بعد أشد",
+            "en": "Because a tamyiz is forbidden after ashaddu"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يأتي التمييز بعد أشد: أشد حمرةً / أكثر جمالًا.",
+            "en": "A tamyiz does come after ashaddu: ashaddu humratan / aktharu jamalan."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "من شروط صياغة أفعل مباشرة: ألا يكون الوصف منه على أفعل الذي مؤنثه فعلاء (كالألوان).",
+            "en": "One condition for forming af‘al directly is that the adjective is not already an af‘al whose feminine is fa‘la’ (as with colours)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يُقال: أشد حمرةً، أكثر سوادًا.",
+            "en": "We say ashaddu humratan, aktharu sawadan."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "أحمر على أفعل فعلاء، فلا يُصاغ منه أفعل تفضيل مباشرة. يُتوصل بـ أشد/أكثر مع تمييز: أشد حمرةً.",
+        "en": "Ahmar is already on the af‘al / fa‘la’ adjective pattern, so the elative is not formed from it directly. We use a helper elative plus a tamyiz: ashaddu humratan."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q28",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9A-T1-ISTITHNA"
+      ],
+      "stem": {
+        "ar": "في جملة «حضر الطلابُ إلا خالدًا» يُعرب «خالدًا»:",
+        "en": "In the sentence hadara al-tullabu illa Khalidan (the students attended except Khalid), Khalidan is parsed as:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "مستثنى واجب النصب؛ لأن الاستثناء تام مثبت",
+            "en": "An excepted noun that must be accusative, because the exception is complete and affirmative"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "بدلًا مرفوعًا وجوبًا فقط",
+            "en": "A substitute that must be nominative"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "في التام المثبت ينصب المستثنى وجوبًا، وليس البدل هو الوجه الواجب هنا.",
+            "en": "In a complete affirmative exception the excepted noun must be accusative; a nominative substitute is not the required reading here."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "فاعلًا للجملة كلها بدل الطلاب",
+            "en": "The subject of the whole sentence in place of al-tullabu"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفاعل هو الطلابُ. خالدًا مستثنى منه.",
+            "en": "The subject is al-tullabu. Khalidan is excepted from them."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "مضافًا إليه",
+            "en": "A genitive annex"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "خالدًا منصوب بعد إلا في التام المثبت.",
+            "en": "Khalidan is accusative after illa in a complete affirmative exception."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التام: للمستثنى منه ذكر. المثبت: غير منفي.",
+            "en": "Complete: the excepted-from is mentioned. Affirmative: the sentence is not negated."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "في هذه الحالة يُنصب المستثنى بعد إلا وجوبًا.",
+            "en": "In this case the excepted noun after illa must be accusative."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الاستثناء تام مثبت، فـ«خالدًا» مستثنى منصوب وجوبًا، والمستثنى منه «الطلابُ».",
+        "en": "The exception is complete and affirmative, so Khalidan is an excepted noun that must be accusative, and the excepted-from is al-tullabu."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q29",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9A-T1-ISTITHNA"
+      ],
+      "stem": {
+        "ar": "في جملة «ما حضر إلا خالدٌ» يُعرب «خالدٌ»:",
+        "en": "In the sentence ma hadara illa Khalidun (no one attended except Khalid), Khalidun is parsed as:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "فاعلًا مرفوعًا؛ لأن الاستثناء مفرغ (لا مستثنى منه مذكور)، فيُعرب حسب موقعه",
+            "en": "A nominative subject, because the exception is bare (no excepted-from is mentioned), so the noun is parsed according to its position"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مستثنى واجب النصب دائمًا: خالدًا فقط",
+            "en": "An excepted noun that must always be accusative: Khalidan only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الوجوب في النصب للتام المثبت. هنا الاستثناء مفرغ، فخالدٌ فاعل «حضر».",
+            "en": "Obligatory accusative belongs to the complete affirmative. Here the exception is bare, so Khalidun is the subject of hadara."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تمييزًا منصوبًا",
+            "en": "An accusative tamyiz"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليست هذه تمييزًا.",
+            "en": "This is not a tamyiz."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "حالاً جملة",
+            "en": "A clausal haal"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "خالدٌ اسم مفرد مرفوع على الفاعلية.",
+            "en": "Khalidun is a single nominative noun as the subject."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إذا لم يُذكر المستثنى منه وكان الكلام منفيًا فالاستثناء مفرغ.",
+            "en": "If the excepted-from is not mentioned and the clause is negated, the exception is bare."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أحذف إلا وقدّر العامل: ما حضر خالدٌ.",
+            "en": "Remove illa and let the verb govern: ma hadara Khalidun."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الاستثناء مفرغ، فـ«خالدٌ» فاعل مرفوع لـ«حضر». ليس مستثنى واجب النصب.",
+        "en": "The exception is bare, so Khalidun is the nominative subject of hadara. It is not an excepted noun that must be accusative."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9A-Q30",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9A-T1-EXPAND"
+      ],
+      "stem": {
+        "ar": "عند توسيع ملخص قصير إلى فقرة أوفى، يُفضل أن:",
+        "en": "When expanding a short summary into a fuller paragraph, it is best to:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "تُضاف أمثلة وشروح وروابط مع بقاء الفكرة الأصلية",
+            "en": "Add examples, explanations, and connectives while keeping the original idea"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "تُحذف الفكرة الرئيسة ويُستبدل النص بموضوع آخر",
+            "en": "Drop the main idea and replace the text with a different topic"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التوسيع يبني على الفكرة لا يستبدلها.",
+            "en": "Expansion builds on the idea; it does not replace it."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "يُنسخ الملخص حرفًا حرفًا من غير زيادة نافعة",
+            "en": "Copy the summary letter by letter with no useful addition"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النسخ بلا توسيع لا يحقّق المهارة.",
+            "en": "Copying without expansion does not meet the skill."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "تُضاف أحداث مناقضة للملخص من غير رابط",
+            "en": "Add events that contradict the summary, with no connective"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التوسيع لا يناقض الأصل ولا يُترك بلا روابط.",
+            "en": "Expansion does not contradict the original, and it is not left without connectives."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التوسيع عكس التلخيص في الحجم، مع حفظ الجوهر.",
+            "en": "Expansion is the opposite of summary in length, while keeping the core."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "استخدم أدوات ربط وأمثلة توضّح الفكرة.",
+            "en": "Use connectives and examples that clarify the idea."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "توسيع الملخص يعني إغناء الفكرة نفسها بشرح وأمثلة وروابط، لا حذفها ولا نسخها بلا إضافة ولا مناقضتها.",
+        "en": "Expanding a summary means enriching the same idea with explanation, examples, and connectives — not deleting it, copying it with no addition, or contradicting it."
+      },
+      "points": 1
+    }
+  ]
+}

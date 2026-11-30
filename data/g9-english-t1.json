@@ -1,0 +1,2600 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g9-english-t1",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "الإنجليزية للثالث المتوسط — Super Goal 3 (وحدات ١–٦)",
+      "en": "Grade 9 English — Super Goal 3 (Units 1–6)"
+    },
+    "subtitle": {
+      "ar": "ثلاثون سؤالًا أصليًا للفصل الأول (الجزء الأول / وحدات ١–٦)",
+      "en": "Thirty original Term 1 questions (Part 1 / Units 1–6)"
+    },
+    "grade": 9,
+    "gradeLabel": {
+      "ar": "الصف الثالث المتوسط",
+      "en": "Grade 9 (3rd Intermediate)"
+    },
+    "stage": "intermediate",
+    "subject": "english",
+    "subjectLabel": {
+      "ar": "الإنجليزية",
+      "en": "English"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "تدريب على المضارع البسيط وظروف التكرار، الماضي وused to، خطط السفر (المستمر وgoing to/will ومصدر الغرض)، الكمية والتتابع والضمائر المنعكسة، المضارع التام مقابل الماضي والمبني للمجهول، والمقارنة والأسئلة غير المباشرة. حدّ الفصل (وحدات ١–٦) يحتاج تأكيد المعلم إن اختلف توزيع المدرسة.",
+      "en": "Practice on the simple present and frequency adverbs, the past and used to, travel plans (present progressive, going to/will, and infinitives of purpose), quantity, sequence and reflexives, present perfect versus past and the passive, and comparatives and indirect questions. The Term 1 cut (Units 1–6) needs teacher confirmation if the school splits the book differently."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 2700,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G9E-T1-PRESENT",
+      "label": {
+        "ar": "المضارع البسيط وتكرار العادة",
+        "en": "Simple present and frequency"
+      },
+      "chapter": {
+        "ar": "Unit 1: Lifestyles",
+        "en": "Unit 1: Lifestyles"
+      }
+    },
+    {
+      "id": "G9E-T1-PAST-USEDTO",
+      "label": {
+        "ar": "الماضي البسيط و used to وجمل when",
+        "en": "Simple past, used to, and when-clauses"
+      },
+      "chapter": {
+        "ar": "Unit 2: Life Stories",
+        "en": "Unit 2: Life Stories"
+      }
+    },
+    {
+      "id": "G9E-T1-FUTURE-TRAVEL",
+      "label": {
+        "ar": "خطط السفر: المضارع المستمر و going to / will ومصدر الغرض",
+        "en": "Travel plans: present progressive, going to / will, infinitives of purpose"
+      },
+      "chapter": {
+        "ar": "Unit 3: When Are You Traveling?",
+        "en": "Unit 3: When Are You Traveling?"
+      }
+    },
+    {
+      "id": "G9E-T1-QUANTITY",
+      "label": {
+        "ar": "الكمية والتتابع والضمائر المنعكسة",
+        "en": "Quantity, sequence, and reflexives"
+      },
+      "chapter": {
+        "ar": "Unit 4: What Do I Need to Buy?",
+        "en": "Unit 4: What Do I Need to Buy?"
+      }
+    },
+    {
+      "id": "G9E-T1-PRES-PERF",
+      "label": {
+        "ar": "المضارع التام مقابل الماضي، for/since، والمبني للمجهول",
+        "en": "Present perfect vs past, for/since, and the passive"
+      },
+      "chapter": {
+        "ar": "Unit 5: Since When?",
+        "en": "Unit 5: Since When?"
+      }
+    },
+    {
+      "id": "G9E-T1-INDIRECT",
+      "label": {
+        "ar": "المقارنة و as…as والأسئلة غير المباشرة",
+        "en": "Comparatives, as…as, and indirect questions"
+      },
+      "chapter": {
+        "ar": "Unit 6: Do You Know Where It Is?",
+        "en": "Unit 6: Do You Know Where It Is?"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G9E-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9E-T1-PRESENT"
+      ],
+      "stem": {
+        "ar": "أكمل: “Noura ______ to school by bus every day.”",
+        "en": "Complete: “Noura ______ to school by bus every day.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "go",
+            "en": "go"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع she/he/Noura في المضارع البسيط نضيف s: goes.",
+            "en": "With she/he/Noura in the present simple we add s: goes."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "goes",
+            "en": "goes"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "going",
+            "en": "going"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "going تحتاج is/are، وليست صيغة العادة هنا.",
+            "en": "Going needs is/are, and is not the habit form here."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "went",
+            "en": "went"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "went ماضٍ، وevery day يشير إلى عادة حاضرة.",
+            "en": "Went is past, and every day points to a present habit."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "every day علامة عادة في المضارع البسيط.",
+            "en": "Every day is a marker of a present-simple habit."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مع الاسم المفرد الغائب: فعل + s/es.",
+            "en": "With a third-person singular subject: verb + s/es."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصحيح: Noura goes to school by bus every day.",
+        "en": "The correct sentence is Noura goes to school by bus every day."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9E-T1-PRESENT"
+      ],
+      "stem": {
+        "ar": "أين يُوضع ظرف التكرار usually في الجملة الصحيحة؟",
+        "en": "Where is the frequency adverb usually placed in the correct sentence?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "She usually drinks tea in the morning.",
+            "en": "She usually drinks tea in the morning."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "She drinks usually tea in the morning.",
+            "en": "She drinks usually tea in the morning."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الظرف لا يُفصل عادة بين الفعل ومفعوله بهذه الصورة. مكانه قبل الفعل الأصلي بعد فاعل مضارع بسيط.",
+            "en": "The adverb is not usually placed between the verb and its object in this way. It comes before the main verb after a present-simple subject."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "Usually she is drink tea in the morning.",
+            "en": "Usually she is drink tea in the morning."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "is drink صيغة غير صحيحة. للعادة: drinks.",
+            "en": "Is drink is ungrammatical. For a habit use drinks."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "She usual drinks tea in the morning.",
+            "en": "She usual drinks tea in the morning."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المطلوب الظرف usually لا الصفة usual.",
+            "en": "The adverb usually is required, not the adjective usual."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ظروف التكرار (always, usually, often, sometimes, never) تأتي غالبًا قبل الفعل الأصلي.",
+            "en": "Frequency adverbs (always, usually, often, sometimes, never) usually come before the main verb."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ومع فعل be تأتي بعده: She is always late.",
+            "en": "With the verb be they come after it: She is always late."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "She usually drinks tea in the morning. الظرف قبل drinks.",
+        "en": "She usually drinks tea in the morning. The adverb comes before drinks."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-PRESENT"
+      ],
+      "stem": {
+        "ar": "أكمل بظرف يناسب المعنى: “I ______ eat dessert; I don’t like sweet food.”",
+        "en": "Complete with the adverb that fits the meaning: “I ______ eat dessert; I don’t like sweet food.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "always",
+            "en": "always"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "always تعني دائمًا، وهذا يناقض عدم محبة الحلويات.",
+            "en": "Always means all the time, which contradicts not liking sweet food."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "never",
+            "en": "never"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "usually",
+            "en": "usually"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "usually تعني عادة، أي إنه يأكل الحلوى في معظم الأحيان.",
+            "en": "Usually means as a habit, i.e. that the person eats dessert most of the time."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "often",
+            "en": "often"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "often تعني غالبًا، ولا تناسب «لا أحب الحلو».",
+            "en": "Often means frequently, and does not fit ‘I don’t like sweet food’."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انظر إلى السبب في الشطر الثاني.",
+            "en": "Look at the reason in the second clause."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "من لا يحب الحلو يناسبه never.",
+            "en": "Someone who does not like sweet food is a natural fit for never."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "I never eat dessert; I don’t like sweet food.",
+        "en": "I never eat dessert; I don’t like sweet food."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-PRESENT"
+      ],
+      "stem": {
+        "ar": "أي الجمل صحيحة في المضارع البسيط؟",
+        "en": "Which sentence is correct in the present simple?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "Fahd doesn’t like noisy streets.",
+            "en": "Fahd doesn’t like noisy streets."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "Fahd don’t likes noisy streets.",
+            "en": "Fahd don’t likes noisy streets."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع he/Fahd نستخدم doesn’t لا don’t، والفعل بعد doesn’t يكون المجرد like لا likes.",
+            "en": "With he/Fahd we use doesn’t, not don’t, and the verb after doesn’t is the base form like, not likes."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "Fahd doesn’t likes noisy streets.",
+            "en": "Fahd doesn’t likes noisy streets."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد doesn’t لا تُضاف s.",
+            "en": "Do not add s after doesn’t."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "Fahd not like noisy streets.",
+            "en": "Fahd not like noisy streets."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النفي يحتاج doesn’t/does not.",
+            "en": "Negation needs doesn’t/does not."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نفي المضارع البسيط مع المفرد الغائب: doesn’t + الفعل المجرد.",
+            "en": "Present-simple negation with a third-person singular subject: doesn’t + base verb."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "doesn’t like، لا don’t likes ولا doesn’t likes.",
+            "en": "Doesn’t like, not don’t likes or doesn’t likes."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصحيح: Fahd doesn’t like noisy streets.",
+        "en": "The correct sentence is Fahd doesn’t like noisy streets."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9E-T1-PRESENT"
+      ],
+      "stem": {
+        "ar": "حوّل إلى سؤال: “They play tennis on Fridays.”",
+        "en": "Turn into a question: “They play tennis on Fridays.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "Do they play tennis on Fridays?",
+            "en": "Do they play tennis on Fridays?"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "Does they play tennis on Fridays?",
+            "en": "Does they play tennis on Fridays?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع they نستخدم do لا does.",
+            "en": "With they we use do, not does."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "Do they plays tennis on Fridays?",
+            "en": "Do they plays tennis on Fridays?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد do يأتي الفعل المجرد play.",
+            "en": "After do the verb is the base form play."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "Are they play tennis on Fridays?",
+            "en": "Are they play tennis on Fridays?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "are لا تكوّن المضارع البسيط مع play بهذه الصورة (إلا في المستمر: are playing).",
+            "en": "Are does not form the present simple with play in this way (except in the progressive: are playing)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سؤال العادة: Do/Does + الفاعل + الفعل المجرد؟",
+            "en": "A habit question: Do/Does + subject + base verb?"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "they → Do they play…?",
+            "en": "They → Do they play…?"
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Do they play tennis on Fridays?",
+        "en": "Do they play tennis on Fridays?"
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q06",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9E-T1-PAST-USEDTO"
+      ],
+      "stem": {
+        "ar": "أكمل: “Yesterday I ______ a long email to my uncle.”",
+        "en": "Complete: “Yesterday I ______ a long email to my uncle.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "write",
+            "en": "write"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "write مضارع، وyesterday يفرض الماضي: wrote.",
+            "en": "Write is present, and yesterday requires the past: wrote."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "wrote",
+            "en": "wrote"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "written",
+            "en": "written"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "written تصريف ثالث، ويحتاج have/has أو بناءً للمجهول.",
+            "en": "Written is a past participle and needs have/has or a passive."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "am writing",
+            "en": "am writing"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "am writing مضارع مستمر، لا يناسب yesterday.",
+            "en": "Am writing is present progressive and does not fit yesterday."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "yesterday علامة ماضٍ بسيط.",
+            "en": "Yesterday is a simple-past marker."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "write → wrote.",
+            "en": "Write → wrote."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Yesterday I wrote a long email to my uncle.",
+        "en": "Yesterday I wrote a long email to my uncle."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q07",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-PAST-USEDTO"
+      ],
+      "stem": {
+        "ar": "أي الجمل تعني عادة في الماضي لم تعد مستمرة؟",
+        "en": "Which sentence means a past habit that is no longer true?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "He used to walk to school, but now he takes the metro.",
+            "en": "He used to walk to school, but now he takes the metro."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "He is walking to school right now.",
+            "en": "He is walking to school right now."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه حدث جارٍ في الحاضر لا عادة ماضية منقطعة.",
+            "en": "This is an action in progress now, not a discontinued past habit."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "He will walk to school tomorrow.",
+            "en": "He will walk to school tomorrow."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه مستقبل.",
+            "en": "This is future."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "He has walked to school this morning.",
+            "en": "He has walked to school this morning."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه مضارع تام لحدث قريب أو في فترة غير منتهية، لا used to.",
+            "en": "This is present perfect for a recent event or an unfinished period, not used to."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "used to + الفعل المجرد تصف عادة أو حالة سابقة.",
+            "en": "Used to + base verb describes a past habit or state."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جملة but now تؤكد أن العادة انقطعت.",
+            "en": "The clause but now confirms that the habit has stopped."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "He used to walk to school, but now he takes the metro. هي الصيغة المطلوبة.",
+        "en": "He used to walk to school, but now he takes the metro is the required form."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q08",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-PAST-USEDTO"
+      ],
+      "stem": {
+        "ar": "أي الخيارات يصحح: “She use to live in Abha.”؟",
+        "en": "Which option corrects: “She use to live in Abha.”?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "She used to live in Abha.",
+            "en": "She used to live in Abha."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "She uses to live in Abha.",
+            "en": "She uses to live in Abha."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الصيغة هي used to لا uses to.",
+            "en": "The form is used to, not uses to."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "She used live in Abha.",
+            "en": "She used live in Abha."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد used نحتاج to قبل الفعل.",
+            "en": "After used we need to before the verb."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "She used to living in Abha.",
+            "en": "She used to living in Abha."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد used to يأتي الفعل المجرد live لا living.",
+            "en": "After used to comes the base verb live, not living."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الصيغة الثابتة: used to + verb.",
+            "en": "The fixed form is used to + verb."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حتى مع she لا نقول uses to.",
+            "en": "Even with she we do not say uses to."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التصحيح: She used to live in Abha.",
+        "en": "The correction is She used to live in Abha."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q09",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-PAST-USEDTO"
+      ],
+      "stem": {
+        "ar": "أكمل: “I was in the kitchen when the guests ______.”",
+        "en": "Complete: “I was in the kitchen when the guests ______.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "arrive",
+            "en": "arrive"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الجملة في الماضي (was)، فالجواب arrived.",
+            "en": "The sentence is in the past (was), so the verb is arrived."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "arrived",
+            "en": "arrived"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "are arriving",
+            "en": "are arriving"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه مضارع مستمر.",
+            "en": "This is present progressive."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "have arrive",
+            "en": "have arrive"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صيغة غير صحيحة (يجب have arrived إن أُريد التام)، ولا تناسب when مع was بهذا المعنى القصصي.",
+            "en": "This form is broken (it would be have arrived if the perfect were intended), and it does not fit when with was in this narrative sense."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "when هنا تربط حدثين في الماضي.",
+            "en": "When here links two past events."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "was في الجملة الأولى، والحدث الثاني أيضًا ماضٍ: arrived.",
+            "en": "Was is in the first clause, and the second event is also past: arrived."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "I was in the kitchen when the guests arrived.",
+        "en": "I was in the kitchen when the guests arrived."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q10",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9E-T1-PAST-USEDTO"
+      ],
+      "stem": {
+        "ar": "التصريف الماضي الصحيح للفعل irregular «go» هو:",
+        "en": "The correct simple-past form of the irregular verb go is:"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "goed",
+            "en": "goed"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "go فعل غير قياسي: went لا goed.",
+            "en": "Go is irregular: went, not goed."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "went",
+            "en": "went"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "gone",
+            "en": "gone"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "gone تصريف ثالث (have gone).",
+            "en": "Gone is the past participle (have gone)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "going",
+            "en": "going"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "going اسم فاعل/صيغة مستمرة.",
+            "en": "Going is a participle / progressive form."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بعض الأفعال لا تأخذ ed في الماضي.",
+            "en": "Some verbs do not take ed in the past."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "go → went → gone.",
+            "en": "Go → went → gone."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الماضي البسيط: went. gone للتصريف الثالث.",
+        "en": "The simple past is went. Gone is the past participle."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q11",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9E-T1-FUTURE-TRAVEL"
+      ],
+      "stem": {
+        "ar": "أكمل عن خطة مرتبة لهذا المساء: “We ______ my grandparents this evening. Everything is arranged.”",
+        "en": "Complete, about an arranged plan for this evening: “We ______ my grandparents this evening. Everything is arranged.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "are visiting",
+            "en": "are visiting"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "visits",
+            "en": "visits"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "visits لا تطابق we، وهي مضارع بسيط لعادة لا لخطة هذا المساء.",
+            "en": "Visits does not agree with we, and it is a present-simple habit form, not a plan for this evening."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "visited",
+            "en": "visited"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "visited ماضٍ.",
+            "en": "Visited is past."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "are visit",
+            "en": "are visit"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد are نحتاج visiting.",
+            "en": "After are we need visiting."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المضارع المستمر يُستخدم كثيرًا لخطة مثبتة في المستقبل القريب.",
+            "en": "The present progressive is often used for a fixed plan in the near future."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "we + are + visiting.",
+            "en": "We + are + visiting."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "We are visiting my grandparents this evening. الصيغة تناسب الموعد المرتّب.",
+        "en": "We are visiting my grandparents this evening. The form fits a fixed arrangement."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q12",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-FUTURE-TRAVEL"
+      ],
+      "stem": {
+        "ar": "أكمل بوجود دليل حاضر على القرار: “Look at those dark clouds. It ______ rain.”",
+        "en": "Complete, with present evidence for the prediction: “Look at those dark clouds. It ______ rain.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "is going to",
+            "en": "is going to"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "going to",
+            "en": "going to"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "تنقص is قبل going to مع it.",
+            "en": "Is is missing before going to with it."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "goes to",
+            "en": "goes to"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "goes to ليست صيغة مستقبل هنا.",
+            "en": "Goes to is not a future form here."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "was going to",
+            "en": "was going to"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "was going to للمستقبل في الماضي (نية سابقة)، والسحب تُرى الآن.",
+            "en": "Was going to is a future-in-the-past (an earlier intention); the clouds are seen now."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "going to شائع للتنبؤ المبني على دليل نراه الآن.",
+            "en": "Going to is common for a prediction based on evidence we can see now."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "it + is going to + الفعل المجرد.",
+            "en": "It + is going to + base verb."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Look at those dark clouds. It is going to rain.",
+        "en": "Look at those dark clouds. It is going to rain."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q13",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-FUTURE-TRAVEL"
+      ],
+      "stem": {
+        "ar": "أكمل لقرار لحظي: “The phone is ringing. I ______ it.”",
+        "en": "Complete for a spontaneous decision: “The phone is ringing. I ______ it.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "am going to answering",
+            "en": "am going to answering"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد going to يأتي الفعل المجرد answer لا answering، والقرار اللحظي يناسبه will أكثر.",
+            "en": "After going to the verb is the base form answer, not answering, and a spontaneous decision is a better fit for will."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "will answer",
+            "en": "will answer"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "answered",
+            "en": "answered"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "answered ماضٍ، والرنين يحدث الآن.",
+            "en": "Answered is past, but the ringing is happening now."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "answers",
+            "en": "answers"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "answers مضارع بسيط لعادة، لا قرار الآن.",
+            "en": "Answers is a present-simple habit, not a decision now."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "will شائع للقرار الذي يُتخذ في لحظة الكلام.",
+            "en": "Will is common for a decision made at the moment of speaking."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "I will + الفعل المجرد.",
+            "en": "I will + base verb."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "The phone is ringing. I will answer it.",
+        "en": "The phone is ringing. I will answer it."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q14",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9E-T1-FUTURE-TRAVEL"
+      ],
+      "stem": {
+        "ar": "أكمل بمصدر الغرض: “She went to the library ______ a book.”",
+        "en": "Complete with an infinitive of purpose: “She went to the library ______ a book.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "to borrow",
+            "en": "to borrow"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "for borrow",
+            "en": "for borrow"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الغرض يُعبَّر عنه بـ to + verb، لا for + الفعل المجرد.",
+            "en": "Purpose is expressed with to + verb, not for + the base verb."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "borrow to",
+            "en": "borrow to"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ترتيب الكلمات معكوس.",
+            "en": "The word order is reversed."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "borrowing to",
+            "en": "borrowing to"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ليست هذه صيغة مصدر الغرض المطلوبة.",
+            "en": "This is not the required infinitive of purpose."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مصدر الغرض: to + الفعل المجرد (= من أجل).",
+            "en": "The infinitive of purpose is to + base verb (= in order to)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "to borrow a book.",
+            "en": "To borrow a book."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "She went to the library to borrow a book.",
+        "en": "She went to the library to borrow a book."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q15",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-FUTURE-TRAVEL"
+      ],
+      "stem": {
+        "ar": "أي الجمل تستخدم to + verb لبيان الغرض استخدامًا صحيحًا؟",
+        "en": "Which sentence uses to + verb correctly to show purpose?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "I woke up early to catch the first train.",
+            "en": "I woke up early to catch the first train."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "I woke up early for catch the first train.",
+            "en": "I woke up early for catch the first train."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "for catch غير صحيحة؛ استخدم to catch.",
+            "en": "For catch is incorrect; use to catch."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "I woke up early to catching the first train.",
+            "en": "I woke up early to catching the first train."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد to الغرض يأتي الفعل المجرد catch لا catching.",
+            "en": "After to of purpose comes the base verb catch, not catching."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "I woke up early catch to the first train.",
+            "en": "I woke up early catch to the first train."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ترتيب غير صحيح.",
+            "en": "The word order is incorrect."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المعنى: استيقظت مبكرًا من أجل اللحاق بالقطار.",
+            "en": "The meaning is: I woke up early in order to catch the train."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الصيغة: … to catch …",
+            "en": "The form is … to catch …"
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "I woke up early to catch the first train.",
+        "en": "I woke up early to catch the first train."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q16",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9E-T1-QUANTITY"
+      ],
+      "stem": {
+        "ar": "أكمل: “There isn’t ______ milk in the fridge.”",
+        "en": "Complete: “There isn’t ______ milk in the fridge.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "many",
+            "en": "many"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "many مع الجمع المعدود، وmilk غير معدود، والجملة بـ isn’t لا aren’t.",
+            "en": "Many is used with countable plurals; milk is uncountable, and the sentence has isn’t, not aren’t."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "much",
+            "en": "much"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "a few",
+            "en": "a few"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "a few مع الجمع المعدود (a few apples).",
+            "en": "A few is used with countable plurals (a few apples)."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "several",
+            "en": "several"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "several مع المعدود الجمع.",
+            "en": "Several is used with countable plurals."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "milk غير قابل للعد. في النفي الشائع: much.",
+            "en": "Milk is uncountable. In common negatives we use much."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "There isn’t much milk.",
+            "en": "There isn’t much milk."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "There isn’t much milk in the fridge.",
+        "en": "There isn’t much milk in the fridge."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q17",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-QUANTITY"
+      ],
+      "stem": {
+        "ar": "أي الجمل صحيحة؟",
+        "en": "Which sentence is correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "We don’t have any eggs, but we have some bread.",
+            "en": "We don’t have any eggs, but we have some bread."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "We don’t have some eggs, but we have any bread.",
+            "en": "We don’t have some eggs, but we have any bread."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "في النفي والشؤال الشائعين تُستخدم any، وفي الإثبات some.",
+            "en": "In common negatives and questions we use any, and in affirmative sentences we use some."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "We don’t have much eggs, but we have many bread.",
+            "en": "We don’t have much eggs, but we have many bread."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "eggs معدود فيُستخدم many/any، وbread غير معدود فيُستخدم much/some.",
+            "en": "Eggs are countable, so we use many/any, and bread is uncountable, so we use much/some."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "We don’t have a little eggs.",
+            "en": "We don’t have a little eggs."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "a little لغير المعدود، وeggs جمع معدود.",
+            "en": "A little is for uncountable nouns, and eggs is a countable plural."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "some للإثبات، وany للنفي والسؤال في الاستعمال المدرسي الشائع.",
+            "en": "Some is for affirmative sentences, and any is for negatives and questions in usual school usage."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "eggs معدود، bread غير معدود.",
+            "en": "Eggs are countable; bread is uncountable."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصحيح: We don’t have any eggs, but we have some bread.",
+        "en": "The correct sentence is We don’t have any eggs, but we have some bread."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q18",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9E-T1-QUANTITY"
+      ],
+      "stem": {
+        "ar": "أكمل بروابط التتابع: “______ chop the vegetables. ______ cook them. ______ serve the rice.”",
+        "en": "Complete with sequence markers: “______ chop the vegetables. ______ cook them. ______ serve the rice.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "First / Then / Finally",
+            "en": "First / Then / Finally"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "Finally / First / Then",
+            "en": "Finally / First / Then"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "Finally للختام لا للخطوة الأولى.",
+            "en": "Finally is for the last step, not the first."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "Then / Finally / First",
+            "en": "Then / Finally / First"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الترتيب الزمني معكوس.",
+            "en": "The time order is reversed."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "Who / Which / Where",
+            "en": "Who / Which / Where"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه أسماء موصولة/أدوات، لا روابط تتابع للوصفة.",
+            "en": "These are relative words, not sequence markers for a recipe."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التتابع الشائع: first، then / after that، finally.",
+            "en": "A common sequence is first, then / after that, finally."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ابدأ بـ First واختتم بـ Finally.",
+            "en": "Start with First and end with Finally."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "First chop the vegetables. Then cook them. Finally serve the rice.",
+        "en": "First chop the vegetables. Then cook them. Finally serve the rice."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q19",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-QUANTITY"
+      ],
+      "stem": {
+        "ar": "أكمل بالضمير المنعكس الصحيح: “The little boy dressed ______.”",
+        "en": "Complete with the correct reflexive pronoun: “The little boy dressed ______.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "himself",
+            "en": "himself"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "herself",
+            "en": "herself"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "herself للمؤنث (she). boy مذكر: himself.",
+            "en": "Herself is for a feminine subject (she). A boy takes himself."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "themselves",
+            "en": "themselves"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "themselves للجمع they.",
+            "en": "Themselves is for plural they."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "ourselves",
+            "en": "ourselves"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ourselves لـ we.",
+            "en": "Ourselves is for we."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الضمير المنعكس يعود إلى الفاعل نفسه.",
+            "en": "A reflexive pronoun refers back to the same subject."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "he / the boy → himself.",
+            "en": "He / the boy → himself."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "The little boy dressed himself.",
+        "en": "The little boy dressed himself."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q20",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-QUANTITY"
+      ],
+      "stem": {
+        "ar": "أي الجمل تستخدم ضميرًا منعكسًا استخدامًا صحيحًا؟",
+        "en": "Which sentence uses a reflexive pronoun correctly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "I made this card myself.",
+            "en": "I made this card myself."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "I made this card herself.",
+            "en": "I made this card herself."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفاعل I يناسبه myself لا herself.",
+            "en": "The subject I takes myself, not herself."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "I made this card themselves.",
+            "en": "I made this card themselves."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "themselves لا تعود إلى I.",
+            "en": "Themselves does not refer back to I."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "I made myself this card myselfs.",
+            "en": "I made myself this card myselfs."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "myselfs ليست كلمة صحيحة.",
+            "en": "Myselfs is not a word."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "I → myself، you → yourself، he → himself، she → herself، we → ourselves، they → themselves.",
+            "en": "I → myself, you → yourself, he → himself, she → herself, we → ourselves, they → themselves."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هنا I made … myself.",
+            "en": "Here: I made … myself."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصحيح: I made this card myself.",
+        "en": "The correct sentence is I made this card myself."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q21",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9E-T1-PRES-PERF"
+      ],
+      "stem": {
+        "ar": "أكمل: “Salma ______ in Dammam since 2020.” (ما زالت هناك)",
+        "en": "Complete: “Salma ______ in Dammam since 2020.” (she is still there)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "lived",
+            "en": "lived"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "lived ماضٍ بسيط لحدث منتهٍ. since 2020 مع استمرار الإقامة يناسب have/has lived.",
+            "en": "Lived is simple past for a finished event. Since 2020 with a continuing stay fits have/has lived."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "has lived",
+            "en": "has lived"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "have lived",
+            "en": "have lived"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع Salma/she نستخدم has لا have.",
+            "en": "With Salma/she we use has, not have."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "is lived",
+            "en": "is lived"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "is lived بناء للمجهول غير مناسب للإقامة هنا.",
+            "en": "Is lived is a passive and does not fit this meaning of living somewhere."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "since + نقطة بداية، والفعل ممتد إلى الآن → مضارع تام.",
+            "en": "Since + a starting point, with the action continuing until now → present perfect."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "she + has lived.",
+            "en": "She + has lived."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Salma has lived in Dammam since 2020.",
+        "en": "Salma has lived in Dammam since 2020."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q22",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-PRES-PERF"
+      ],
+      "stem": {
+        "ar": "اختر since أو for: “They have been friends ______ ten years.”",
+        "en": "Choose since or for: “They have been friends ______ ten years.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "since",
+            "en": "since"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "since لنقطة بداية (since 2016). ten years مدة فناسبها for.",
+            "en": "Since is for a starting point (since 2016). Ten years is a duration, so it takes for."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "for",
+            "en": "for"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "at",
+            "en": "at"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "at لا تربط المضارع التام بمدة كهذه.",
+            "en": "At does not link the present perfect to a duration in this way."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "on",
+            "en": "on"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "on مع الأيام والتواريخ، لا مع ten years.",
+            "en": "On is used with days and dates, not with ten years."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "for + مدة، since + بداية.",
+            "en": "For + a duration, since + a starting point."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ten years مدة.",
+            "en": "Ten years is a duration."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "They have been friends for ten years.",
+        "en": "They have been friends for ten years."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q23",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-PRES-PERF"
+      ],
+      "stem": {
+        "ar": "أي الجمل أنسب لحدث منتهٍ في وقت محدد في الماضي؟",
+        "en": "Which sentence is more suitable for a finished event at a definite time in the past?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "I have seen that film last night.",
+            "en": "I have seen that film last night."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "last night وقت ماضٍ محدد، فلا يُجمع عادة مع المضارع التام. الصواب: I saw … last night.",
+            "en": "Last night is a definite past time, so it is not usually combined with the present perfect. The correct form is I saw … last night."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "I saw that film last night.",
+            "en": "I saw that film last night."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "I have saw that film last night.",
+            "en": "I have saw that film last night."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد have يأتي seen لا saw، وlast night لا يناسب التام.",
+            "en": "After have we use seen, not saw, and last night does not fit the perfect."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "I seen that film last night.",
+            "en": "I seen that film last night."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الصيغة ناقصة: الماضي saw أو التام have seen (من غير last night).",
+            "en": "The form is incomplete: simple past saw, or present perfect have seen (without last night)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المضارع التام لا يُستخدم عادة مع ظرف وقت ماضٍ محدد مثل last night وin 2018.",
+            "en": "The present perfect is not usually used with a definite past time such as last night or in 2018."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "last night → ماضٍ بسيط: saw.",
+            "en": "Last night → simple past: saw."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الصحيح: I saw that film last night.",
+        "en": "The correct sentence is I saw that film last night."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q24",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9E-T1-PRES-PERF"
+      ],
+      "stem": {
+        "ar": "أكمل بالمبني للمجهول في المضارع التام: “The invitations ______ already.”",
+        "en": "Complete with the present perfect passive: “The invitations ______ already.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "have been sent",
+            "en": "have been sent"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "has been sent",
+            "en": "has been sent"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "invitations جمع، فيحتاج have لا has.",
+            "en": "Invitations is plural, so it takes have, not has."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "have sent",
+            "en": "have sent"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "have sent مبني للمعلوم. المطلوب المجهول: have been sent.",
+            "en": "Have sent is active. The required passive is have been sent."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "were send",
+            "en": "were send"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "were للماضي، وsend ليست تصريفًا ثالثًا (sent).",
+            "en": "Were is past, and send is not a past participle (sent)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المبني للمجهول في المضارع التام: have/has been + التصريف الثالث.",
+            "en": "Present perfect passive: have/has been + past participle."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "the invitations جمع → have been sent.",
+            "en": "The invitations is plural → have been sent."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "The invitations have been sent already.",
+        "en": "The invitations have been sent already."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q25",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-PRES-PERF"
+      ],
+      "stem": {
+        "ar": "أي الخيارات يصحح: “The window have been cleaned yesterday.”؟",
+        "en": "Which option corrects: “The window have been cleaned yesterday.”?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "The window was cleaned yesterday.",
+            "en": "The window was cleaned yesterday."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "The window have been cleaned yesterday.",
+            "en": "The window have been cleaned yesterday."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الخطأ باقٍ: window مفرد (يجب has إن أُريد التام)، وyesterday لا يناسب المضارع التام.",
+            "en": "The errors remain: window is singular (has would be needed for the perfect), and yesterday does not fit the present perfect."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "The window has been cleaned yesterday.",
+            "en": "The window has been cleaned yesterday."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صُحّح has لكن yesterday ما زال يناقض المضارع التام. الأنسب ماضٍ بسيط مجهول.",
+            "en": "Has is corrected, but yesterday still conflicts with the present perfect. A simple-past passive is more suitable."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "The window were cleaned yesterday.",
+            "en": "The window were cleaned yesterday."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع المفرد window نستخدم was لا were.",
+            "en": "With the singular window we use was, not were."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "yesterday يفرض ماضيًا بسيطًا.",
+            "en": "Yesterday requires the simple past."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "المجهول في الماضي: was/were + past participle. المفرد was cleaned.",
+            "en": "Past passive: was/were + past participle. Singular was cleaned."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التصحيح الأنسب: The window was cleaned yesterday.",
+        "en": "The most suitable correction is The window was cleaned yesterday."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q26",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9E-T1-INDIRECT"
+      ],
+      "stem": {
+        "ar": "أكمل: “This bag is ______ than that one.”",
+        "en": "Complete: “This bag is ______ than that one.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "heavier",
+            "en": "heavier"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "more heavier",
+            "en": "more heavier"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "heavy صفة قصيرة: heavier لا more heavier (لا نجمع more مع er).",
+            "en": "Heavy is a short adjective: heavier, not more heavier (do not combine more with er)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "heavyest",
+            "en": "heavyest"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صيغة التفضيل الأعلى heaviest، والمطلوب مقارنة بـ than: heavier.",
+            "en": "The superlative is heaviest, and the required form with than is the comparative heavier."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "most heavy",
+            "en": "most heavy"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست الصيغة القياسية هنا؛ مع than نستخدم heavier.",
+            "en": "This is not the standard form here; with than we use heavier."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الصفة القصيرة تأخذ er في المقارنة: heavy → heavier.",
+            "en": "A short adjective takes er in the comparative: heavy → heavier."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بعدها than.",
+            "en": "Then than."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "This bag is heavier than that one.",
+        "en": "This bag is heavier than that one."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q27",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-INDIRECT"
+      ],
+      "stem": {
+        "ar": "أكمل: “Riyadh is ______ than I expected.” (صفة طويلة: interesting)",
+        "en": "Complete: “Riyadh is ______ than I expected.” (long adjective: interesting)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "interestinger",
+            "en": "interestinger"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الصفة الطويلة لا تأخذ er، بل more + الصفة.",
+            "en": "A long adjective does not take er; it takes more + adjective."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "more interesting",
+            "en": "more interesting"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "most interesting than",
+            "en": "most interesting than"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "most للتفضيل الأعلى (the most…)، ومع than نستخدم more.",
+            "en": "Most is for the superlative (the most…); with than we use more."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "more interest",
+            "en": "more interest"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المطلوب الصفة interesting لا الاسم interest.",
+            "en": "The adjective interesting is required, not the noun interest."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الصفات الطويلة (عادة أكثر من مقطع): more / the most.",
+            "en": "Long adjectives (usually more than one syllable): more / the most."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "more interesting than…",
+            "en": "More interesting than…"
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Riyadh is more interesting than I expected.",
+        "en": "Riyadh is more interesting than I expected."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q28",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G9E-T1-INDIRECT"
+      ],
+      "stem": {
+        "ar": "أكمل للمساواة: “This street is ______ the next one.”",
+        "en": "Complete for equality: “This street is ______ the next one.”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "as wide as",
+            "en": "as wide as"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "as wider as",
+            "en": "as wider as"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد as…as نستخدم الصفة المجردة wide لا wider.",
+            "en": "After as…as we use the base adjective wide, not wider."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "wider as",
+            "en": "wider as"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المقارنة التفاضلية: wider than لا wider as.",
+            "en": "The unequal comparative is wider than, not wider as."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "more wide as",
+            "en": "more wide as"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "wide قصيرة: wider than أو as wide as.",
+            "en": "Wide is short: wider than, or as wide as."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "للمساواة: as + صفة مجردة + as.",
+            "en": "For equality: as + base adjective + as."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "as wide as.",
+            "en": "As wide as."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "This street is as wide as the next one.",
+        "en": "This street is as wide as the next one."
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q29",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G9E-T1-INDIRECT"
+      ],
+      "stem": {
+        "ar": "حوّل إلى سؤال غير مباشر: “Where is the museum?” بعد: “Could you tell me…?”",
+        "en": "Turn into an indirect question: “Where is the museum?” after: “Could you tell me…?”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "Could you tell me where the museum is?",
+            "en": "Could you tell me where the museum is?"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "Could you tell me where is the museum?",
+            "en": "Could you tell me where is the museum?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "في السؤال غير المباشر يعود ترتيب الجملة إلى فاعل ثم فعل: where the museum is، لا where is the museum.",
+            "en": "In an indirect question the word order returns to subject then verb: where the museum is, not where is the museum."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "Could you tell me where the museum?",
+            "en": "Could you tell me where the museum?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ينقص الفعل is.",
+            "en": "The verb is is missing."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "Could you tell me where does the museum is?",
+            "en": "Could you tell me where does the museum is?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا نستخدم does مع is في هذا التركيب.",
+            "en": "We do not use does with is in this structure."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "السؤال غير المباشر: أداة الاستفهام + فاعل + فعل (بلا عكس).",
+            "en": "An indirect question: question word + subject + verb (no inversion)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "where + the museum + is.",
+            "en": "Where + the museum + is."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Could you tell me where the museum is?",
+        "en": "Could you tell me where the museum is?"
+      },
+      "points": 1
+    },
+    {
+      "id": "G9E-Q30",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G9E-T1-INDIRECT"
+      ],
+      "stem": {
+        "ar": "حوّل: “What time does the train leave?” إلى سؤال غير مباشر بعد “Do you know…?”",
+        "en": "Turn “What time does the train leave?” into an indirect question after “Do you know…?”"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "Do you know what time the train leaves?",
+            "en": "Do you know what time the train leaves?"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "Do you know what time does the train leave?",
+            "en": "Do you know what time does the train leave?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يُحذف do/does في السؤال غير المباشر، ويأخذ الفعل s مع the train: leaves.",
+            "en": "Do/does is dropped in an indirect question, and the verb takes s with the train: leaves."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "Do you know what time leaves the train?",
+            "en": "Do you know what time leaves the train?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الترتيب يجب أن يكون: the train leaves.",
+            "en": "The order should be: the train leaves."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "Do you know what time the train leave?",
+            "en": "Do you know what time the train leave?"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "مع the train (مفرد) نستخدم leaves.",
+            "en": "With the train (singular) we use leaves."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "احذف does، وأعد الفعل إلى صيغة المضارع المناسبة للفاعل.",
+            "en": "Drop does, and return the verb to the present form that agrees with the subject."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "the train leaves.",
+            "en": "The train leaves."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "Do you know what time the train leaves?",
+        "en": "Do you know what time the train leaves?"
+      },
+      "points": 1
+    }
+  ]
+}

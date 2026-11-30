@@ -1,0 +1,534 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g6-math-t1-sample",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "تشخيص سريع: رياضيات السادس — الفصل الأول",
+      "en": "Quick diagnostic: Grade 6 Mathematics — Term 1"
+    },
+    "subtitle": {
+      "ar": "خمسة أسئلة أصلية تغطي أفكار الفصل الأول",
+      "en": "Five original questions covering Term 1 ideas"
+    },
+    "grade": 6,
+    "gradeLabel": {
+      "ar": "الصف السادس الابتدائي",
+      "en": "Grade 6"
+    },
+    "stage": "elementary",
+    "subject": "math",
+    "subjectLabel": {
+      "ar": "الرياضيات",
+      "en": "Mathematics"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "تدريب قصير يساعدك على معرفة أين تقف قبل اختبارات نهاية الفصل، مع تلميحات متدرجة وشرح للخيارات الخادعة.",
+      "en": "A short practice set to show where you stand before end-of-term exams, with stepped hints and trap-option explanations."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 480,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G6-MATH-T1-EXPONENTS",
+      "label": {
+        "ar": "القوى والأسس",
+        "en": "Powers and exponents"
+      },
+      "chapter": {
+        "ar": "الفصل 1: الجبر — الأنماط العددية والدوال",
+        "en": "Chapter 1: Algebra — numerical patterns and functions"
+      }
+    },
+    {
+      "id": "G6-MATH-T1-ORDER-OPS",
+      "label": {
+        "ar": "ترتيب العمليات",
+        "en": "Order of operations"
+      },
+      "chapter": {
+        "ar": "الفصل 1: الجبر — الأنماط العددية والدوال",
+        "en": "Chapter 1: Algebra — numerical patterns and functions"
+      }
+    },
+    {
+      "id": "G6-MATH-T1-MEAN",
+      "label": {
+        "ar": "المتوسط الحسابي",
+        "en": "Arithmetic mean"
+      },
+      "chapter": {
+        "ar": "الفصل 2: الإحصاء والتمثيلات البيانية",
+        "en": "Chapter 2: Statistics and data displays"
+      }
+    },
+    {
+      "id": "G6-MATH-T1-DECIMAL-OPS",
+      "label": {
+        "ar": "ضرب الكسور العشرية",
+        "en": "Multiplying decimals"
+      },
+      "chapter": {
+        "ar": "الفصل 3: العمليات على الكسور العشرية",
+        "en": "Chapter 3: Operations on decimals"
+      }
+    },
+    {
+      "id": "G6-MATH-T1-GCF",
+      "label": {
+        "ar": "القاسم المشترك الأكبر",
+        "en": "Greatest common factor"
+      },
+      "chapter": {
+        "ar": "الفصل 4: الكسور الاعتيادية والكسور العشرية",
+        "en": "Chapter 4: Common fractions and decimals"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G6M-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G6-MATH-T1-EXPONENTS"
+      ],
+      "stem": {
+        "ar": "ما قيمة المقدار \\( 4^3 \\)؟",
+        "en": "What is the value of \\( 4^3 \\)?"
+      },
+      "audioText": {
+        "ar": "ما قيمة أربعة أس ثلاثة؟",
+        "en": "What is the value of four to the power of three?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "۱۲",
+            "en": "12"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج ضرب الأساس في الأس: \\( 4 \\times 3 = 12 \\). الأس ليس عدد مرات الجمع أو الضرب في الأس نفسه.",
+            "en": "This is the base times the exponent: \\( 4 \\times 3 = 12 \\). An exponent is not 'multiply by the exponent'."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "۶4",
+            "en": "64"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "۸۱",
+            "en": "81"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 3^4 \\) أو ربما \\( 9^2 \\)، لا \\( 4^3 \\). انتبه أي العددين هو الأساس وأيها هو الأس.",
+            "en": "This is \\( 3^4 \\) (or \\( 9^2 \\)), not \\( 4^3 \\). Watch which number is the base and which is the exponent."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "۷",
+            "en": "7"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الجمع \\( 4 + 3 \\). القوة تعني ضرب الأساس في نفسه مرات عدد الأس.",
+            "en": "This is just \\( 4 + 3 \\). A power means multiplying the base by itself, exponent times."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "\\( a^n \\) تعني ضرب العدد \\( a \\) في نفسه \\( n \\) من المرات.",
+            "en": "\\( a^n \\) means multiply \\( a \\) by itself \\( n \\) times."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اكتبها على صورة ضرب متكرر: \\( 4^3 = 4 \\times 4 \\times 4 \\).",
+            "en": "Write it as repeated multiplication: \\( 4^3 = 4 \\times 4 \\times 4 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 4^3 = 4 \\times 4 \\times 4 \\).\nأولاً \\( 4 \\times 4 = 16 \\)، ثم \\( 16 \\times 4 = 64 \\).\nإذن القيمة هي \\( 64 \\).",
+        "en": "\\( 4^3 = 4 \\times 4 \\times 4 \\).\nFirst \\( 4 \\times 4 = 16 \\), then \\( 16 \\times 4 = 64 \\).\nSo the value is \\( 64 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q02",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6-MATH-T1-ORDER-OPS"
+      ],
+      "stem": {
+        "ar": "أوجد قيمة المقدار: \\( 3 + 4 \\times (6 - 2)^2 \\div 2 \\)",
+        "en": "Find the value of: \\( 3 + 4 \\times (6 - 2)^2 \\div 2 \\)"
+      },
+      "audioText": {
+        "ar": "أوجد قيمة المقدار: ثلاثة زائد أربعة في فتحة أقواس ستة ناقص اثنين إغلاق الأقواس أس اثنين، الكل مقسوم على اثنين.",
+        "en": "Find the value of three plus four times the quantity six minus two, squared, divided by two."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "۳۵",
+            "en": "35"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "۵۶",
+            "en": "56"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يظهر هذا الناتج إذا جمعت \\( 3 + 4 \\) أولاً فحصلت على \\( 7 \\times 16 \\div 2 = 56 \\). الجمع يأتي بعد الضرب والقسمة.",
+            "en": "This appears if you add \\( 3 + 4 \\) first and get \\( 7 \\times 16 \\div 2 = 56 \\). Addition comes after multiplication and division."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "۱۱",
+            "en": "11"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يظهر إذا نسيت الأس: \\( 3 + 4 \\times 4 \\div 2 = 11 \\). بعد الأقواس يجب تربيع الناتج.",
+            "en": "This appears if you skip the exponent: \\( 3 + 4 \\times 4 \\div 2 = 11 \\). After the parentheses you still have to square."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "۶۷",
+            "en": "67"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يظهر إذا حسبت \\( 3 + 4 \\times 16 = 67 \\) ثم نسيت القسمة على \\( 2 \\).",
+            "en": "This appears if you compute \\( 3 + 4 \\times 16 = 67 \\) and forget to divide by \\( 2 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اتبع الترتيب: الأقواس، ثم الأسس، ثم الضرب والقسمة من اليسار إلى اليمين، ثم الجمع والطرح.",
+            "en": "Follow the order: parentheses, then exponents, then multiplication and division from left to right, then addition and subtraction."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ابدأ بالأقواس: \\( 6 - 2 = 4 \\). ثم الأس: \\( 4^2 = 16 \\). يبقى \\( 3 + 4 \\times 16 \\div 2 \\).",
+            "en": "Start inside the parentheses: \\( 6 - 2 = 4 \\). Then the exponent: \\( 4^2 = 16 \\). You now have \\( 3 + 4 \\times 16 \\div 2 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 3 + 4 \\times (6 - 2)^2 \\div 2 \\)\n\\( = 3 + 4 \\times 4^2 \\div 2 \\)\n\\( = 3 + 4 \\times 16 \\div 2 \\)\nالضرب والقسمة من اليسار: \\( 4 \\times 16 = 64 \\)، ثم \\( 64 \\div 2 = 32 \\).\n\\( = 3 + 32 = 35 \\).",
+        "en": "\\( 3 + 4 \\times (6 - 2)^2 \\div 2 \\)\n\\( = 3 + 4 \\times 4^2 \\div 2 \\)\n\\( = 3 + 4 \\times 16 \\div 2 \\)\nMultiplication and division from the left: \\( 4 \\times 16 = 64 \\), then \\( 64 \\div 2 = 32 \\).\n\\( = 3 + 32 = 35 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6-MATH-T1-MEAN"
+      ],
+      "stem": {
+        "ar": "سجّل خالد درجات أربع تجارب قصيرة: \\( 8 \\)، \\( 10 \\)، \\( 12 \\)، \\( 14 \\). ما المتوسط الحسابي لهذه الدرجات؟",
+        "en": "Khalid recorded four short quiz scores: \\( 8 \\), \\( 10 \\), \\( 12 \\), and \\( 14 \\). What is the mean of these scores?"
+      },
+      "audioText": {
+        "ar": "سجّل خالد درجات أربع تجارب قصيرة: ثمانية، وعشرة، واثنا عشر، وأربعة عشر. ما المتوسط الحسابي لهذه الدرجات؟",
+        "en": "Khalid recorded four short quiz scores: eight, ten, twelve, and fourteen. What is the mean of these scores?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "۱۰",
+            "en": "10"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا أحد القيم أو منتصف المدى تقريباً إذا نسيت قسمة المجموع على عدد القيم. المتوسط ليس قيمة واحدة من القائمة بالضرورة.",
+            "en": "This is one of the data values, not the mean. The mean is the total divided by how many scores there are."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "۱۱",
+            "en": "11"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "۱۲",
+            "en": "12"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "۱۲ هي إحدى الدرجات، وقد يختارها من ينظر إلى القيمة الأكبر بعد الأصغر دون حساب المجموع.",
+            "en": "12 is one of the scores. It can tempt anyone who glances at a 'middle-looking' value instead of dividing the total."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "44",
+            "en": "44"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا مجموع الدرجات \\( 8+10+12+14=44 \\). نسيت أن تقسم المجموع على عدد القيم وهو \\( 4 \\).",
+            "en": "This is the sum \\( 8+10+12+14=44 \\). The mean still needs to be divided by the number of scores, which is \\( 4 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المتوسط الحسابي = مجموع القيم ÷ عددها.",
+            "en": "The mean equals the sum of the values divided by how many values there are."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اجمع أولاً: \\( 8+10+12+14 \\). ثم اقسم الناتج على \\( 4 \\).",
+            "en": "Add first: \\( 8+10+12+14 \\). Then divide that total by \\( 4 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المجموع \\( = 8 + 10 + 12 + 14 = 44 \\).\nعدد القيم \\( = 4 \\).\nالمتوسط \\( = 44 \\div 4 = 11 \\).",
+        "en": "Sum \\( = 8 + 10 + 12 + 14 = 44 \\).\nNumber of scores \\( = 4 \\).\nMean \\( = 44 \\div 4 = 11 \\)."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G6-MATH-T1-DECIMAL-OPS"
+      ],
+      "stem": {
+        "ar": "اشترت نورة \\( 1{.}5 \\) كيلوغرام من التمر، سعر الكيلوغرام \\( 2{.}4 \\) ريالاً. كم تدفع ثمناً لذلك؟",
+        "en": "Noura bought \\( 1.5 \\) kilograms of dates at \\( 2.4 \\) riyals per kilogram. How much does she pay?"
+      },
+      "audioText": {
+        "ar": "اشترت نورة واحد فاصلة خمسة كيلوغرام من التمر، سعر الكيلوغرام اثنان فاصلة أربعة ريالاً. كم تدفع ثمناً لذلك؟",
+        "en": "Noura bought one point five kilograms of dates at two point four riyals per kilogram. How much does she pay?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "۳.۰ ريال",
+            "en": "3.0 riyals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا قريب من تقدير \\( 1.5 \\times 2 \\). التقدير مفيد للتحقق، لكنه ليس الناتج الدقيق.",
+            "en": "This is close to the estimate \\( 1.5 \\times 2 \\). Estimation is useful as a check, but it is not the exact product."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "۳.۹ ريال",
+            "en": "3.9 riyals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الجمع \\( 1.5 + 2.4 \\). المسألة تطلب الثمن، أي الضرب في سعر الوحدة.",
+            "en": "This is the sum \\( 1.5 + 2.4 \\). The question asks for the cost, which is a product."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "۳.۶ ريال",
+            "en": "3.6 riyals"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "۳۶ ريالاً",
+            "en": "36 riyals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج \\( 15 \\times 24 = 360 \\) إذا أسقطت الفاصلتين ثم نسيت إرجاع فاصلة عشرية واحدة صحيحة؛ أو وضعت الفاصلة في المكان الخطأ. في \\( 1.5 \\times 2.4 \\) مجموع المنازل العشرية هو ۲، فالناتج \\( 3.6 \\) لا \\( 36 \\).",
+            "en": "This comes from multiplying \\( 15 \\times 24 \\) and misplacing the decimal point. \\( 1.5 \\times 2.4 \\) has two decimal places in total, so the product is \\( 3.6 \\), not \\( 36 \\)."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الثمن = الكمية × سعر الوحدة، أي \\( 1.5 \\times 2.4 \\).",
+            "en": "Cost equals quantity times the unit price: \\( 1.5 \\times 2.4 \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يمكنك حساب \\( 15 \\times 24 \\) أولاً ثم وضع الفاصلة بحيث يبقى منزلتان عشريتان في الناتج، لأن \\( 1.5 \\) منزلة واحدة و\\( 2.4 \\) منزلة واحدة.",
+            "en": "You can compute \\( 15 \\times 24 \\) first, then place the decimal so the product has two decimal places, because \\( 1.5 \\) and \\( 2.4 \\) each have one."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "\\( 1.5 \\times 2.4 \\).\nمن غير فواصل: \\( 15 \\times 24 = 360 \\).\nمجموع المنازل العشرية = \\( 1 + 1 = 2 \\)، إذن \\( 3.60 = 3.6 \\).\nالتحقق بالتقدير: \\( 1.5 \\times 2 = 3 \\)، والناتج \\( 3.6 \\) قريب منه.",
+        "en": "\\( 1.5 \\times 2.4 \\).\nIgnoring decimals: \\( 15 \\times 24 = 360 \\).\nThere are \\( 1 + 1 = 2 \\) decimal places in total, so the product is \\( 3.60 = 3.6 \\).\nCheck by estimating: \\( 1.5 \\times 2 = 3 \\), and \\( 3.6 \\) is close to that."
+      },
+      "points": 1
+    },
+    {
+      "id": "G6M-Q05",
+      "type": "mcq",
+      "difficulty": "hard",
+      "outcomeIds": [
+        "G6-MATH-T1-GCF"
+      ],
+      "stem": {
+        "ar": "ما القاسم المشترك الأكبر للعددين \\( 18 \\) و\\( 24 \\)؟",
+        "en": "What is the greatest common factor of \\( 18 \\) and \\( 24 \\)?"
+      },
+      "audioText": {
+        "ar": "ما القاسم المشترك الأكبر للعددين ثمانية عشر وأربعة وعشرين؟",
+        "en": "What is the greatest common factor of eighteen and twenty-four?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "۲",
+            "en": "2"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "2 قاسم مشترك فعلاً، لكنه ليس الأكبر. السؤال يطلب أكبر قاسم مشترك لا أي قاسم مشترك.",
+            "en": "2 is a common factor, but not the greatest one. The question asks for the greatest common factor."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "۳",
+            "en": "3"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "3 قاسم مشترك أيضاً، لكن يوجد قاسم مشترك أكبر منه.",
+            "en": "3 is also a common factor, but a larger common factor exists."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "۶",
+            "en": "6"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "۷۲",
+            "en": "72"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "۷۲ هو المضاعف المشترك الأصغر (أو حاصل \\( 18 \\times 4 \\) / \\( 24 \\times 3 \\)) وليس قاسماً. لا تخلط بين ق.م.أ و م.م.أ.",
+            "en": "72 is the least common multiple, not a factor. Do not mix up GCF and LCM."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اكتب عوامل كل عدد، ثم اختر أكبر عدد يظهر في القائمتين.",
+            "en": "List the factors of each number, then choose the largest number that appears in both lists."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عوامل ۱۸: \\( 1,2,3,6,9,18 \\). عوامل 24: \\( 1,2,3,4,6,8,12,24 \\). ما الأعداد المشتركة؟",
+            "en": "Factors of 18: \\( 1,2,3,6,9,18 \\). Factors of 24: \\( 1,2,3,4,6,8,12,24 \\). Which numbers appear in both lists?"
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "عوامل \\( 18 \\): \\( 1, 2, 3, 6, 9, 18 \\).\nعوامل \\( 24 \\): \\( 1, 2, 3, 4, 6, 8, 12, 24 \\).\nالعوامل المشتركة: \\( 1, 2, 3, 6 \\).\nأكبرها هو \\( 6 \\).\nبالتحليل: \\( 18 = 2 \\times 3^2 \\) و\\( 24 = 2^3 \\times 3 \\)، والقاسم المشترك الأكبر \\( = 2 \\times 3 = 6 \\).",
+        "en": "Factors of \\( 18 \\): \\( 1, 2, 3, 6, 9, 18 \\).\nFactors of \\( 24 \\): \\( 1, 2, 3, 4, 6, 8, 12, 24 \\).\nCommon factors: \\( 1, 2, 3, 6 \\).\nThe greatest is \\( 6 \\).\nBy primes: \\( 18 = 2 \\times 3^2 \\) and \\( 24 = 2^3 \\times 3 \\), so the GCF is \\( 2 \\times 3 = 6 \\)."
+      },
+      "points": 1
+    }
+  ]
+}
