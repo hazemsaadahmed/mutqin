@@ -345,6 +345,9 @@ h1, h2, h3, .hero h1, .screen-title, .brand-name {
   gap: 8px;
 }
 .pick-row.grades { flex-wrap: wrap; overflow-x: visible; }
+.pick-row.terms { flex-wrap: wrap; }
+.pick-row.terms .pick[aria-pressed="true"] { font-weight: 800; }
+
 .pick-row.subjects {
   display: grid;
   grid-template-columns: 1fr;
@@ -587,8 +590,62 @@ h1, h2, h3, .hero h1, .screen-title, .brand-name {
   line-height: 1.85;
   margin: 0 0 8px;
 }
+.q-figure, .explain-figure {
+  margin: 10px 0 16px;
+  max-width: min(100%, 28rem);
+  background: var(--color-canvas);
+  border: 1px solid var(--color-line);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 0 var(--color-line);
+}
+.q-figure img, .explain-figure img,
+.q-figure__img, .explain-figure__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 260px;
+  object-fit: contain;
+  background: var(--color-canvas);
+  image-rendering: auto;
+}
+.explain-figure {
+  background: var(--color-action-soft);
+  border-color: color-mix(in srgb, var(--color-action) 25%, var(--color-line));
+  box-shadow: 0 4px 0 color-mix(in srgb, var(--color-action) 28%, var(--color-line));
+}
+.q-figure--review,
+.review-item .q-figure,
+.review-item .explain-figure {
+  max-width: 16rem;
+  margin: 8px 0 10px;
+}
+.q-figure--review img,
+.review-item .q-figure img,
+.review-item .explain-figure img {
+  max-height: 160px;
+}
 .q-tools { display: flex; justify-content: flex-start; margin-bottom: 12px; }
 .options { display: grid; gap: 12px; }
+.opt-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+.opt-copy { min-width: 0; flex: 1; }
+.opt-image {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: var(--color-canvas);
+  border: 1px solid var(--color-line);
+  flex: none;
+  image-rendering: auto;
+}
 .option {
   border-radius: 18px;
   text-align: start;
@@ -893,10 +950,15 @@ html[dir="rtl"] .xp-toast.is-in { transform: translate(50%, 0); }
   .topbar .brand-name { display: none; }
   .topbar .timer { padding: 4px 8px; font-size: 0.82rem; }
   .progress-ring { width: 42px; height: 42px; }
+  .q-figure, .explain-figure { margin: 8px 0 12px; border-radius: 14px; }
+  .q-figure img, .explain-figure img,
+  .q-figure__img, .explain-figure__img { max-height: 168px; }
+  .opt-image { width: 64px; height: 64px; }
 }
 @media (max-width: 719px) {
   .pick-row.grades .pick,
-  .pick-row.tracks .pick { flex: 1 1 calc(50% - 8px); }
+  .pick-row.tracks .pick,
+  .pick-row.terms .pick { flex: 1 1 calc(50% - 8px); }
 }
 @media (min-width: 720px) {
   .hero h1, .results-hero h2 { font-size: 2.1rem; }

@@ -18,6 +18,7 @@
       chooseGrade: "اختر الصف",
       chooseSubject: "اختر المادة",
       chooseTrack: "اختر المنهج",
+      chooseTerm: "اختر الفصل",
       comingSoon: "قريبًا",
       freeBadge: "مجاني",
       start: "ابدأ التدريب",
@@ -91,6 +92,7 @@
       chooseGrade: "Choose a grade",
       chooseSubject: "Choose a subject",
       chooseTrack: "Choose a curriculum",
+      chooseTerm: "Choose a term",
       comingSoon: "Coming soon",
       freeBadge: "Free",
       start: "Start practice",
@@ -232,6 +234,18 @@
     if (typeof raw !== "string") return "";
     if (state.lang === "ar") return wrapLtrHtml(raw);
     return escapeHtml(raw);
+  }
+
+  function imageTag(img, className) {
+    if (!img || !img.src) return "";
+    const src = escapeAttr(img.src);
+    const alt = escapeAttr(bi(img.alt) || "");
+    return `<img class="${className}" src="${src}" alt="${alt}" loading="lazy" decoding="async">`;
+  }
+
+  function figureHtml(img, className) {
+    if (!img || !img.src) return "";
+    return `<figure class="${className}">${imageTag(img, className + "__img")}</figure>`;
   }
 
   function setLang(lang) {
@@ -721,8 +735,48 @@
       })
       .join("");
     const trackGroup = groups.find((g) => g.banks.some((b) => b.id === state.selectedBankId) && g.banks.length > 1);
-    const trackRow = trackGroup
-      ? `<p class="picker-label">${t("chooseTrack")}</p>
+    let trackRow = "";
+    if (trackGroup) {
+      const tracks = [];
+      const seen = new Set();
+      for (const b of trackGroup.banks) {
+        const tid = b.track || b.id;
+        if (seen.has(tid)) continue;
+        seen.add(tid);
+        tracks.push({
+          id: tid,
+          label: b.trackLabel || b.label,
+          banks: trackGroup.banks.filter((x) => (x.track || x.id) === tid),
+        });
+      }
+      const currentTrack = current.track || current.id;
+      const termBanks = trackGroup.banks.filter((b) => (b.track || b.id) === currentTrack);
+      const showTracks = tracks.length > 1;
+      const showTerms = termBanks.length > 1;
+      const trackBtns = showTracks
+        ? `<p class="picker-label">${t("chooseTrack")}</p>
+        <div class="pick-row tracks">${tracks
+          .map((tr) => {
+            const on = tr.id === currentTrack;
+            return `<button type="button" class="pick" data-track="${tr.id}" data-subject-track="${trackGroup.banks[0].subject}" aria-pressed="${on}">${biHtml(tr.label)}</button>`;
+          })
+          .join("")}</div>`
+        : "";
+      const termBtns = showTerms
+        ? `<p class="picker-label">${t("chooseTerm")}</p>
+        <div class="pick-row terms">${termBanks
+          .map((b) => {
+            const on = b.id === state.selectedBankId;
+            const label = b.termLabel || (b.term === 2
+              ? { ar: "الفصل الثاني", en: "Term 2" }
+              : b.term === 1
+                ? { ar: "الفصل الأول", en: "Term 1" }
+                : b.label);
+            return `<button type="button" class="pick" data-bank="${b.id}" aria-pressed="${on}">${biHtml(label)}</button>`;
+          })
+          .join("")}</div>`
+        : (!showTracks
+            ? `<p class="picker-label">${t("chooseTrack")}</p>
         <div class="pick-row tracks">${trackGroup.banks
           .map((b) => {
             const on = b.id === state.selectedBankId;
@@ -730,7 +784,9 @@
             return `<button type="button" class="pick" data-bank="${b.id}" aria-pressed="${on}">${label}</button>`;
           })
           .join("")}</div>`
-      : "";
+            : "");
+      trackRow = `${trackBtns}${termBtns}`;
+    }
     const note = grade && grade.available === false && grade.note ? `<p class="picker-note">${biHtml(grade.note)}</p>` : "";
     return `
       <div class="picker">
@@ -843,12 +899,14 @@
           locked && practice && selected && !opt.isCorrect && opt.trapExplanation
             ? `<div class="trap"><strong>${t("trapWhy")}</strong><div class="mix-text" dir="auto">${biHtml(opt.trapExplanation)}</div></div>`
             : "";
+        const optImg = opt.image && opt.image.src ? imageTag(opt.image, "opt-image") : "";
         return `<button class="${cls}" type="button" data-option="${opt.id}" ${locked && practice ? "disabled" : ""}>
           <span class="letter">${optionLetter(idx)}</span>
-          <span><span class="opt-text" dir="auto">${biHtml(opt.text)}</span>${trap}</span>
+          <span class="opt-body">${optImg}<span class="opt-copy"><span class="opt-text" dir="auto">${biHtml(opt.text)}</span>${trap}</span></span>
         </button>`;
       })
       .join("");
+    const hasOptImgs = (q.options || []).some((o) => o.image && o.image.src);
 
     let hintBtns = "";
     if (practice) {
@@ -868,8 +926,10 @@
       .join("");
     const solutionPanel =
       practice && (state.showSolution || (state.graded && state.showSolution))
-        ? `<div class="solution-panel"><strong>${t("solution")}</strong><div class="mix-text" dir="auto">${biHtml(q.workedSolution).replace(/\n/g, "<br>")}</div></div>`
+        ? `<div class="solution-panel"><strong>${t("solution")}</strong><div class="mix-text" dir="auto">${biHtml(q.workedSolution).replace(/\n/g, "<br>")}</div>${state.graded ? "" : figureHtml(q.explainImage, "explain-figure")}</div>`
         : "";
+    const stemImage = figureHtml(q.image, "q-figure");
+    const explainAfterGrade = practice && state.graded ? figureHtml(q.explainImage, "explain-figure") : "";
 
     let feedback = "";
     if (practice && state.graded) {
@@ -902,7 +962,9 @@
               </button>
             </div>
             <p class="stem">${biHtml(q.stem)}</p>
-            <div class="options">${optionsHtml}</div>
+            ${stemImage}
+            <div class="options${hasOptImgs ? " has-pictures" : ""}">${optionsHtml}</div>
+            ${explainAfterGrade}
             ${practice ? `<div class="hints"><div class="hint-row">${hintBtns}</div>${hintPanels}${solutionPanel}</div>` : ""}
             ${feedback}
           </article>
@@ -1182,9 +1244,11 @@
         return `<article class="review-item">
           <div class="muted">${t("questionOf", idx + 1, questions().length)} — ${status}</div>
           <p class="stem">${biHtml(q.stem)}</p>
+          ${figureHtml(q.image, "q-figure q-figure--review")}
           <p>${state.lang === "ar" ? "إجابتك" : "Your answer"}: ${chosen ? biHtml(chosen.text) : "—"}</p>
           <p>${state.lang === "ar" ? "الإجابة الصحيحة" : "Correct answer"}: ${correct ? biHtml(correct.text) : "—"}</p>
           ${traps}
+          ${figureHtml(q.explainImage, "explain-figure")}
           <div class="solution-panel"><strong>${t("solution")}.</strong> ${biHtml(q.workedSolution).replace(/\n/g, "<br>")}</div>
         </article>`;
       })
@@ -1302,6 +1366,24 @@
       }
       return;
     }
+    const trackBtn = e.target.closest("[data-track]");
+    if (trackBtn) {
+      const track = trackBtn.getAttribute("data-track");
+      const subject = trackBtn.getAttribute("data-subject-track");
+      const g = currentGrade();
+      const group = ((g && g.banks) || []).filter((b) => b.subject === subject && (b.track || b.id) === track);
+      const remembered = localStorage.getItem(`mutqin-term-${state.selectedGrade}-${subject}-${track}`);
+      const entry = group.find((b) => b.id === remembered) || group[0];
+      if (entry) {
+        localStorage.setItem(`mutqin-track-${state.selectedGrade}-${subject}`, track);
+        if (entry.id !== state.selectedBankId) {
+          loadBankEntry(entry).catch((err) => console.error(err));
+        } else {
+          render();
+        }
+      }
+      return;
+    }
     const bankBtn = e.target.closest("[data-bank]");
     if (bankBtn) {
       const id = bankBtn.getAttribute("data-bank");
@@ -1310,6 +1392,7 @@
       if (entry) {
         if (entry.track || entry.trackLabel) {
           localStorage.setItem(`mutqin-track-${state.selectedGrade}-${entry.subject}`, entry.track || entry.id);
+          localStorage.setItem(`mutqin-term-${state.selectedGrade}-${entry.subject}-${entry.track || entry.id}`, entry.id);
         }
         if (entry.id !== state.selectedBankId) {
           loadBankEntry(entry).catch((err) => console.error(err));

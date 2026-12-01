@@ -72,15 +72,39 @@
           "subject": "english",
           "track": "powerup",
           "trackLabel": {
-            "ar": "Power Up 3 — الفصل الأول",
-            "en": "Power Up 3 — Term 1"
+            "ar": "Power Up 3",
+            "en": "Power Up 3"
           },
           "label": {
             "ar": "الإنجليزية — Power Up 3 (الفصل الأول)",
             "en": "English — Power Up 3 (Term 1)"
           },
           "questionCount": 100,
-          "term": 1
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          }
+        },
+        {
+          "id": "powerup3-t2",
+          "file": "data/powerup3-t2.json",
+          "subject": "english",
+          "track": "powerup",
+          "trackLabel": {
+            "ar": "Power Up 3",
+            "en": "Power Up 3"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          },
+          "label": {
+            "ar": "الإنجليزية — Power Up 3 (الفصل الثاني)",
+            "en": "English — Power Up 3 (Term 2)"
+          },
+          "questionCount": 100
         }
       ]
     },
