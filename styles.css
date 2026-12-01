@@ -313,6 +313,9 @@ h1, h2, h3, .hero h1, .screen-title, .brand-name {
   margin: 0 0 10px;
   font-weight: 800;
 }
+
+.ltr-run { unicode-bidi: isolate; direction: ltr; }
+.screen-title .ltr-run { white-space: nowrap; }
 .lede { color: var(--muted); margin: 0 0 18px; }
 .section-kicker {
   display: flex;
@@ -885,8 +888,15 @@ html[dir="rtl"] .xp-toast.is-in { transform: translate(50%, 0); }
   margin: 0 0 12px;
 }
 
+@media (max-width: 430px) {
+  .topbar { gap: 6px; padding-inline: 10px; }
+  .topbar .brand-name { display: none; }
+  .topbar .timer { padding: 4px 8px; font-size: 0.82rem; }
+  .progress-ring { width: 42px; height: 42px; }
+}
 @media (max-width: 719px) {
-  .pick-row.grades .pick { flex: 1 1 calc(50% - 8px); }
+  .pick-row.grades .pick,
+  .pick-row.tracks .pick { flex: 1 1 calc(50% - 8px); }
 }
 @media (min-width: 720px) {
   .hero h1, .results-hero h2 { font-size: 2.1rem; }

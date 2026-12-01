@@ -59,7 +59,28 @@
             "ar": "الإنجليزية — We Can! 3",
             "en": "English — We Can! 3"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "track": "wecan",
+          "trackLabel": {
+            "ar": "We Can! 3",
+            "en": "We Can! 3"
+          }
+        },
+        {
+          "id": "powerup3-t1",
+          "file": "data/powerup3-t1.json",
+          "subject": "english",
+          "track": "powerup",
+          "trackLabel": {
+            "ar": "Power Up 3 — الفصل الأول",
+            "en": "Power Up 3 — Term 1"
+          },
+          "label": {
+            "ar": "الإنجليزية — Power Up 3 (الفصل الأول)",
+            "en": "English — Power Up 3 (Term 1)"
+          },
+          "questionCount": 100,
+          "term": 1
         }
       ]
     },
@@ -120,7 +141,12 @@
             "ar": "الإنجليزية — Top Goal 1",
             "en": "English — Top Goal 1"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "track": "topgoal",
+          "trackLabel": {
+            "ar": "Top Goal 1",
+            "en": "Top Goal 1"
+          }
         }
       ]
     },
@@ -181,7 +207,12 @@
             "ar": "الإنجليزية — Top Goal 2",
             "en": "English — Top Goal 2"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "track": "topgoal",
+          "trackLabel": {
+            "ar": "Top Goal 2",
+            "en": "Top Goal 2"
+          }
         }
       ]
     },
@@ -242,7 +273,12 @@
             "ar": "الإنجليزية — Top Goal 3",
             "en": "English — Top Goal 3"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "track": "topgoal",
+          "trackLabel": {
+            "ar": "Top Goal 3",
+            "en": "Top Goal 3"
+          }
         }
       ]
     },
@@ -303,7 +339,12 @@
             "ar": "الإنجليزية — Super Goal 3",
             "en": "English — Super Goal 3"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "track": "supergoal",
+          "trackLabel": {
+            "ar": "Super Goal 3",
+            "en": "Super Goal 3"
+          }
         }
       ]
     }

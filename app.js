@@ -17,6 +17,7 @@
       yearChip: "١٤٤٨–١٤٤٩",
       chooseGrade: "اختر الصف",
       chooseSubject: "اختر المادة",
+      chooseTrack: "اختر المنهج",
       comingSoon: "قريبًا",
       freeBadge: "مجاني",
       start: "ابدأ التدريب",
@@ -89,6 +90,7 @@
       yearChip: "1448–1449",
       chooseGrade: "Choose a grade",
       chooseSubject: "Choose a subject",
+      chooseTrack: "Choose a curriculum",
       comingSoon: "Coming soon",
       freeBadge: "Free",
       start: "Start practice",
@@ -187,9 +189,49 @@
     return typeof val === "function" ? val(...args) : val;
   }
 
+  function isolateLtrRuns(text) {
+    // Keep English words and phrases in logical LTR order inside Arabic UI.
+    return String(text).replace(
+      /[A-Za-z0-9](?:[A-Za-z0-9'’.,\/:\_+\-?!]|[ \u00A0]+(?=[A-Za-z0-9]))*/g,
+      (run) => "\u2066" + run + "\u2069"
+    );
+  }
+
   function bi(obj) {
     if (!obj || typeof obj !== "object") return obj || "";
-    return obj[state.lang] || obj.ar || obj.en || "";
+    const raw = obj[state.lang] || obj.ar || obj.en || "";
+    if (state.lang === "ar" && typeof raw === "string") return isolateLtrRuns(raw);
+    return raw;
+  }
+
+  function escapeHtml(s) {
+    return String(s || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function wrapLtrHtml(text) {
+    const re = /[A-Za-z0-9](?:[A-Za-z0-9'’.,\/:_+\-?!]|[ \u00A0]+(?=[A-Za-z0-9]))*/g;
+    const s = String(text || "");
+    let out = "";
+    let last = 0;
+    for (const m of s.matchAll(re)) {
+      out += escapeHtml(s.slice(last, m.index));
+      out += `<span dir="ltr" class="ltr-run">${escapeHtml(m[0])}</span>`;
+      last = m.index + m[0].length;
+    }
+    out += escapeHtml(s.slice(last));
+    return out;
+  }
+
+  function biHtml(obj) {
+    if (!obj || typeof obj !== "object") return escapeHtml(obj || "");
+    const raw = obj[state.lang] || obj.ar || obj.en || "";
+    if (typeof raw !== "string") return "";
+    if (state.lang === "ar") return wrapLtrHtml(raw);
+    return escapeHtml(raw);
   }
 
   function setLang(lang) {
@@ -655,32 +697,79 @@
       .map((g) => {
         const on = g.id === state.selectedGrade;
         const disabled = g.available === false;
-        return `<button type="button" class="pick" data-grade="${g.id}" aria-pressed="${on}" ${disabled ? "disabled" : ""}>${bi(g.label)}${disabled ? ` <small>${t("comingSoon")}</small>` : ""}</button>`;
+        return `<button type="button" class="pick" data-grade="${g.id}" aria-pressed="${on}" ${disabled ? "disabled" : ""}>${biHtml(g.label)}${disabled ? ` <small>${t("comingSoon")}</small>` : ""}</button>`;
       })
       .join("");
     const banks = (grade && grade.banks) || [];
-    const bankBtns = banks
-      .map((b) => {
-        const on = b.id === state.selectedBankId;
-        const free = b.free ? `<span class="free-badge">${t("freeBadge")}</span>` : "";
-        const count = b.questionCount || 0;
-        const featured = b.free || b.subject === "diagnostic" ? " is-featured" : "";
-        return `<button type="button" class="subject-card${featured}" data-bank="${b.id}" aria-pressed="${on}">
-          ${subjectIcon(b.subject)}
-          <span class="subject-copy"><strong>${bi(b.label)}</strong>${free}<span class="subject-meta">${t("questionsLabel", count)}</span></span>
+    const groups = groupBanks(banks);
+    const current = currentBankEntry() || {};
+    const bankBtns = groups
+      .map((group) => {
+        const multi = group.banks.length > 1;
+        const on = group.banks.some((b) => b.id === state.selectedBankId);
+        const lead = on ? group.banks.find((b) => b.id === state.selectedBankId) : group.banks[0];
+        const free = lead.free ? `<span class="free-badge">${t("freeBadge")}</span>` : "";
+        const count = lead.questionCount || 0;
+        const featured = lead.free || lead.subject === "diagnostic" ? " is-featured" : "";
+        const label = multi ? subjectGroupLabel(lead.subject) : biHtml(lead.label);
+        const bankAttr = multi ? `data-subject="${lead.subject}"` : `data-bank="${lead.id}"`;
+        return `<button type="button" class="subject-card${featured}" ${bankAttr} aria-pressed="${on}">
+          ${subjectIcon(lead.subject)}
+          <span class="subject-copy"><strong>${label}</strong>${free}<span class="subject-meta">${t("questionsLabel", count)}</span></span>
           <span class="pick-count">${count}</span>
         </button>`;
       })
       .join("");
-    const note = grade && grade.available === false && grade.note ? `<p class="picker-note">${bi(grade.note)}</p>` : "";
+    const trackGroup = groups.find((g) => g.banks.some((b) => b.id === state.selectedBankId) && g.banks.length > 1);
+    const trackRow = trackGroup
+      ? `<p class="picker-label">${t("chooseTrack")}</p>
+        <div class="pick-row tracks">${trackGroup.banks
+          .map((b) => {
+            const on = b.id === state.selectedBankId;
+            const label = biHtml(b.trackLabel || b.label);
+            return `<button type="button" class="pick" data-bank="${b.id}" aria-pressed="${on}">${label}</button>`;
+          })
+          .join("")}</div>`
+      : "";
+    const note = grade && grade.available === false && grade.note ? `<p class="picker-note">${biHtml(grade.note)}</p>` : "";
     return `
       <div class="picker">
         <p class="picker-label">${t("chooseGrade")}</p>
         <div class="pick-row grades">${gradeBtns}</div>
         <p class="picker-label">${t("chooseSubject")}</p>
         <div class="pick-row subjects">${bankBtns || note}</div>
+        ${trackRow}
         ${note && banks.length ? note : ""}
       </div>`;
+  }
+
+  function groupBanks(banks) {
+    const groups = [];
+    const bySubject = new Map();
+    for (const b of banks) {
+      if (!b.track && !b.trackLabel) {
+        groups.push({ subject: b.subject, banks: [b] });
+        continue;
+      }
+      if (!bySubject.has(b.subject)) {
+        const g = { subject: b.subject, banks: [] };
+        bySubject.set(b.subject, g);
+        groups.push(g);
+      }
+      bySubject.get(b.subject).banks.push(b);
+    }
+    return groups;
+  }
+
+  function subjectGroupLabel(subject) {
+    const labels = {
+      english: { ar: "الإنجليزية", en: "English" },
+      math: { ar: "الرياضيات", en: "Mathematics" },
+      science: { ar: "العلوم", en: "Science" },
+      arabic: { ar: "لغتي", en: "Arabic" },
+      diagnostic: { ar: "تشخيص مختلط (مجاني)", en: "Mixed diagnostic (free)" },
+    };
+    return biHtml(labels[subject] || { ar: subject, en: subject });
   }
 
   function renderHome() {
@@ -703,8 +792,8 @@
         </header>
         <main class="main is-home">
           <p class="eyebrow">${t("brand")}</p>
-          <h1 class="screen-title">${bi(m.title)}</h1>
-          <p class="lede">${bi(m.description || m.subtitle)}</p>
+          <h1 class="screen-title">${biHtml(m.title)}</h1>
+          <p class="lede">${biHtml(m.description || m.subtitle)}</p>
           ${renderPicker()}
           <div class="mode-grid">
             <button class="mode" type="button" data-mode="practice" aria-pressed="${state.mode === "practice"}">
@@ -716,8 +805,8 @@
           </div>
           <button class="primary-btn" type="button" data-act="start">${t("start")}</button>
           <div class="meta-row">
-            <span class="chip">${bi(m.gradeLabel)}</span>
-            <span class="chip">${bi(m.subjectLabel)}</span>
+            <span class="chip">${biHtml(m.gradeLabel)}</span>
+            <span class="chip">${biHtml(m.subjectLabel)}</span>
             <span class="chip year-chip" dir="ltr">${t("yearChip")}</span>
             <span class="chip">${t("questionsLabel", questions().length)}</span>
           </div>
@@ -752,11 +841,11 @@
         }
         const trap =
           locked && practice && selected && !opt.isCorrect && opt.trapExplanation
-            ? `<div class="trap"><strong>${t("trapWhy")}</strong><div class="mix-text" dir="auto">${bi(opt.trapExplanation)}</div></div>`
+            ? `<div class="trap"><strong>${t("trapWhy")}</strong><div class="mix-text" dir="auto">${biHtml(opt.trapExplanation)}</div></div>`
             : "";
         return `<button class="${cls}" type="button" data-option="${opt.id}" ${locked && practice ? "disabled" : ""}>
           <span class="letter">${optionLetter(idx)}</span>
-          <span><span class="opt-text" dir="auto">${bi(opt.text)}</span>${trap}</span>
+          <span><span class="opt-text" dir="auto">${biHtml(opt.text)}</span>${trap}</span>
         </button>`;
       })
       .join("");
@@ -775,11 +864,11 @@
 
     const openedHints = hints.filter((h) => state.hintLevel >= h.level);
     const hintPanels = openedHints
-      .map((h) => `<div class="hint-panel"><strong>${t("hint", h.level)}</strong><div class="mix-text" dir="auto">${bi(h.text)}</div></div>`)
+      .map((h) => `<div class="hint-panel"><strong>${t("hint", h.level)}</strong><div class="mix-text" dir="auto">${biHtml(h.text)}</div></div>`)
       .join("");
     const solutionPanel =
       practice && (state.showSolution || (state.graded && state.showSolution))
-        ? `<div class="solution-panel"><strong>${t("solution")}</strong><div class="mix-text" dir="auto">${bi(q.workedSolution).replace(/\n/g, "<br>")}</div></div>`
+        ? `<div class="solution-panel"><strong>${t("solution")}</strong><div class="mix-text" dir="auto">${biHtml(q.workedSolution).replace(/\n/g, "<br>")}</div></div>`
         : "";
 
     let feedback = "";
@@ -803,7 +892,7 @@
             <div class="progress-top"><span>${t("questionOf", i, n)}</span></div>
           </div>
           <article class="card q-card">
-            ${outcome ? `<div class="outcome-tag">${bi(outcome.label)}</div>` : ""}
+            ${outcome ? `<div class="outcome-tag">${biHtml(outcome.label)}</div>` : ""}
             <div class="q-tools">
               <button class="icon-btn" type="button" data-act="speak" title="${t("listen")}" aria-label="${t("listen")}">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -812,7 +901,7 @@
                 </svg>
               </button>
             </div>
-            <p class="stem">${bi(q.stem)}</p>
+            <p class="stem">${biHtml(q.stem)}</p>
             <div class="options">${optionsHtml}</div>
             ${practice ? `<div class="hints"><div class="hint-row">${hintBtns}</div>${hintPanels}${solutionPanel}</div>` : ""}
             ${feedback}
@@ -1073,7 +1162,7 @@
         const mastered = g.correct === g.total;
         const barPct = g.total ? Math.round((g.correct / g.total) * 100) : 0;
         return `<div class="gap ${mastered ? "mastered" : "practice"}">
-          <div><strong>${bi(g.outcome.label)}</strong><div class="sub">${g.outcome.chapter ? bi(g.outcome.chapter) : ""}</div></div>
+          <div><strong>${biHtml(g.outcome.label)}</strong><div class="sub">${g.outcome.chapter ? biHtml(g.outcome.chapter) : ""}</div></div>
           <div>${g.correct}/${g.total}<div class="sub">${mastered ? t("mastered") : t("needsPractice")}</div></div>
           <div class="gap-bar" style="--p:${barPct}%"><i></i></div>
         </div>`;
@@ -1088,15 +1177,15 @@
         const status = rec.optionId == null ? t("unanswered") : rec.correct ? t("correct") : t("incorrect");
         const traps =
           chosen && !chosen.isCorrect && chosen.trapExplanation
-            ? `<p class="trap"><strong>${t("trapWhy")}:</strong> ${bi(chosen.trapExplanation)}</p>`
+            ? `<p class="trap"><strong>${t("trapWhy")}:</strong> ${biHtml(chosen.trapExplanation)}</p>`
             : "";
         return `<article class="review-item">
           <div class="muted">${t("questionOf", idx + 1, questions().length)} — ${status}</div>
-          <p class="stem">${bi(q.stem)}</p>
-          <p>${state.lang === "ar" ? "إجابتك" : "Your answer"}: ${chosen ? bi(chosen.text) : "—"}</p>
-          <p>${state.lang === "ar" ? "الإجابة الصحيحة" : "Correct answer"}: ${correct ? bi(correct.text) : "—"}</p>
+          <p class="stem">${biHtml(q.stem)}</p>
+          <p>${state.lang === "ar" ? "إجابتك" : "Your answer"}: ${chosen ? biHtml(chosen.text) : "—"}</p>
+          <p>${state.lang === "ar" ? "الإجابة الصحيحة" : "Correct answer"}: ${correct ? biHtml(correct.text) : "—"}</p>
           ${traps}
-          <div class="solution-panel"><strong>${t("solution")}.</strong> ${bi(q.workedSolution).replace(/\n/g, "<br>")}</div>
+          <div class="solution-panel"><strong>${t("solution")}.</strong> ${biHtml(q.workedSolution).replace(/\n/g, "<br>")}</div>
         </article>`;
       })
       .join("");
@@ -1200,13 +1289,31 @@
       }
       return;
     }
+    const subjectBtn = e.target.closest("[data-subject]");
+    if (subjectBtn) {
+      const subject = subjectBtn.getAttribute("data-subject");
+      const g = currentGrade();
+      const group = ((g && g.banks) || []).filter((b) => b.subject === subject);
+      const already = group.find((b) => b.id === state.selectedBankId);
+      const remembered = localStorage.getItem(`mutqin-track-${state.selectedGrade}-${subject}`);
+      const entry = already || group.find((b) => b.track === remembered || b.id === remembered) || group[0];
+      if (entry && entry.id !== state.selectedBankId) {
+        loadBankEntry(entry).catch((err) => console.error(err));
+      }
+      return;
+    }
     const bankBtn = e.target.closest("[data-bank]");
     if (bankBtn) {
       const id = bankBtn.getAttribute("data-bank");
       const g = currentGrade();
       const entry = ((g && g.banks) || []).find((b) => b.id === id);
-      if (entry && entry.id !== state.selectedBankId) {
-        loadBankEntry(entry).catch((err) => console.error(err));
+      if (entry) {
+        if (entry.track || entry.trackLabel) {
+          localStorage.setItem(`mutqin-track-${state.selectedGrade}-${entry.subject}`, entry.track || entry.id);
+        }
+        if (entry.id !== state.selectedBankId) {
+          loadBankEntry(entry).catch((err) => console.error(err));
+        }
       }
       return;
     }
