@@ -29,7 +29,37 @@
             "ar": "الرياضيات",
             "en": "Mathematics"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          }
+        },
+        {
+          "id": "g3-math-t2",
+          "file": "data/g3-math-t2.json",
+          "subject": "math",
+          "label": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          },
+          "questionCount": 100,
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          }
         },
         {
           "id": "g3-science-t1",
@@ -39,7 +69,37 @@
             "ar": "العلوم",
             "en": "Science"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "العلوم",
+            "en": "Science"
+          }
+        },
+        {
+          "id": "g3-science-t2",
+          "file": "data/g3-science-t2.json",
+          "subject": "science",
+          "label": {
+            "ar": "العلوم",
+            "en": "Science"
+          },
+          "questionCount": 100,
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "العلوم",
+            "en": "Science"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          }
         },
         {
           "id": "g3-arabic-t1",
@@ -49,7 +109,37 @@
             "ar": "لغتي",
             "en": "Arabic"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "لغتي",
+            "en": "Arabic"
+          }
+        },
+        {
+          "id": "g3-arabic-t2",
+          "file": "data/g3-arabic-t2.json",
+          "subject": "arabic",
+          "label": {
+            "ar": "لغتي",
+            "en": "Arabic"
+          },
+          "questionCount": 100,
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "لغتي",
+            "en": "Arabic"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          }
         },
         {
           "id": "g3-english-t1",
@@ -64,6 +154,31 @@
           "trackLabel": {
             "ar": "We Can! 3",
             "en": "We Can! 3"
+          },
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          }
+        },
+        {
+          "id": "g3-english-t2",
+          "file": "data/g3-english-t2.json",
+          "subject": "english",
+          "label": {
+            "ar": "الإنجليزية — We Can! 3",
+            "en": "English — We Can! 3"
+          },
+          "questionCount": 100,
+          "track": "wecan",
+          "trackLabel": {
+            "ar": "We Can! 3",
+            "en": "We Can! 3"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
           }
         },
         {
@@ -135,7 +250,37 @@
             "ar": "الرياضيات",
             "en": "Mathematics"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          }
+        },
+        {
+          "id": "g4-math-t2",
+          "file": "data/g4-math-t2.json",
+          "subject": "math",
+          "label": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          },
+          "questionCount": 100,
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          }
         },
         {
           "id": "g4-science-t1",
@@ -145,7 +290,37 @@
             "ar": "العلوم",
             "en": "Science"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "العلوم",
+            "en": "Science"
+          }
+        },
+        {
+          "id": "g4-science-t2",
+          "file": "data/g4-science-t2.json",
+          "subject": "science",
+          "label": {
+            "ar": "العلوم",
+            "en": "Science"
+          },
+          "questionCount": 100,
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "العلوم",
+            "en": "Science"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          }
         },
         {
           "id": "g4-arabic-t1",
@@ -155,7 +330,37 @@
             "ar": "لغتي الجميلة",
             "en": "Arabic"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "لغتي الجميلة",
+            "en": "Arabic"
+          }
+        },
+        {
+          "id": "g4-arabic-t2",
+          "file": "data/g4-arabic-t2.json",
+          "subject": "arabic",
+          "label": {
+            "ar": "لغتي الجميلة",
+            "en": "Arabic"
+          },
+          "questionCount": 100,
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "لغتي الجميلة",
+            "en": "Arabic"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          }
         },
         {
           "id": "g4-english-t1",
@@ -170,6 +375,31 @@
           "trackLabel": {
             "ar": "Top Goal 1",
             "en": "Top Goal 1"
+          },
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          }
+        },
+        {
+          "id": "g4-english-t2",
+          "file": "data/g4-english-t2.json",
+          "subject": "english",
+          "label": {
+            "ar": "الإنجليزية — Top Goal 1",
+            "en": "English — Top Goal 1"
+          },
+          "questionCount": 100,
+          "track": "topgoal",
+          "trackLabel": {
+            "ar": "Top Goal 1",
+            "en": "Top Goal 1"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
           }
         }
       ]
@@ -201,7 +431,37 @@
             "ar": "الرياضيات",
             "en": "Mathematics"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          }
+        },
+        {
+          "id": "g5-math-t2",
+          "file": "data/g5-math-t2.json",
+          "subject": "math",
+          "label": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          },
+          "questionCount": 100,
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          }
         },
         {
           "id": "g5-science-t1",
@@ -211,7 +471,37 @@
             "ar": "العلوم",
             "en": "Science"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "العلوم",
+            "en": "Science"
+          }
+        },
+        {
+          "id": "g5-science-t2",
+          "file": "data/g5-science-t2.json",
+          "subject": "science",
+          "label": {
+            "ar": "العلوم",
+            "en": "Science"
+          },
+          "questionCount": 100,
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "العلوم",
+            "en": "Science"
+          }
         },
         {
           "id": "g5-arabic-t1",
@@ -221,7 +511,37 @@
             "ar": "لغتي الجميلة",
             "en": "Arabic"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "لغتي الجميلة",
+            "en": "Arabic"
+          }
+        },
+        {
+          "id": "g5-arabic-t2",
+          "file": "data/g5-arabic-t2.json",
+          "subject": "arabic",
+          "label": {
+            "ar": "لغتي الجميلة",
+            "en": "Arabic"
+          },
+          "questionCount": 100,
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "لغتي الجميلة",
+            "en": "Arabic"
+          }
         },
         {
           "id": "g5-english-t1",
@@ -232,6 +552,31 @@
             "en": "English — Top Goal 2"
           },
           "questionCount": 100,
+          "track": "topgoal",
+          "trackLabel": {
+            "ar": "Top Goal 2",
+            "en": "Top Goal 2"
+          },
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          }
+        },
+        {
+          "id": "g5-english-t2",
+          "file": "data/g5-english-t2.json",
+          "subject": "english",
+          "label": {
+            "ar": "الإنجليزية — Top Goal 2",
+            "en": "English — Top Goal 2"
+          },
+          "questionCount": 100,
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          },
           "track": "topgoal",
           "trackLabel": {
             "ar": "Top Goal 2",
@@ -267,7 +612,37 @@
             "ar": "الرياضيات",
             "en": "Mathematics"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          }
+        },
+        {
+          "id": "g6-math-t2",
+          "file": "data/g6-math-t2.json",
+          "subject": "math",
+          "label": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          },
+          "questionCount": 100,
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          }
         },
         {
           "id": "g6-science-t1",
@@ -277,7 +652,37 @@
             "ar": "العلوم",
             "en": "Science"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "العلوم",
+            "en": "Science"
+          }
+        },
+        {
+          "id": "g6-science-t2",
+          "file": "data/g6-science-t2.json",
+          "subject": "science",
+          "label": {
+            "ar": "العلوم",
+            "en": "Science"
+          },
+          "questionCount": 100,
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "العلوم",
+            "en": "Science"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          }
         },
         {
           "id": "g6-arabic-t1",
@@ -287,7 +692,37 @@
             "ar": "لغتي",
             "en": "Arabic"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "لغتي",
+            "en": "Arabic"
+          }
+        },
+        {
+          "id": "g6-arabic-t2",
+          "file": "data/g6-arabic-t2.json",
+          "subject": "arabic",
+          "label": {
+            "ar": "لغتي",
+            "en": "Arabic"
+          },
+          "questionCount": 100,
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "لغتي",
+            "en": "Arabic"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          }
         },
         {
           "id": "g6-english-t1",
@@ -302,6 +737,31 @@
           "trackLabel": {
             "ar": "Top Goal 3",
             "en": "Top Goal 3"
+          },
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          }
+        },
+        {
+          "id": "g6-english-t2",
+          "file": "data/g6-english-t2.json",
+          "subject": "english",
+          "label": {
+            "ar": "الإنجليزية — Top Goal 3",
+            "en": "English — Top Goal 3"
+          },
+          "questionCount": 100,
+          "track": "topgoal",
+          "trackLabel": {
+            "ar": "Top Goal 3",
+            "en": "Top Goal 3"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
           }
         }
       ]
@@ -333,7 +793,37 @@
             "ar": "الرياضيات",
             "en": "Mathematics"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          }
+        },
+        {
+          "id": "g9-math-t2",
+          "file": "data/g9-math-t2.json",
+          "subject": "math",
+          "label": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          },
+          "questionCount": 100,
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          }
         },
         {
           "id": "g9-science-t1",
@@ -343,7 +833,37 @@
             "ar": "العلوم",
             "en": "Science"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "العلوم",
+            "en": "Science"
+          }
+        },
+        {
+          "id": "g9-science-t2",
+          "file": "data/g9-science-t2.json",
+          "subject": "science",
+          "label": {
+            "ar": "العلوم",
+            "en": "Science"
+          },
+          "questionCount": 100,
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "العلوم",
+            "en": "Science"
+          }
         },
         {
           "id": "g9-arabic-t1",
@@ -353,7 +873,37 @@
             "ar": "لغتي الخالدة",
             "en": "Arabic"
           },
-          "questionCount": 100
+          "questionCount": 100,
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "لغتي الخالدة",
+            "en": "Arabic"
+          }
+        },
+        {
+          "id": "g9-arabic-t2",
+          "file": "data/g9-arabic-t2.json",
+          "subject": "arabic",
+          "label": {
+            "ar": "لغتي الخالدة",
+            "en": "Arabic"
+          },
+          "questionCount": 100,
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
+          },
+          "track": "curriculum",
+          "trackLabel": {
+            "ar": "لغتي الخالدة",
+            "en": "Arabic"
+          }
         },
         {
           "id": "g9-english-t1",
@@ -368,6 +918,31 @@
           "trackLabel": {
             "ar": "Super Goal 3",
             "en": "Super Goal 3"
+          },
+          "term": 1,
+          "termLabel": {
+            "ar": "الفصل الأول",
+            "en": "Term 1"
+          }
+        },
+        {
+          "id": "g9-english-t2",
+          "file": "data/g9-english-t2.json",
+          "subject": "english",
+          "label": {
+            "ar": "الإنجليزية — Super Goal 3",
+            "en": "English — Super Goal 3"
+          },
+          "questionCount": 100,
+          "track": "supergoal",
+          "trackLabel": {
+            "ar": "Super Goal 3",
+            "en": "Super Goal 3"
+          },
+          "term": 2,
+          "termLabel": {
+            "ar": "الفصل الثاني",
+            "en": "Term 2"
           }
         }
       ]
