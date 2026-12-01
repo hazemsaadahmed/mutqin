@@ -3,6 +3,189 @@
   "defaultBankId": "g6-diagnostic",
   "grades": [
     {
+      "id": 3,
+      "label": {
+        "ar": "الصف الثالث الابتدائي",
+        "en": "Grade 3"
+      },
+      "available": true,
+      "banks": [
+        {
+          "id": "g3-diagnostic",
+          "file": "data/g3-diagnostic.json",
+          "subject": "diagnostic",
+          "label": {
+            "ar": "تشخيص مختلط (مجاني)",
+            "en": "Mixed diagnostic (free)"
+          },
+          "questionCount": 10,
+          "free": true
+        },
+        {
+          "id": "g3-math-t1",
+          "file": "data/g3-math-t1.json",
+          "subject": "math",
+          "label": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          },
+          "questionCount": 100
+        },
+        {
+          "id": "g3-science-t1",
+          "file": "data/g3-science-t1.json",
+          "subject": "science",
+          "label": {
+            "ar": "العلوم",
+            "en": "Science"
+          },
+          "questionCount": 100
+        },
+        {
+          "id": "g3-arabic-t1",
+          "file": "data/g3-arabic-t1.json",
+          "subject": "arabic",
+          "label": {
+            "ar": "لغتي",
+            "en": "Arabic"
+          },
+          "questionCount": 100
+        },
+        {
+          "id": "g3-english-t1",
+          "file": "data/g3-english-t1.json",
+          "subject": "english",
+          "label": {
+            "ar": "الإنجليزية — We Can! 3",
+            "en": "English — We Can! 3"
+          },
+          "questionCount": 100
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "label": {
+        "ar": "الصف الرابع الابتدائي",
+        "en": "Grade 4"
+      },
+      "available": true,
+      "banks": [
+        {
+          "id": "g4-diagnostic",
+          "file": "data/g4-diagnostic.json",
+          "subject": "diagnostic",
+          "label": {
+            "ar": "تشخيص مختلط (مجاني)",
+            "en": "Mixed diagnostic (free)"
+          },
+          "questionCount": 10,
+          "free": true
+        },
+        {
+          "id": "g4-math-t1",
+          "file": "data/g4-math-t1.json",
+          "subject": "math",
+          "label": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          },
+          "questionCount": 100
+        },
+        {
+          "id": "g4-science-t1",
+          "file": "data/g4-science-t1.json",
+          "subject": "science",
+          "label": {
+            "ar": "العلوم",
+            "en": "Science"
+          },
+          "questionCount": 100
+        },
+        {
+          "id": "g4-arabic-t1",
+          "file": "data/g4-arabic-t1.json",
+          "subject": "arabic",
+          "label": {
+            "ar": "لغتي الجميلة",
+            "en": "Arabic"
+          },
+          "questionCount": 100
+        },
+        {
+          "id": "g4-english-t1",
+          "file": "data/g4-english-t1.json",
+          "subject": "english",
+          "label": {
+            "ar": "الإنجليزية — Top Goal 1",
+            "en": "English — Top Goal 1"
+          },
+          "questionCount": 100
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "label": {
+        "ar": "الصف الخامس الابتدائي",
+        "en": "Grade 5"
+      },
+      "available": true,
+      "banks": [
+        {
+          "id": "g5-diagnostic",
+          "file": "data/g5-diagnostic.json",
+          "subject": "diagnostic",
+          "label": {
+            "ar": "تشخيص مختلط (مجاني)",
+            "en": "Mixed diagnostic (free)"
+          },
+          "questionCount": 10,
+          "free": true
+        },
+        {
+          "id": "g5-math-t1",
+          "file": "data/g5-math-t1.json",
+          "subject": "math",
+          "label": {
+            "ar": "الرياضيات",
+            "en": "Mathematics"
+          },
+          "questionCount": 100
+        },
+        {
+          "id": "g5-science-t1",
+          "file": "data/g5-science-t1.json",
+          "subject": "science",
+          "label": {
+            "ar": "العلوم",
+            "en": "Science"
+          },
+          "questionCount": 100
+        },
+        {
+          "id": "g5-arabic-t1",
+          "file": "data/g5-arabic-t1.json",
+          "subject": "arabic",
+          "label": {
+            "ar": "لغتي الجميلة",
+            "en": "Arabic"
+          },
+          "questionCount": 100
+        },
+        {
+          "id": "g5-english-t1",
+          "file": "data/g5-english-t1.json",
+          "subject": "english",
+          "label": {
+            "ar": "الإنجليزية — Top Goal 2",
+            "en": "English — Top Goal 2"
+          },
+          "questionCount": 100
+        }
+      ]
+    },
+    {
       "id": 6,
       "label": {
         "ar": "الصف السادس الابتدائي",

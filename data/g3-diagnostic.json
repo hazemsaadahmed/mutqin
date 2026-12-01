@@ -1,0 +1,1024 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g3-diagnostic",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "تشخيص مجاني قصير — الصف الثالث الابتدائي (مواد مختلطة)",
+      "en": "Free short diagnostic — Grade 3 (mixed subjects)"
+    },
+    "subtitle": {
+      "ar": "عشرة أسئلة أصلية من الرياضيات والعلوم ولغتي والإنجليزية",
+      "en": "Ten original questions from mathematics, science, Arabic, and English"
+    },
+    "grade": 3,
+    "gradeLabel": {
+      "ar": "الصف الثالث الابتدائي",
+      "en": "Grade 3"
+    },
+    "stage": "elementary",
+    "subject": "diagnostic",
+    "subjectLabel": {
+      "ar": "تشخيص مختلط",
+      "en": "Mixed diagnostic"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "اختبار قصير مجاني لمعرفة نقطة البداية قبل اختبارات نهاية الفصل: ثلاثة أسئلة رياضيات، وثلاثة علوم، واثنان في لغتي، واثنان في الإنجليزية.",
+      "en": "A short free check of your starting point before end-of-term exams: three mathematics items, three science, two Arabic, and two English."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 720,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G3M-T1-PLACE",
+      "label": {
+        "ar": "يحدد القيمة المنزلية لأرقام في أعداد حتى عشرات الألوف",
+        "en": "Identifies the place value of digits up to ten thousands"
+      },
+      "chapter": {
+        "ar": "القيمة المنزلية",
+        "en": "Place value"
+      }
+    },
+    {
+      "id": "G3M-T1-ADD",
+      "label": {
+        "ar": "يجمع أعدادًا مكونة من رقمين أو ثلاثة أرقام",
+        "en": "Adds 2-digit or 3-digit numbers"
+      },
+      "chapter": {
+        "ar": "الجمع",
+        "en": "Addition"
+      }
+    },
+    {
+      "id": "G3M-T1-MUL-A",
+      "label": {
+        "ar": "يحسب حقائق الضرب في 2 و4 و5 و10",
+        "en": "Recalls multiplication facts for 2, 4, 5, and 10"
+      },
+      "chapter": {
+        "ar": "الضرب (١)",
+        "en": "Multiplication (1)"
+      }
+    },
+    {
+      "id": "G3S-T1-HYPOTHESIS",
+      "label": {
+        "ar": "يكوّن فرضية بسيطة يمكن اختبارها",
+        "en": "Forms a simple testable hypothesis"
+      },
+      "chapter": {
+        "ar": "الطريقة العلمية والمهارات",
+        "en": "Scientific method and skills"
+      }
+    },
+    {
+      "id": "G3S-T1-FOOD-WEB",
+      "label": {
+        "ar": "يقرأ سلسلة أو شبكة غذائية بسيطة",
+        "en": "Reads a simple food chain or food web"
+      },
+      "chapter": {
+        "ar": "النظام البيئي",
+        "en": "Ecosystems"
+      }
+    },
+    {
+      "id": "G3S-T1-EARTH-CHANGE",
+      "label": {
+        "ar": "يميّز عوامل تغيّر سطح الأرض مثل التعرية وحركة القشرة والبراكين",
+        "en": "Identifies agents that change Earth's surface, such as erosion, crust movement, and volcanoes"
+      },
+      "chapter": {
+        "ar": "الأرض والتربة",
+        "en": "Earth and soil"
+      }
+    },
+    {
+      "id": "G3A-T1-SUN-MOON",
+      "label": {
+        "ar": "يميّز اللام الشمسية واللام القمرية نطقًا وكتابة",
+        "en": "Distinguishes sun and moon letters in speech and writing"
+      },
+      "chapter": {
+        "ar": "الإملاء والنحو والخط",
+        "en": "Spelling, grammar, and handwriting"
+      }
+    },
+    {
+      "id": "G3A-T1-SENTENCE",
+      "label": {
+        "ar": "يميّز الجملة الاسمية من الجملة الفعلية",
+        "en": "Distinguishes a nominal sentence from a verbal sentence"
+      },
+      "chapter": {
+        "ar": "الإملاء والنحو والخط",
+        "en": "Spelling, grammar, and handwriting"
+      }
+    },
+    {
+      "id": "G3E-T1-BE",
+      "label": {
+        "ar": "يكمل جملة بـ am / is / are مع ضمير مناسب",
+        "en": "Completes a sentence with am, is, or are and a suitable pronoun"
+      },
+      "chapter": {
+        "ar": "Greetings and introductions",
+        "en": "Greetings and introductions"
+      }
+    },
+    {
+      "id": "G3E-T1-WAS-WERE",
+      "label": {
+        "ar": "يختار was أو were بحسب الفاعل",
+        "en": "Chooses was or were to match the subject"
+      },
+      "chapter": {
+        "ar": "Past and present",
+        "en": "Past and present"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G3D-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G3M-T1-PLACE"
+      ],
+      "stem": {
+        "ar": "في العدد \\( 48\\,216 \\) ما قيمة المنزلة للرقم \\( 8 \\)؟",
+        "en": "In the number \\( 48\\,216 \\), what is the value of the digit \\( 8 \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه قيمة الرقم نفسه لا منزلته.",
+            "en": "This is the digit itself, not its place value."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 8\\,000 \\)",
+            "en": "\\( 8\\,000 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 80 \\)",
+            "en": "\\( 80 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يجعل \\( 8 \\) في منزلة العشرات.",
+            "en": "This puts \\( 8 \\) in the tens place."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 800 \\)",
+            "en": "\\( 800 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يجعل \\( 8 \\) في منزلة المئات.",
+            "en": "This puts \\( 8 \\) in the hundreds place."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اكتب العدد في جدول المنازل من اليمين: آحاد، عشرات، مئات، آلاف، عشرات الألوف.",
+            "en": "Write the number in a place-value chart from the right: ones, tens, hundreds, thousands, ten thousands."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الرقم \\( 8 \\) في منزلة الآلاف، فقيمته \\( 8\\,000 \\).",
+            "en": "The digit \\( 8 \\) is in the thousands place, so its value is \\( 8\\,000 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "قيمة المنزلة هي \\( 8\\,000 \\).",
+        "en": "The place value is \\( 8\\,000 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في العدد \\( 48\\,216 \\) ما قيمة المنزلة للرقم \\( 8 \\)؟",
+        "en": "In the number \\( 48\\,216 \\), what is the value of the digit \\( 8 \\)?"
+      }
+    },
+    {
+      "id": "G3D-Q02",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G3M-T1-ADD"
+      ],
+      "stem": {
+        "ar": "لدى مها \\( 156 \\) طابعًا، ثم حصلت على \\( 278 \\) طابعًا آخر. كم طابعًا لديها الآن؟",
+        "en": "Maha has \\( 156 \\) stamps, then she gets \\( 278 \\) more. How many stamps does she have now?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 122 \\)",
+            "en": "\\( 122 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الطرح \\( 278 - 156 \\)، والمسألة جمع لأنها حصلت على المزيد.",
+            "en": "This is the difference \\( 278 - 156 \\); the story needs addition because she gets more."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 324 \\)",
+            "en": "\\( 324 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُملت العشرات أو المئات حملًا ناقصًا: \\( 6+8=14 \\) فيُكتب \\( 4 \\) ويُحمل \\( 1 \\).",
+            "en": "A regrouping from the ones or tens was missed: \\( 6+8=14 \\), so write \\( 4 \\) and carry \\( 1 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 434 \\)",
+            "en": "\\( 434 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 4\\,340 \\)",
+            "en": "\\( 4\\,340 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "زيد صفر إضافي بعد الجمع.",
+            "en": "An extra zero was added after the sum."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المسألة زيادة، فنجمع العددين.",
+            "en": "The story is about getting more, so we add the two numbers."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اجمع بالأعمدة: \\( 156 + 278 \\). الآحاد \\( 6+8=14 \\)، نكتب \\( 4 \\) ونحمل \\( 1 \\). العشرات \\( 1+5+7=13 \\)، نكتب \\( 3 \\) ونحمل \\( 1 \\). المئات \\( 1+1+2=4 \\).",
+            "en": "Add in columns: \\( 156 + 278 \\). Ones: \\( 6+8=14 \\), write \\( 4 \\) and carry \\( 1 \\). Tens: \\( 1+5+7=13 \\), write \\( 3 \\) and carry \\( 1 \\). Hundreds: \\( 1+1+2=4 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "لدى مها \\( 434 \\) طابعًا الآن.",
+        "en": "Maha has \\( 434 \\) stamps now."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "لدى مها \\( 156 \\) طابعًا، ثم حصلت على \\( 278 \\) طابعًا آخر. كم طابعًا لديها الآن؟",
+        "en": "Maha has \\( 156 \\) stamps, then she gets \\( 278 \\) more. How many stamps does she have now?"
+      }
+    },
+    {
+      "id": "G3D-Q03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G3M-T1-MUL-A"
+      ],
+      "stem": {
+        "ar": "في كل علبة \\( 4 \\) أقلام. كم قلمًا في \\( 8 \\) علب؟",
+        "en": "Each box holds \\( 4 \\) pencils. How many pencils are in \\( 8 \\) boxes?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 12 \\)",
+            "en": "\\( 12 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الجمع \\( 4 + 8 \\)، والمطلوب ضرب أو جمع متكرر.",
+            "en": "This is the sum \\( 4 + 8 \\); the problem needs multiplication or repeated addition."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 24 \\)",
+            "en": "\\( 24 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 4 \times 6 \\)، لا \\( 4 \times 8 \\).",
+            "en": "This is \\( 4 \times 6 \\), not \\( 4 \times 8 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 48 \\)",
+            "en": "\\( 48 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا هو \\( 4 \times 12 \\) أو خلط بعدد أكبر.",
+            "en": "This is \\( 4 \times 12 \\), or a mix-up with a larger count."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 32 \\)",
+            "en": "\\( 32 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "العلب متساوية، فنكرر الأربعة ثماني مرات أو نضرب.",
+            "en": "The boxes are equal, so we repeat four eight times, or we multiply."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 4 \times 8 = 32 \\)، أو \\( 4+4+4+4+4+4+4+4 = 32 \\).",
+            "en": "\\( 4 \times 8 = 32 \\), or \\( 4+4+4+4+4+4+4+4 = 32 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "عدد الأقلام \\( 32 \\).",
+        "en": "There are \\( 32 \\) pencils."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في كل علبة \\( 4 \\) أقلام. كم قلمًا في \\( 8 \\) علب؟",
+        "en": "Each box holds \\( 4 \\) pencils. How many pencils are in \\( 8 \\) boxes?"
+      }
+    },
+    {
+      "id": "G3D-Q04",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G3S-T1-HYPOTHESIS"
+      ],
+      "stem": {
+        "ar": "قالت لينا: «إذا وضعت البذرة في مكان أدفا، فستنبت أسرع». ماذا نسمّي هذا القول قبل التجربة؟",
+        "en": "Lina said: “If I put the seed in a warmer place, it will sprout faster.” What do we call this statement before the test?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "فرضية يمكن اختبارها",
+            "en": "a hypothesis that can be tested"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "سلسلة غذائية",
+            "en": "a food chain"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السلسلة الغذائية تبين ماذا يأكل ماذا، لا توقعًا قبل التجربة.",
+            "en": "A food chain shows what eats what, not a prediction before a test."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "نوع تربة فقط",
+            "en": "a soil type only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "القول ليس تصنيفًا للتربة.",
+            "en": "The statement is not a classification of soil."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "اسم عضو في الدورة الدموية",
+            "en": "the name of a circulatory organ"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه جملة عن البذور والدفء، لا عن أعضاء الجسم.",
+            "en": "This sentence is about seeds and warmth, not about body organs."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "العالم يضع توقعًا يمكن اختباره بالتجربة.",
+            "en": "A scientist makes a prediction that can be tested."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جملة «إذا ... فـ...» هنا فرضية بسيطة.",
+            "en": "An “If … then …” sentence like this is a simple hypothesis."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "نسمّي القول فرضية يمكن اختبارها.",
+        "en": "We call the statement a hypothesis that can be tested."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "قالت لينا: «إذا وضعت البذرة في مكان أدفا، فستنبت أسرع». ماذا نسمّي هذا القول قبل التجربة؟",
+        "en": "Lina said: “If I put the seed in a warmer place, it will sprout faster.” What do we call this statement before the test?"
+      }
+    },
+    {
+      "id": "G3D-Q05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G3S-T1-FOOD-WEB"
+      ],
+      "stem": {
+        "ar": "في السلسلة: بذور → عصفور → صقر، ماذا يبيّن السهم من البذور إلى العصفور؟",
+        "en": "In the chain seeds → sparrow → hawk, what does the arrow from the seeds to the sparrow show?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "أن الصقر أصغر من البذور",
+            "en": "that the hawk is smaller than the seeds"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السهم لا يقارن الأحجام.",
+            "en": "The arrow does not compare sizes."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "اتجاه الغذاء أو الطاقة إلى العصفور",
+            "en": "the direction of food or energy to the sparrow"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "نوع التربة تحت العش",
+            "en": "the type of soil under the nest"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "السلسلة الغذائية لا تصنف التربة.",
+            "en": "A food chain does not classify soil."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أن العصفور جذر النبات",
+            "en": "that the sparrow is a plant root"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "العصفور مخلوق يأكل البذور، لا جزءًا من النبات.",
+            "en": "The sparrow is an animal that eats seeds, not a plant part."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أسهم السلسلة الغذائية تتبع مسار الغذاء.",
+            "en": "Food-chain arrows follow the path of food."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "البذور غذاء العصفور، فالسهم يتجه نحو العصفور.",
+            "en": "The seeds are food for the sparrow, so the arrow points toward the sparrow."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "السهم يبيّن اتجاه الغذاء أو الطاقة إلى العصفور.",
+        "en": "The arrow shows the direction of food or energy to the sparrow."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في السلسلة: بذور → عصفور → صقر، ماذا يبيّن السهم من البذور إلى العصفور؟",
+        "en": "In the chain seeds → sparrow → hawk, what does the arrow from the seeds to the sparrow show?"
+      }
+    },
+    {
+      "id": "G3D-Q06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G3S-T1-EARTH-CHANGE"
+      ],
+      "stem": {
+        "ar": "نزول المطر وجريان الماء يغسلان التربة من أعلى التل إلى أسفله. ماذا نسمّي هذا التغيّر؟",
+        "en": "Rain and running water wash soil from the top of a hill to the bottom. What do we call this change?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "فرضية عن القلب",
+            "en": "a hypothesis about the heart"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الحادثة تغيّر سطح الأرض، لا توقعًا عن الجسم.",
+            "en": "The event changes Earth’s surface; it is not a prediction about the body."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "غذاء المنتج في السلسلة",
+            "en": "the food of a producer in a chain"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه حركة تربة بالماء، لا سلسلة غذائية.",
+            "en": "This is soil moved by water, not a food chain."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "تعرية أو انجراف للتربة",
+            "en": "erosion, or the washing away of soil"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "وظيفة الساق في حمل الأوراق فقط",
+            "en": "the stem’s job of holding leaves only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الساق جزء من النبات، والمسألة عن سطح الأرض.",
+            "en": "A stem is a plant part, and the question is about Earth’s surface."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ابحث عن عملية تحرّك التربة أو الصخور بفعل الماء أو الريح.",
+            "en": "Look for a process that moves soil or rock by water or wind."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "غسل التربة إلى أسفل التل مثال على التعرية.",
+            "en": "Washing soil down the hill is an example of erosion."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "نسمّي التغيّر تعرية أو انجرافًا للتربة.",
+        "en": "We call the change erosion, or the washing away of soil."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "نزول المطر وجريان الماء يغسلان التربة من أعلى التل إلى أسفله. ماذا نسمّي هذا التغيّر؟",
+        "en": "Rain and running water wash soil from the top of a hill to the bottom. What do we call this change?"
+      }
+    },
+    {
+      "id": "G3D-Q07",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G3A-T1-SUN-MOON"
+      ],
+      "stem": {
+        "ar": "أي كلمة تبدأ بلام شمسية في «ال»؟",
+        "en": "Which word begins with a sun letter after «ال»?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "القمر",
+            "en": "al-qamar (the moon)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "القاف حرف قمري، فلا تُدغم لام «ال».",
+            "en": "qāf is a moon letter, so the lām of «ال» is not assimilated."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الولد",
+            "en": "al-walad (the boy)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الواو حرف قمري.",
+            "en": "wāw is a moon letter."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الكتاب",
+            "en": "al-kitāb (the book)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الكاف حرف قمري.",
+            "en": "kāf is a moon letter."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الشمس",
+            "en": "al-shams (the sun)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الحروف الشمسية تُدغم فيها لام «ال»، فننطق الحرف مشددًا.",
+            "en": "With a sun letter the lām of «ال» is assimilated, and we pronounce the letter doubled."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الشين حرف شمسي، فنقول «أشْشَمْس» لا «ألْشمس».",
+            "en": "shīn is a sun letter, so we say the shīn doubled, not a clear lām."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الكلمة التي تبدأ بلام شمسية هي «الشمس».",
+        "en": "The word that begins with a sun letter is «الشمس»."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي كلمة تبدأ بلام شمسية في «ال»؟",
+        "en": "Which word begins with a sun letter after «ال»?"
+      }
+    },
+    {
+      "id": "G3D-Q08",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G3A-T1-SENTENCE"
+      ],
+      "stem": {
+        "ar": "أي جملة من الجمل الآتية فعلية؟",
+        "en": "Which of the following is a verbal sentence?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "خرجت البنت مبكرة.",
+            "en": "The girl went out early."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "البنت نشيطة.",
+            "en": "The girl is active."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه جملة اسمية لأنها تبدأ باسم «البنت».",
+            "en": "This is a nominal sentence because it starts with the noun «البنت»."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "المدرسة واسعة.",
+            "en": "The school is spacious."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه جملة اسمية تبدأ باسم.",
+            "en": "This is a nominal sentence that starts with a noun."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الحديقة جميلة.",
+            "en": "The garden is beautiful."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه جملة اسمية تبدأ باسم.",
+            "en": "This is a nominal sentence that starts with a noun."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الجملة الفعلية تبدأ بفعل، والاسمية تبدأ باسم.",
+            "en": "A verbal sentence starts with a verb, and a nominal sentence starts with a noun."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "«خرجت» فعل ماضٍ، فالجملة فعلية.",
+            "en": "«خرجت» is a past verb, so the sentence is verbal."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجملة الفعلية هي: خرجت البنت مبكرة.",
+        "en": "The verbal sentence is: خرجت البنت مبكرة."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي جملة من الجمل الآتية فعلية؟",
+        "en": "Which of the following is a verbal sentence?"
+      }
+    },
+    {
+      "id": "G3D-Q09",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G3E-T1-BE"
+      ],
+      "stem": {
+        "ar": "أكمل: She ..... a student in Grade 3.",
+        "en": "Complete: She ..... a student in Grade 3."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "am",
+            "en": "am"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "am مع I فقط، لا مع she.",
+            "en": "am is only for I, not for she."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "is",
+            "en": "is"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "are",
+            "en": "are"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "are مع you وwe وthey، لا مع she.",
+            "en": "are is for you, we, and they, not for she."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "be",
+            "en": "be"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا نضع be وحدها هنا؛ نختار is.",
+            "en": "We do not use bare be here; we choose is."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انظر إلى الضمير She.",
+            "en": "Look at the pronoun She."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "القاعدة: she is.",
+            "en": "The rule is: she is."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجملة الصحيحة: She is a student in Grade 3.",
+        "en": "The correct sentence is: She is a student in Grade 3."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أكمل: She ..... a student in Grade 3.",
+        "en": "Complete: She ..... a student in Grade 3."
+      }
+    },
+    {
+      "id": "G3D-Q10",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G3E-T1-WAS-WERE"
+      ],
+      "stem": {
+        "ar": "أكمل: We ..... at the library yesterday.",
+        "en": "Complete: We ..... at the library yesterday."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "was",
+            "en": "was"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "was مع I وhe وshe وit، وwe تأخذ were.",
+            "en": "was is for I, he, she, and it; we takes were."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "are",
+            "en": "are"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "are للحاضر، وyesterday يحتاج الماضي.",
+            "en": "are is for the present, and yesterday needs the past."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "were",
+            "en": "were"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "am",
+            "en": "am"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "am للحاضر مع I فقط.",
+            "en": "am is present and only for I."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الظرف yesterday يجعل الزمن ماضيًا.",
+            "en": "The word yesterday makes the time past."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "we في الماضي: were.",
+            "en": "we in the past: were."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجملة الصحيحة: We were at the library yesterday.",
+        "en": "The correct sentence is: We were at the library yesterday."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أكمل: We ..... at the library yesterday.",
+        "en": "Complete: We ..... at the library yesterday."
+      }
+    }
+  ]
+}

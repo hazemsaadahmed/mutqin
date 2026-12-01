@@ -1,0 +1,1024 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g4-diagnostic",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "تشخيص مجاني قصير — الصف الرابع الابتدائي (مواد مختلطة)",
+      "en": "Free short diagnostic — Grade 4 (mixed subjects)"
+    },
+    "subtitle": {
+      "ar": "عشرة أسئلة أصلية من الرياضيات والعلوم ولغتي والإنجليزية",
+      "en": "Ten original questions from mathematics, science, Arabic, and English"
+    },
+    "grade": 4,
+    "gradeLabel": {
+      "ar": "الصف الرابع الابتدائي",
+      "en": "Grade 4"
+    },
+    "stage": "elementary",
+    "subject": "diagnostic",
+    "subjectLabel": {
+      "ar": "تشخيص مختلط",
+      "en": "Mixed diagnostic"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "اختبار قصير مجاني لمعرفة نقطة البداية قبل اختبارات نهاية الفصل: ثلاثة أسئلة رياضيات، وثلاثة علوم، واثنان في لغتي، واثنان في الإنجليزية.",
+      "en": "A short free check of your starting point before end-of-term exams: three mathematics items, three science, two Arabic, and two English."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 720,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G4M-T1-PLACE",
+      "label": {
+        "ar": "يحدد القيمة المنزلية حتى الملايين",
+        "en": "Identifies place value through millions"
+      },
+      "chapter": {
+        "ar": "القيمة المنزلية",
+        "en": "Place value"
+      }
+    },
+    {
+      "id": "G4M-T1-ADD-SUB",
+      "label": {
+        "ar": "يجمع ويطرح أعدادًا متعددة الأرقام",
+        "en": "Adds and subtracts multi-digit numbers"
+      },
+      "chapter": {
+        "ar": "الجمع والطرح",
+        "en": "Addition and subtraction"
+      }
+    },
+    {
+      "id": "G4M-T1-MUL-1DIGIT",
+      "label": {
+        "ar": "يضرب عددًا من رقمين أو ثلاثة في رقم واحد مع إعادة التجميع أو دونها",
+        "en": "Multiplies a 2- or 3-digit number by a 1-digit number"
+      },
+      "chapter": {
+        "ar": "الضرب في رقم واحد",
+        "en": "Multiply by one digit"
+      }
+    },
+    {
+      "id": "G4S-T1-METHOD",
+      "label": {
+        "ar": "يرتب خطوات بسيطة للعمل كالعلماء",
+        "en": "Orders simple steps for working like a scientist"
+      },
+      "chapter": {
+        "ar": "الطريقة العلمية",
+        "en": "Scientific method"
+      }
+    },
+    {
+      "id": "G4S-T1-FUNGI",
+      "label": {
+        "ar": "يميّز أن الفطريات لا تصنع غذاءها بنفسها بخلاف النباتات",
+        "en": "Distinguishes fungi, which do not make their own food, from plants"
+      },
+      "chapter": {
+        "ar": "التصنيف",
+        "en": "Classification"
+      }
+    },
+    {
+      "id": "G4S-T1-RESPIRATION",
+      "label": {
+        "ar": "يوضح أن الجهاز التنفسي يساعد على تبادل الغازات",
+        "en": "Explains that the respiratory system helps exchange gases"
+      },
+      "chapter": {
+        "ar": "الجهاز التنفسي وانتقال المواد",
+        "en": "The respiratory system and transport"
+      }
+    },
+    {
+      "id": "G4A-T1-HAMZA-QW",
+      "label": {
+        "ar": "يميّز همزة القطع من همزة الوصل في بداية الكلمة",
+        "en": "Distinguishes hamzat al-qat from hamzat al-wasl at the start of a word"
+      },
+      "chapter": {
+        "ar": "الإملاء",
+        "en": "Spelling"
+      }
+    },
+    {
+      "id": "G4A-T1-MUBTADA",
+      "label": {
+        "ar": "يحدد المبتدأ والخبر في جملة اسمية بسيطة",
+        "en": "Identifies the subject and predicate in a simple nominal sentence"
+      },
+      "chapter": {
+        "ar": "النحو",
+        "en": "Grammar"
+      }
+    },
+    {
+      "id": "G4E-T1-WHOSE",
+      "label": {
+        "ar": "يستعمل whose أو 's للدلالة على الملكية",
+        "en": "Uses whose or 's to show possession"
+      },
+      "chapter": {
+        "ar": "Family events",
+        "en": "Family events"
+      }
+    },
+    {
+      "id": "G4E-T1-IRREGULAR",
+      "label": {
+        "ar": "يميّز فعلاً ماضيًا منتظمًا من فعل شاذ شائع",
+        "en": "Distinguishes a regular past form from a common irregular one"
+      },
+      "chapter": {
+        "ar": "After-school fun",
+        "en": "After-school fun"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G4D-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G4M-T1-PLACE"
+      ],
+      "stem": {
+        "ar": "في العدد \\( 5\\,203\\,718 \\) ما قيمة منزلة الرقم \\( 2 \\)؟",
+        "en": "In the number \\( 5\\,203\\,718 \\), what is the place value of the digit \\( 2 \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 2 \\)",
+            "en": "\\( 2 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه قيمة الرقم نفسه لا منزلته.",
+            "en": "This is the digit itself, not its place value."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 200\\,000 \\)",
+            "en": "\\( 200\\,000 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 2\\,000 \\)",
+            "en": "\\( 2\\,000 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يجعل \\( 2 \\) في منزلة الآلاف.",
+            "en": "This puts \\( 2 \\) in the thousands place."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 20\\,000 \\)",
+            "en": "\\( 20\\,000 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يجعل \\( 2 \\) في منزلة عشرات الآلاف.",
+            "en": "This puts \\( 2 \\) in the ten-thousands place."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اقرأ المنازل من اليمين: آحاد، عشرات، مئات، آلاف، عشرات الآلاف، مئات الآلاف، ملايين.",
+            "en": "Read the places from the right: ones, tens, hundreds, thousands, ten thousands, hundred thousands, millions."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الرقم \\( 2 \\) في منزلة مئات الآلاف، فقيمته \\( 200\\,000 \\).",
+            "en": "The digit \\( 2 \\) is in the hundred-thousands place, so its value is \\( 200\\,000 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "قيمة المنزلة هي \\( 200\\,000 \\).",
+        "en": "The place value is \\( 200\\,000 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في العدد \\( 5\\,203\\,718 \\) ما قيمة منزلة الرقم \\( 2 \\)؟",
+        "en": "In the number \\( 5\\,203\\,718 \\), what is the place value of the digit \\( 2 \\)?"
+      }
+    },
+    {
+      "id": "G4D-Q02",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G4M-T1-ADD-SUB"
+      ],
+      "stem": {
+        "ar": "جمعت المدرسة \\( 2\\,467 \\) علبة في الأسبوع الأول، و\\( 1\\,859 \\) علبة في الأسبوع الثاني. كم علبة جُمعت في الأسبوعين؟",
+        "en": "The school collected \\( 2\\,467 \\) cans in the first week and \\( 1\\,859 \\) cans in the second week. How many cans were collected in the two weeks?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 608 \\)",
+            "en": "\\( 608 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الطرح \\( 2\\,467 - 1\\,859 \\)، والمسألة جمع لأن العلب من أسبوعين تُضمّ.",
+            "en": "This is the difference \\( 2\\,467 - 1\\,859 \\); the story needs addition because the cans from two weeks are combined."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 4\\,216 \\)",
+            "en": "\\( 4\\,216 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حمل الآحاد أو العشرات نقص: \\( 7+9=16 \\) فيُكتب \\( 6 \\) ويُحمل \\( 1 \\).",
+            "en": "A regrouping from the ones or tens was missed: \\( 7+9=16 \\), so write \\( 6 \\) and carry \\( 1 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 4\\,326 \\)",
+            "en": "\\( 4\\,326 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 43\\,260 \\)",
+            "en": "\\( 43\\,260 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "زيد صفر إضافي بعد الجمع.",
+            "en": "An extra zero was added after the sum."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الأسبوعان يُجمعان، فنجمع العددين.",
+            "en": "The two weeks are combined, so we add the two numbers."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "اجمع بالأعمدة: \\( 2\\,467 + 1\\,859 \\). الآحاد \\( 7+9=16 \\)، نكتب \\( 6 \\) ونحمل \\( 1 \\). العشرات \\( 1+6+5=12 \\)، نكتب \\( 2 \\) ونحمل \\( 1 \\). المئات \\( 1+4+8=13 \\)، نكتب \\( 3 \\) ونحمل \\( 1 \\). الآلاف \\( 1+2+1=4 \\).",
+            "en": "Add in columns: \\( 2\\,467 + 1\\,859 \\). Ones: \\( 7+9=16 \\), write \\( 6 \\) and carry \\( 1 \\). Tens: \\( 1+6+5=12 \\), write \\( 2 \\) and carry \\( 1 \\). Hundreds: \\( 1+4+8=13 \\), write \\( 3 \\) and carry \\( 1 \\). Thousands: \\( 1+2+1=4 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "جُمعت \\( 4\\,326 \\) علبة في الأسبوعين.",
+        "en": "\\( 4\\,326 \\) cans were collected in the two weeks."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "جمعت المدرسة \\( 2\\,467 \\) علبة في الأسبوع الأول، و\\( 1\\,859 \\) علبة في الأسبوع الثاني. كم علبة جُمعت في الأسبوعين؟",
+        "en": "The school collected \\( 2\\,467 \\) cans in the first week and \\( 1\\,859 \\) cans in the second week. How many cans were collected in the two weeks?"
+      }
+    },
+    {
+      "id": "G4D-Q03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G4M-T1-MUL-1DIGIT"
+      ],
+      "stem": {
+        "ar": "يرصّ خباز \\( 36 \\) علبة، وفي كل علبة \\( 8 \\) كعكات. كم كعكة في العلب كلها؟",
+        "en": "A baker packs \\( 36 \\) boxes, and each box holds \\( 8 \\) cakes. How many cakes are in all the boxes?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 44 \\)",
+            "en": "\\( 44 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الجمع \\( 36 + 8 \\)، والمطلوب ضرب لأن العلب متساوية.",
+            "en": "This is the sum \\( 36 + 8 \\); the problem needs multiplication because the boxes are equal."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 248 \\)",
+            "en": "\\( 248 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "خطأ في الحمل: \\( 6\\times8=48 \\) فيُكتب \\( 8 \\) ويُحمل \\( 4 \\) إلى \\( 3\\times8 \\).",
+            "en": "A regrouping error: \\( 6\\times8=48 \\), so write \\( 8 \\) and carry \\( 4 \\) into \\( 3\\times8 \\)."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 2\\,880 \\)",
+            "en": "\\( 2\\,880 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "زيد صفر إضافي بعد الضرب.",
+            "en": "An extra zero was added after the product."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 288 \\)",
+            "en": "\\( 288 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "العلب متساوية، فنضرب عدد العلب في عدد الكعكات في العلبة الواحدة.",
+            "en": "The boxes are equal, so we multiply the number of boxes by the number of cakes in one box."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 36 \\times 8 \\): الآحاد \\( 6\\times8=48 \\)، نكتب \\( 8 \\) ونحمل \\( 4 \\). العشرات \\( 3\\times8=24 \\)، و\\( 24+4=28 \\).",
+            "en": "\\( 36 \\times 8 \\): ones \\( 6\\times8=48 \\), write \\( 8 \\) and carry \\( 4 \\). Tens: \\( 3\\times8=24 \\), and \\( 24+4=28 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في العلب كلها \\( 288 \\) كعكة.",
+        "en": "There are \\( 288 \\) cakes in all the boxes."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "يرصّ خباز \\( 36 \\) علبة، وفي كل علبة \\( 8 \\) كعكات. كم كعكة في العلب كلها؟",
+        "en": "A baker packs \\( 36 \\) boxes, and each box holds \\( 8 \\) cakes. How many cakes are in all the boxes?"
+      }
+    },
+    {
+      "id": "G4D-Q04",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G4S-T1-METHOD"
+      ],
+      "stem": {
+        "ar": "قالت نورة: «أتوقع أن بذور العدس تنبت أسرع من بذور الحمص في القطن المبلول.» ماذا يُسمّى هذا القول؟",
+        "en": "Noura said: “I expect lentil seeds to sprout faster than chickpea seeds on wet cotton.” What is this statement called?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "فرضية",
+            "en": "a hypothesis"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ملاحظة",
+            "en": "an observation"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الملاحظة تصف ما نراه الآن، ونورة تتنبأ بما سيحدث.",
+            "en": "An observation describes what we see now, and Noura is predicting what will happen."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "استنتاج بعد التجربة فقط",
+            "en": "a conclusion after the trial only"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الاستنتاج يأتي بعد جمع النتائج، لا قبل التجربة.",
+            "en": "A conclusion comes after the results are collected, not before the trial."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أداة قياس",
+            "en": "a measuring tool"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا كلام علمي لا أداة.",
+            "en": "This is a scientific statement, not a tool."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الفرضية توقع يمكن اختباره.",
+            "en": "A hypothesis is a prediction that can be tested."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نورة تستعمل «أتوقع» قبل التجربة، فهذا فرضية.",
+            "en": "Noura uses “I expect” before the trial, so this is a hypothesis."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "القول فرضية.",
+        "en": "The statement is a hypothesis."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "قالت نورة: «أتوقع أن بذور العدس تنبت أسرع من بذور الحمص في القطن المبلول.» ماذا يُسمّى هذا القول؟",
+        "en": "Noura said: “I expect lentil seeds to sprout faster than chickpea seeds on wet cotton.” What is this statement called?"
+      }
+    },
+    {
+      "id": "G4D-Q05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G4S-T1-FUNGI"
+      ],
+      "stem": {
+        "ar": "لماذا لا تُصنَّف فطريات عيش الغراب مع النباتات الخضراء؟",
+        "en": "Why are mushrooms not classified with green plants?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "لأنها تتحرك من مكانها ك الحيوانات",
+            "en": "because they move from place to place like animals"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفطريات لا تنتقل كحيوانات؛ الفرق الأهم طريقة التغذية.",
+            "en": "Fungi do not move like animals; the more important difference is how they get food."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "لأنها لا تصنع غذاءها بالبناء الضوئي، بل تحصل عليه من مواد عضوية",
+            "en": "because they do not make their food by photosynthesis; they obtain it from organic matter"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "لأن لها أزهارًا وثمارًا كالتفاح",
+            "en": "because they have flowers and fruits like apples"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "عيش الغراب لا يُزهر كالنباتات الزهرية.",
+            "en": "Mushrooms do not flower like flowering plants."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "لأنها تحتاج إلى ضوء الشمس فقط ولا تحتاج ماء",
+            "en": "because they need only sunlight and need no water"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا لا يصف الفطريات.",
+            "en": "This does not describe fungi."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انظر إلى طريقة الحصول على الغذاء.",
+            "en": "Look at the way food is obtained."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "النباتات الخضراء تصنع الغذاء، والفطريات تتغذى على مواد جاهزة.",
+            "en": "Green plants make food, and fungi feed on ready-made matter."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "السبب: الفطريات لا تقوم بالبناء الضوئي.",
+        "en": "The reason is that fungi do not carry out photosynthesis."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "لماذا لا تُصنَّف فطريات عيش الغراب مع النباتات الخضراء؟",
+        "en": "Why are mushrooms not classified with green plants?"
+      }
+    },
+    {
+      "id": "G4D-Q06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G4S-T1-RESPIRATION"
+      ],
+      "stem": {
+        "ar": "بعد الركض السريع يزداد التنفس. ما التفسير الأنسب؟",
+        "en": "After a fast run, breathing becomes faster. What is the most suitable explanation?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "الرئتان تتوقفان عن العمل فيتسرّع النفس تعويضًا فقط من الأنف",
+            "en": "the lungs stop working, so breathing speeds up only as a substitute from the nose"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الرئتان لا تتوقفان؛ التنفس يزداد لأن الحاجة إلى تبادل الغازات تزداد.",
+            "en": "The lungs do not stop; breathing increases because the need for gas exchange increases."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "القلب يضخ الدم إلى الجلد فقط فلا علاقة للرئتين",
+            "en": "the heart pumps blood only to the skin, so the lungs are unrelated"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الجهاز التنفسي والدورة الدموية يعملان معًا في نقل الغازات.",
+            "en": "The respiratory system and the circulation work together in transporting gases."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الجسم يحتاج إلى مزيد من الأكسجين، وتحتاج الخلايا إلى التخلص من مزيد من ثاني أكسيد الكربون",
+            "en": "the body needs more oxygen, and the cells need to get rid of more carbon dioxide"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الماء في الفم ينقص فنعوّضه بالهواء",
+            "en": "water in the mouth decreases, so we replace it with air"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "التفسير يتعلق بالأكسجين وثاني أكسيد الكربون لا بماء الفم.",
+            "en": "The explanation concerns oxygen and carbon dioxide, not water in the mouth."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الركض عمل عضلي يستهلك طاقة.",
+            "en": "Running is muscular work that uses energy."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الخلايا تحتاج أكسجينًا أكثر، وتخرج مزيدًا من ثاني أكسيد الكربون، فيتسارع التنفس.",
+            "en": "The cells need more oxygen and give out more carbon dioxide, so breathing speeds up."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التفسير: زيادة الحاجة إلى تبادل الغازات.",
+        "en": "The explanation is an increased need for gas exchange."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "بعد الركض السريع يزداد التنفس. ما التفسير الأنسب؟",
+        "en": "After a fast run, breathing becomes faster. What is the most suitable explanation?"
+      }
+    },
+    {
+      "id": "G4D-Q07",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G4A-T1-HAMZA-QW"
+      ],
+      "stem": {
+        "ar": "في أي كلمة همزة قطع؟",
+        "en": "In which word is the hamza a hamzat al-qatʿ?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "افتح",
+            "en": "iftaḥ (open!)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "افتح فعل أمر ثلاثي، وهمزته همزة وصل تسقط في الوصل.",
+            "en": "iftaḥ is a three-letter imperative, and its hamza is hamzat al-waṣl, dropped in connected speech."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "الاستعداد",
+            "en": "al-istiʿdād (readiness)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "همزة ال التعريف وهمزة المصدر السداسي همزتا وصل.",
+            "en": "The hamza of the definite article and of this form are hamzat al-waṣl."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "ابن",
+            "en": "ibn (son)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "ابن همزتها همزة وصل.",
+            "en": "The hamza of ibn is hamzat al-waṣl."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "أحمد",
+            "en": "Aḥmad"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "همزة القطع تثبت نطقًا وكتابة في البدء والوصل، وتظهر في الأسماء غير القياسية مثل أحمد.",
+            "en": "Hamzat al-qatʿ is pronounced and written at the start and in connected speech, and it appears in irregular nouns such as Aḥmad."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جرّب وصل الكلمة بما قبلها: بقي صوت الهمزة في أحمد، وسقط في ا فتح و«ال» و«ابن».",
+            "en": "Try linking the word to what precedes it: the hamza sound remains in Aḥmad, and it drops in iftaḥ, al-, and ibn."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الكلمة ذات همزة القطع: أحمد.",
+        "en": "The word with hamzat al-qatʿ is أحمد."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في أي كلمة همزة قطع؟",
+        "en": "In which word is the hamza a hamzat al-qatʿ?"
+      }
+    },
+    {
+      "id": "G4D-Q08",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G4A-T1-MUBTADA"
+      ],
+      "stem": {
+        "ar": "حدِّد المبتدأ والخبر في الجملة: «الطالباتُ نشيطاتٌ.»",
+        "en": "Identify the subject (mubtadaʾ) and the predicate (khabar) in the sentence: «الطالباتُ نشيطاتٌ.»"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "المبتدأ: الطالباتُ، والخبر: نشيطاتٌ",
+            "en": "the subject is al-ṭālibāt, and the predicate is nashīṭāt"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "المبتدأ: نشيطاتٌ، والخبر: الطالباتُ",
+            "en": "the subject is nashīṭāt, and the predicate is al-ṭālibāt"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المبتدأ هو الاسم الذي نبدأ به ونُخبر عنه، وهو الطالبات.",
+            "en": "The subject is the noun we start with and tell about, which is al-ṭālibāt."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "الجملة فعلية وفاعلها نشيطات",
+            "en": "it is a verbal sentence whose doer is nashīṭāt"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لا فعل في الجملة؛ هي جملة اسمية من مبتدأ وخبر.",
+            "en": "There is no verb in the sentence; it is a nominal sentence of subject and predicate."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "المبتدأ محذوف والخبر الطالبات فقط",
+            "en": "the subject is omitted and the only predicate is al-ṭālibāt"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "كلا الركنين ظاهر: الطالبات ونشيطات.",
+            "en": "Both pillars are present: al-ṭālibāt and nashīṭāt."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الجملة الاسمية تبدأ باسم.",
+            "en": "A nominal sentence begins with a noun."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الطالباتُ اسم معرفة نبدأ به، ونشيطاتٌ وصف يخبر عنهن.",
+            "en": "al-ṭālibāt is a definite noun we begin with, and nashīṭāt is a description that tells about them."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المبتدأ الطالباتُ، والخبر نشيطاتٌ.",
+        "en": "The subject is الطالباتُ, and the predicate is نشيطاتٌ."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "حدِّد المبتدأ والخبر في الجملة: «الطالباتُ نشيطاتٌ.»",
+        "en": "Identify the subject (mubtadaʾ) and the predicate (khabar) in the sentence: «الطالباتُ نشيطاتٌ.»"
+      }
+    },
+    {
+      "id": "G4D-Q09",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G4E-T1-WHOSE"
+      ],
+      "stem": {
+        "ar": "أكمل: ..... jacket is this? — It’s my uncle’s.",
+        "en": "Complete: ..... jacket is this? — It’s my uncle’s."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "Who’s",
+            "en": "Who’s"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "Who’s اختصار who is، والسؤال عن المالك يحتاج Whose.",
+            "en": "Who’s is the short form of who is, and a question about the owner needs Whose."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "Whose",
+            "en": "Whose"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "Who",
+            "en": "Who"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "Who تسأل عن الشخص، لا عن مالك الشيء بهذه الصورة.",
+            "en": "Who asks about a person, not about the owner of a thing in this pattern."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "Which’s",
+            "en": "Which’s"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ليست الصيغة الصحيحة للملكية.",
+            "en": "This is not the correct possessive form."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "السؤال عن المالك: Whose + الشيء؟",
+            "en": "A question about the owner is: Whose + the thing?"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الجواب It’s my uncle’s يؤكد أن السؤال Whose.",
+            "en": "The answer It’s my uncle’s confirms that the question is Whose."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الإكمال: Whose.",
+        "en": "The completion is: Whose."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أكمل: ..... jacket is this? — It’s my uncle’s.",
+        "en": "Complete: ..... jacket is this? — It’s my uncle’s."
+      }
+    },
+    {
+      "id": "G4D-Q10",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G4E-T1-IRREGULAR"
+      ],
+      "stem": {
+        "ar": "أكمل: Last Thursday the class ..... a short play, then they ..... home.",
+        "en": "Complete: Last Thursday the class ..... a short play, then they ..... home."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "seed / goed",
+            "en": "seed / goed"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "see → saw وgo → went؛ وليست seed أو goed.",
+            "en": "see → saw and go → went; not seed or goed."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "see / go",
+            "en": "see / go"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "Last Thursday ماضٍ، فنحتاج saw وwent.",
+            "en": "Last Thursday is past, so we need saw and went."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "saw / went",
+            "en": "saw / went"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "did saw / did went",
+            "en": "did saw / did went"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد did نضع see وgo، والإثبات هنا من غير did.",
+            "en": "After did we put see and go, and this affirmative has no did."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الظرف Last Thursday يضع الفعلين في الماضي.",
+            "en": "The time phrase Last Thursday puts both verbs in the past."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "see وgo غير منتظمين: saw وwent.",
+            "en": "see and go are irregular: saw and went."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الإكمال: saw / went.",
+        "en": "The completion is: saw / went."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أكمل: Last Thursday the class ..... a short play, then they ..... home.",
+        "en": "Complete: Last Thursday the class ..... a short play, then they ..... home."
+      }
+    }
+  ]
+}

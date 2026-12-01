@@ -1,0 +1,1024 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "g5-diagnostic",
+  "localeDefault": "ar",
+  "supportedLocales": [
+    "ar",
+    "en"
+  ],
+  "meta": {
+    "title": {
+      "ar": "تشخيص مجاني قصير — الصف الخامس الابتدائي (مواد مختلطة)",
+      "en": "Free short diagnostic — Grade 5 (mixed subjects)"
+    },
+    "subtitle": {
+      "ar": "عشرة أسئلة أصلية من الرياضيات والعلوم ولغتي والإنجليزية",
+      "en": "Ten original questions from mathematics, science, Arabic, and English"
+    },
+    "grade": 5,
+    "gradeLabel": {
+      "ar": "الصف الخامس الابتدائي",
+      "en": "Grade 5"
+    },
+    "stage": "elementary",
+    "subject": "diagnostic",
+    "subjectLabel": {
+      "ar": "تشخيص مختلط",
+      "en": "Mixed diagnostic"
+    },
+    "term": 1,
+    "academicYear": "1448-1449",
+    "description": {
+      "ar": "اختبار قصير مجاني لمعرفة نقطة البداية قبل اختبارات نهاية الفصل: ثلاثة أسئلة رياضيات، وثلاثة علوم، واثنان في لغتي، واثنان في الإنجليزية.",
+      "en": "A short free check of your starting point before end-of-term exams: three mathematics items, three science, two Arabic, and two English."
+    }
+  },
+  "settings": {
+    "timedDefaultSeconds": 720,
+    "pointsDefault": 1
+  },
+  "outcomes": [
+    {
+      "id": "G5M-T1-PLACE",
+      "label": {
+        "ar": "يقرأ أعدادًا حتى البلايين ويحدد القيمة المنزلية",
+        "en": "Reads numbers through billions and identifies place value"
+      },
+      "chapter": {
+        "ar": "القيمة المنزلية",
+        "en": "Place value"
+      }
+    },
+    {
+      "id": "G5M-T1-DEC-ADD-SUB",
+      "label": {
+        "ar": "يجمع كسورًا عشرية ويطرحها",
+        "en": "Adds and subtracts decimals"
+      },
+      "chapter": {
+        "ar": "الجمع والطرح",
+        "en": "Addition and subtraction"
+      }
+    },
+    {
+      "id": "G5M-T1-MUL",
+      "label": {
+        "ar": "يضرب في عدد من رقم واحد أو رقمين",
+        "en": "Multiplies by a 1-digit or 2-digit number"
+      },
+      "chapter": {
+        "ar": "الضرب",
+        "en": "Multiplication"
+      }
+    },
+    {
+      "id": "G5S-T1-METHOD",
+      "label": {
+        "ar": "يتبع الطريقة العلمية في ملاحظة أو تجربة بسيطة",
+        "en": "Follows the scientific method in a simple observation or test"
+      },
+      "chapter": {
+        "ar": "أعمل كالعلماء",
+        "en": "Work like a scientist"
+      }
+    },
+    {
+      "id": "G5S-T1-PLANTS",
+      "label": {
+        "ar": "يميّز النباتات الوعائية واللاوعائية ومعراة البذور ومغطاة البذور",
+        "en": "Distinguishes vascular and non-vascular plants, and gymnosperms and angiosperms"
+      },
+      "chapter": {
+        "ar": "التصنيف والنباتات",
+        "en": "Classification and plants"
+      }
+    },
+    {
+      "id": "G5S-T1-VOLCANOES",
+      "label": {
+        "ar": "يميّز أجزاء البركان وأنواعه من حيث النشاط ويذكر أثر اللابة في تشكيل السطح",
+        "en": "Identifies volcano parts and activity types, and how lava shapes the surface"
+      },
+      "chapter": {
+        "ar": "البراكين",
+        "en": "Volcanoes"
+      }
+    },
+    {
+      "id": "G5A-T1-HAMZA-MID",
+      "label": {
+        "ar": "يكتب الهمزة المتوسطة على الألف أو الواو بحسب حركتها وحركة ما قبلها",
+        "en": "Writes a medial hamza on alif or waw according to its vowel and the preceding vowel"
+      },
+      "chapter": {
+        "ar": "الظواهر اللغوية والإملائية",
+        "en": "Language and spelling"
+      }
+    },
+    {
+      "id": "G5A-T1-FIVE-VERBS",
+      "label": {
+        "ar": "يتعرف الأفعال الخمسة ويرفعها وينصبها ويجزمها",
+        "en": "Recognizes the five verbs and applies raf, nasb, and jazm"
+      },
+      "chapter": {
+        "ar": "الظواهر اللغوية والإملائية",
+        "en": "Language and spelling"
+      }
+    },
+    {
+      "id": "G5E-T1-FEW-LITTLE",
+      "label": {
+        "ar": "يستعمل a few مع المعدود وa little مع غير المعدود",
+        "en": "Uses a few with countable nouns and a little with uncountable nouns"
+      },
+      "chapter": {
+        "ar": "House designs",
+        "en": "House designs"
+      }
+    },
+    {
+      "id": "G5E-T1-PLANS",
+      "label": {
+        "ar": "يميّز خطة مؤكدة بـ going to من احتمال بـ may أو might",
+        "en": "Distinguishes a plan with going to from a possibility with may or might"
+      },
+      "chapter": {
+        "ar": "Job paths",
+        "en": "Job paths"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "G5D-Q01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G5M-T1-PLACE"
+      ],
+      "stem": {
+        "ar": "في العدد \\( 5\\,814\\,207\\,936 \\) ما قيمة منزلة الرقم \\( 8 \\)؟",
+        "en": "In the number \\( 5\\,814\\,207\\,936 \\), what is the place value of the digit \\( 8 \\)?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 8 \\)",
+            "en": "\\( 8 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه قيمة الرقم نفسه لا منزلته.",
+            "en": "This is the digit itself, not its place value."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 800\\,000\\,000 \\)",
+            "en": "\\( 800\\,000\\,000 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 8\\,000\\,000 \\)",
+            "en": "\\( 8\\,000\\,000 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يجعل \\( 8 \\) في منزلة الملايين.",
+            "en": "This puts \\( 8 \\) in the millions place."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 80\\,000\\,000 \\)",
+            "en": "\\( 80\\,000\\,000 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا يجعل \\( 8 \\) في منزلة عشرات الملايين.",
+            "en": "This puts \\( 8 \\) in the ten-millions place."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اقرأ المنازل من اليمين حتى تصل إلى الرقم \\( 8 \\).",
+            "en": "Read the places from the right until you reach the digit \\( 8 \\)."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بعد الآحاد حتى الملايين يأتي عشرات الملايين ثم مئات الملايين. الرقم \\( 8 \\) في منزلة مئات الملايين.",
+            "en": "After the ones through the millions come the ten millions and then the hundred millions. The digit \\( 8 \\) is in the hundred-millions place."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "قيمة المنزلة هي \\( 800\\,000\\,000 \\).",
+        "en": "The place value is \\( 800\\,000\\,000 \\)."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "في العدد \\( 5\\,814\\,207\\,936 \\) ما قيمة منزلة الرقم \\( 8 \\)؟",
+        "en": "In the number \\( 5\\,814\\,207\\,936 \\), what is the place value of the digit \\( 8 \\)?"
+      }
+    },
+    {
+      "id": "G5D-Q02",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G5M-T1-DEC-ADD-SUB"
+      ],
+      "stem": {
+        "ar": "باع مزارع \\( 23.6 \\) كيلوغرامًا من الطماطم صباحًا، و\\( 9.75 \\) كيلوغرامًا بعد الظهر. كم كيلوغرامًا باع في اليوم؟",
+        "en": "A farmer sold \\( 23.6 \\) kilograms of tomatoes in the morning and \\( 9.75 \\) kilograms in the afternoon. How many kilograms did he sell in the day?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 13.85 \\)",
+            "en": "\\( 13.85 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا ناتج الطرح \\( 23.6 - 9.75 \\)، والمسألة جمع لأن الكميتين تُضمّان.",
+            "en": "This is the difference \\( 23.6 - 9.75 \\); the story needs addition because the two amounts are combined."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 32.35 \\)",
+            "en": "\\( 32.35 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُمل من أجزاء العشرة نقص: \\( 6 + 7 = 13 \\) أجزاء عشرة، فنكتب \\( 3 \\) ونحمل \\( 1 \\) إلى الآحاد.",
+            "en": "A carry from the tenths was missed: \\( 6 + 7 = 13 \\) tenths, so write \\( 3 \\) and carry \\( 1 \\) to the ones."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 33.35 \\)",
+            "en": "\\( 33.35 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 33.135 \\)",
+            "en": "\\( 33.135 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "صُفّت الأجزاء العشرية في غير منازلها.",
+            "en": "The decimal places were not lined up."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مبيعات الصباح وبعد الظهر تُجمع.",
+            "en": "Morning and afternoon sales are added."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صفّ \\( 23.60 + 9.75 \\). أجزاء المئة: \\( 0+5=5 \\). أجزاء العشرة: \\( 6+7=13 \\)، نكتب \\( 3 \\) ونحمل \\( 1 \\). الآحاد: \\( 3+9+1=13 \\)، نكتب \\( 3 \\) ونحمل \\( 1 \\). العشرات: \\( 2+1=3 \\).",
+            "en": "Line up \\( 23.60 + 9.75 \\). Hundredths: \\( 0+5=5 \\). Tenths: \\( 6+7=13 \\), write \\( 3 \\) and carry \\( 1 \\). Ones: \\( 3+9+1=13 \\), write \\( 3 \\) and carry \\( 1 \\). Tens: \\( 2+1=3 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "باع \\( 33.35 \\) كيلوغرامًا في اليوم.",
+        "en": "He sold \\( 33.35 \\) kilograms in the day."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "باع مزارع \\( 23.6 \\) كيلوغرامًا من الطماطم صباحًا، و\\( 9.75 \\) كيلوغرامًا بعد الظهر. كم كيلوغرامًا باع في اليوم؟",
+        "en": "A farmer sold \\( 23.6 \\) kilograms of tomatoes in the morning and \\( 9.75 \\) kilograms in the afternoon. How many kilograms did he sell in the day?"
+      }
+    },
+    {
+      "id": "G5D-Q03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G5M-T1-MUL"
+      ],
+      "stem": {
+        "ar": "يرصّ مستودع \\( 156 \\) صندوقًا، وفي كل صندوق \\( 8 \\) مرطبانات عسل. كم مرطبانًا في الصناديق كلها؟",
+        "en": "A warehouse packs \\( 156 \\) crates, and each crate holds \\( 8 \\) jars of honey. How many jars are in all the crates?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "\\( 148 \\)",
+            "en": "\\( 148 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذا قريب من طرح \\( 156 - 8 \\)، والمسألة ضرب لأن كل صندوق يحوي \\( 8 \\) مرطبانات.",
+            "en": "This is close to the subtraction \\( 156 - 8 \\); the story needs multiplication because each crate holds \\( 8 \\) jars."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "\\( 1\\,200 \\)",
+            "en": "\\( 1\\,200 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "حُسب \\( 150 \\times 8 = 1\\,200 \\) ونُسي \\( 6 \\times 8 = 48 \\).",
+            "en": "\\( 150 \\times 8 = 1\\,200 \\) was computed and \\( 6 \\times 8 = 48 \\) was forgotten."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "\\( 1\\,568 \\)",
+            "en": "\\( 1\\,568 \\)"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "زيد \\( 156 \\) بعد الضرب أو أُضيف صفر في غير موضعه.",
+            "en": "\\( 156 \\) was added after the product, or a zero was placed wrongly."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "\\( 1\\,248 \\)",
+            "en": "\\( 1\\,248 \\)"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عدد الصناديق يُضرب في عدد المرطبانات في الصندوق الواحد.",
+            "en": "The number of crates is multiplied by the number of jars in one crate."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "\\( 156 \\times 8 = (100 \\times 8) + (50 \\times 8) + (6 \\times 8) = 800 + 400 + 48 = 1\\,248 \\).",
+            "en": "\\( 156 \\times 8 = (100 \\times 8) + (50 \\times 8) + (6 \\times 8) = 800 + 400 + 48 = 1\\,248 \\)."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "في الصناديق \\( 1\\,248 \\) مرطبانًا.",
+        "en": "There are \\( 1\\,248 \\) jars in the crates."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "يرصّ مستودع \\( 156 \\) صندوقًا، وفي كل صندوق \\( 8 \\) مرطبانات عسل. كم مرطبانًا في الصناديق كلها؟",
+        "en": "A warehouse packs \\( 156 \\) crates, and each crate holds \\( 8 \\) jars of honey. How many jars are in all the crates?"
+      }
+    },
+    {
+      "id": "G5D-Q04",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G5S-T1-METHOD"
+      ],
+      "stem": {
+        "ar": "لاحظ نادر أن بذور الرشاد على قطن مبلول تنبت أسرع من بذور على قطن جاف. أي جملة فرضية قابلة للاختبار؟",
+        "en": "Nader notices that cress seeds on wet cotton sprout faster than seeds on dry cotton. Which sentence is a testable hypothesis?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "إذا حصلت بذور الرشاد على ماء، فإنها تنبت أسرع.",
+            "en": "If cress seeds get water, then they will sprout faster."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "البذور نبتت على القطن المبلول أمس.",
+            "en": "The seeds sprouted on the wet cotton yesterday."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه ملاحظة لما حدث، لا فرضية تختبر سببًا.",
+            "en": "This is an observation of what happened, not a hypothesis that tests a cause."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "يجب أن يحب الطلاب زراعة الرشاد.",
+            "en": "Students should like growing cress."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه رأي أو رغبة، لا فرضية علمية قابلة للاختبار بهذا التصميم.",
+            "en": "This is an opinion or a wish, not a scientific hypothesis that this design can test."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "الرشاد نبات أخضر دائمًا في كل مكان من غير تجربة.",
+            "en": "Cress is always a green plant everywhere, with no experiment."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "هذه تعميم واسع وليست فرضية تربط الماء بسرعة الإنبات.",
+            "en": "This is a broad generalization, not a hypothesis linking water to sprouting speed."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الفرضية تربط سببًا متوقعًا بنتيجة يمكن اختبارها.",
+            "en": "A hypothesis links an expected cause to a result that can be tested."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الماء هو العامل الذي يقارنه نادر، فالفرضية: إذا حصلت البذور على ماء فإنها تنبت أسرع.",
+            "en": "Water is the factor Nader is comparing, so the hypothesis is: if the seeds get water, then they sprout faster."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الفرضية: إذا حصلت بذور الرشاد على ماء، فإنها تنبت أسرع.",
+        "en": "The hypothesis is: If cress seeds get water, then they will sprout faster."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "لاحظ نادر أن بذور الرشاد على قطن مبلول تنبت أسرع من بذور على قطن جاف. أي جملة فرضية قابلة للاختبار؟",
+        "en": "Nader notices that cress seeds on wet cotton sprout faster than seeds on dry cotton. Which sentence is a testable hypothesis?"
+      }
+    },
+    {
+      "id": "G5D-Q05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G5S-T1-PLANTS"
+      ],
+      "stem": {
+        "ar": "نبات يخرج أزهارًا وتنمو بذوره داخل ثمرة. إلى أي مجموعة ينتمي؟",
+        "en": "A plant produces flowers, and its seeds grow inside a fruit. Which group does it belong to?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "معراة البذور",
+            "en": "gymnosperms"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "معراة البذور — كالصنوبر — لها مخاريط وبذور غير محاطة بثمرة.",
+            "en": "Gymnosperms — such as pine — have cones and seeds not enclosed in a fruit."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "مغطاة البذور",
+            "en": "angiosperms"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "نباتات لاوعائية",
+            "en": "nonvascular plants"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "النباتات اللاوعائية — كالحزازيات — لا أزهار لها ولا ثمار بهذه الصورة.",
+            "en": "Nonvascular plants — such as mosses — do not have flowers or fruit in this way."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "فطريات",
+            "en": "fungi"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفطريات ليست نباتات مزهرة ذات ثمار وبذور.",
+            "en": "Fungi are not flowering plants with fruits and seeds."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مغطاة البذور نباتات وعائية تُزهر وتحيط بذورها ثمرة.",
+            "en": "Angiosperms are vascular plants that flower and enclose their seeds in a fruit."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "وجود زهرة وثمرة حول البذور علامة مغطاة البذور.",
+            "en": "A flower and a fruit around the seeds are signs of an angiosperm."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "المجموعة: مغطاة البذور.",
+        "en": "The group is: angiosperms."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "نبات يخرج أزهارًا وتنمو بذوره داخل ثمرة. إلى أي مجموعة ينتمي؟",
+        "en": "A plant produces flowers, and its seeds grow inside a fruit. Which group does it belong to?"
+      }
+    },
+    {
+      "id": "G5D-Q06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G5S-T1-VOLCANOES"
+      ],
+      "stem": {
+        "ar": "بركان لم يثر منذ زمن طويل، لكن العلماء لا يعدّونه منطفئًا لأنه قد يثور لاحقًا. كيف يُصنَّف؟",
+        "en": "A volcano has not erupted for a long time, but scientists do not treat it as extinct because it may erupt later. How is it classified?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "نشط",
+            "en": "active"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "البركان النشط يثور بانتظام أو ثار حديثًا؛ والنص يقول إنه لم يثر منذ زمن طويل.",
+            "en": "An active volcano erupts regularly or has erupted recently; the text says it has not erupted for a long time."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "ساكن / منطفئ",
+            "en": "extinct"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "المنطفئ أو الساكن لا يُتوقع أن يثور مرة أخرى، والنص يقول إنه قد يثور لاحقًا.",
+            "en": "An extinct volcano is not expected to erupt again, and the text says it may erupt later."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "هامد",
+            "en": "dormant"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "فوهة فقط من غير جبل",
+            "en": "a crater only, with no mountain"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الفوهة جزء من البركان، لا نوع من حيث النشاط.",
+            "en": "The crater is a part of a volcano, not a type by activity."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "من حيث النشاط: نشط، أو هامد قد يثور لاحقًا، أو ساكن/منطفئ لا يُتوقع ثورانه.",
+            "en": "By activity: active, or dormant and possibly erupt later, or extinct with no expected eruption."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لم يثر منذ زمن وقد يثور لاحقًا: هامد.",
+            "en": "It has not erupted for a long time and may erupt later: dormant."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "التصنيف: هامد.",
+        "en": "The classification is: dormant."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "بركان لم يثر منذ زمن طويل، لكن العلماء لا يعدّونه منطفئًا لأنه قد يثور لاحقًا. كيف يُصنَّف؟",
+        "en": "A volcano has not erupted for a long time, but scientists do not treat it as extinct because it may erupt later. How is it classified?"
+      }
+    },
+    {
+      "id": "G5D-Q07",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G5A-T1-HAMZA-MID"
+      ],
+      "stem": {
+        "ar": "أي كتابة صحيحة للهمزة المتوسطة في كلمة «فؤاد»؟",
+        "en": "Which spelling of the medial hamza in the word fuʾād is correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "فئاد",
+            "en": "فئاد"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الهمزة مفتوحة وما قبلها مضموم، والضمة أقوى من الفتحة، فتُكتب على واو لا على نبرة.",
+            "en": "The hamza has a fatḥa and the letter before it has a ḍamma; ḍamma is stronger than fatḥa, so it is written on a wāw, not on a nubra."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "فأد",
+            "en": "فأد"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الكتابة على ألف تناسب همزة حركتها والفتحة قبلها متساويتين أو أقوى للفتحة، وليس هذا موضع فُؤَاد.",
+            "en": "Writing it on an alif fits a hamza whose movement and the fatḥa before it are equal or the fatḥa is stronger, and that is not the case in fuʾād."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "فواد من غير همزة",
+            "en": "فواد with no hamza"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الكلمة تحتوي همزة متوسطة يجب كتابتها.",
+            "en": "The word contains a medial hamza that must be written."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "فؤاد",
+            "en": "فؤاد"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قاعدة المدرسة: أقوى الحركات الكسرة ثم الضمة ثم الفتحة ثم السكون. تُكتب الهمزة على حرف يناسب أقوى الحركتين.",
+            "en": "The school rule: the strongest movements are kasra, then ḍamma, then fatḥa, then sukūn. The hamza is written on the letter that fits the stronger of the two movements."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "في فُؤَاد الهمزة مفتوحة وما قبلها مضموم، فتفوز الضمة وتُكتب على واو: فؤاد.",
+            "en": "In fuʾād the hamza has a fatḥa and the letter before it has a ḍamma, so ḍamma wins and it is written on a wāw: فؤاد."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الكتابة الصحيحة: فؤاد.",
+        "en": "The correct spelling is: فؤاد."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي كتابة صحيحة للهمزة المتوسطة في كلمة «فؤاد»؟",
+        "en": "Which spelling of the medial hamza in the word fuʾād is correct?"
+      }
+    },
+    {
+      "id": "G5D-Q08",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G5A-T1-FIVE-VERBS"
+      ],
+      "stem": {
+        "ar": "أي جملة رُفع فيها فعل من الأفعال الخمسة بثبوت النون؟",
+        "en": "Which sentence has a five-verb form in the indicative, marked by a retained nūn?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "المهندسون يصممون المنزل.",
+            "en": "المهندسون يصممون المنزل."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "المهندسون لن يصمموا المنزل.",
+            "en": "المهندسون لن يصمموا المنزل."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لن أداة نصب، فحُذفت النون: يصمموا.",
+            "en": "lan is an accusative particle, so the nūn is dropped: ياصمموا / yuṣammimū."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "المهندسون لم يصمموا المنزل.",
+            "en": "المهندسون لم يصمموا المنزل."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "لم أداة جزم، فحُذفت النون: يصمموا.",
+            "en": "lam is a jussive particle, so the nūn is dropped: yuṣammimū."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "المهندس يصمم المنزل.",
+            "en": "المهندس يصمم المنزل."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "يصمم فعل مفرد، وليس من الأفعال الخمسة.",
+            "en": "يصمم is a singular verb, not one of the five-verb forms."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الأفعال الخمسة: يفعلان، تفعلان، يفعلون، تفعلون، تفعلين. رفعها ثبوت النون، ونصبها وجزمها حذف النون.",
+            "en": "The five-verb forms are: yafʿalāni, tafʿalāni, yafʿalūna, tafʿalūna, tafʿalīna. The indicative keeps the nūn; the accusative and jussive drop it."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "يصممون للمذكر الجمع من غير ناصب أو جازم، فالنون ثابتة.",
+            "en": "يصممون is the masculine plural with no accusative or jussive particle, so the nūn stays."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجملة: المهندسون يصممون المنزل.",
+        "en": "The sentence is: المهندسون يصممون المنزل."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أي جملة رُفع فيها فعل من الأفعال الخمسة بثبوت النون؟",
+        "en": "Which sentence has a five-verb form in the indicative, marked by a retained nūn?"
+      }
+    },
+    {
+      "id": "G5D-Q09",
+      "type": "mcq",
+      "difficulty": "easy",
+      "outcomeIds": [
+        "G5E-T1-FEW-LITTLE"
+      ],
+      "stem": {
+        "ar": "أكمل: There is ..... flour in the tin, and there are ..... spoons on the tray.",
+        "en": "Complete: There is ..... flour in the tin, and there are ..... spoons on the tray."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "a few / a little",
+            "en": "a few / a little"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "flour غير معدود فيأخذ a little، وspoons معدودة فتأخذ a few.",
+            "en": "flour is uncountable, so it takes a little, and spoons are countable, so they take a few."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "a little / a few",
+            "en": "a little / a few"
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "a little / a little",
+            "en": "a little / a little"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "spoons جمع معدود: a few.",
+            "en": "spoons is a countable plural: a few."
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "a few / a few",
+            "en": "a few / a few"
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "flour غير معدود: a little.",
+            "en": "flour is uncountable: a little."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "a little مع غير المعدود، وa few مع المعدود الجمع.",
+            "en": "a little is used with uncountable nouns, and a few with countable plurals."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "There is يناسب flour، وThere are يناسب spoons.",
+            "en": "There is fits flour, and There are fits spoons."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الإكمال: a little / a few.",
+        "en": "The completion is: a little / a few."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "أكمل: There is ..... flour in the tin, and there are ..... spoons on the tray.",
+        "en": "Complete: There is ..... flour in the tin, and there are ..... spoons on the tray."
+      }
+    },
+    {
+      "id": "G5D-Q10",
+      "type": "mcq",
+      "difficulty": "medium",
+      "outcomeIds": [
+        "G5E-T1-PLANS"
+      ],
+      "stem": {
+        "ar": "هدى دفعت رسوم ورشة فخار يوم السبت، ولم تقرر بعد إن كانت ستنضم إلى نادي التصوير. أي جملتين صحيحتين؟",
+        "en": "Huda has already paid the fee for a Saturday pottery workshop, and she has not yet decided whether she will join the photography club. Which two sentences are correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "ar": "She might attend the pottery workshop, though the fee is already paid. She’s going to join the photography club, though she has not decided.",
+            "en": "She might attend the pottery workshop, though the fee is already paid. She’s going to join the photography club, though she has not decided."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الدفع المسبق خطة: going to. وعدم القرار احتمال: might.",
+            "en": "A fee already paid is a plan: going to. No decision yet is a possibility: might."
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "ar": "She going attend the workshop. She might to join the club.",
+            "en": "She going attend the workshop. She might to join the club."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "الصيغ ناقصة: is going to attend، وmight join من غير to.",
+            "en": "The forms are incomplete: is going to attend, and might join with no to."
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "ar": "She’s going to attend the pottery workshop. She might join the photography club.",
+            "en": "She’s going to attend the pottery workshop. She might join the photography club."
+          },
+          "isCorrect": true,
+          "trapExplanation": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "ar": "She’s going to attends the workshop. She may joining the club.",
+            "en": "She’s going to attends the workshop. She may joining the club."
+          },
+          "isCorrect": false,
+          "trapExplanation": {
+            "ar": "بعد going to: attend، وبعد may / might: join.",
+            "en": "After going to: attend, and after may / might: join."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الخطة المؤكدة: be going to. والاحتمال غير المحسوم: may / might + الفعل الأصلي.",
+            "en": "A definite plan is: be going to. An undecided possibility is: may / might + the base verb."
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الورشة مدفوعة: She’s going to attend. والنادي غير محسوم: She might join.",
+            "en": "The workshop is paid for: She’s going to attend. The club is not decided: She might join."
+          }
+        }
+      ],
+      "workedSolution": {
+        "ar": "الجملتان: She’s going to attend the pottery workshop. She might join the photography club.",
+        "en": "The two sentences are: She’s going to attend the pottery workshop. She might join the photography club."
+      },
+      "points": 1,
+      "audioText": {
+        "ar": "هدى دفعت رسوم ورشة فخار يوم السبت، ولم تقرر بعد إن كانت ستنضم إلى نادي التصوير. أي جملتين صحيحتين؟",
+        "en": "Huda has already paid the fee for a Saturday pottery workshop, and she has not yet decided whether she will join the photography club. Which two sentences are correct?"
+      }
+    }
+  ]
+}
